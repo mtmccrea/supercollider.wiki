@@ -46,5 +46,11 @@ In particular `m_stage = ENVGEN_NOT_STARTED` and `m_shape = shape_Hold`
 
 Seems OK based on output. Continue testing?
 
-##OscUGens
+## OscUGens
 
+**DegreeToKey**
+Also corrected back checking of input rate of wrong arg:
+```
+//    } else if (INRATE(0) == calc_FullRate) {
+    } else if (INRATE(1) == calc_FullRate) { // mtm fix: check index input, not bufnum (bufnum wouldn't be fullRate)
+```
