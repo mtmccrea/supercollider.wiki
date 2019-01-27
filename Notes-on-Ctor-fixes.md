@@ -3,27 +3,32 @@ _Notes on other changes or observations not directly related to init sample_
 
 ## LFUGens
 
-**LinExp**
-
-repeated code removed from setcalc
-
-**VarSaw**
+- [x] Vibrato
+- [x] LFPulse
+- [x] LFSaw
+- [x] LFPar
+- [x] LFCub
+- [x] LFTri
+- [x] LFGauss _OK, already does the right thing :)_
+- [x] VarSaw
+_bug fix, removed from Ctor:
 ```supercoller
-(bug fix) removed from Ctor:
 //	ZOUT0(0) = 0.f; // bad, ignores iphase
 ```
-
-**Line**
-
-removed from Ctor:
+- [x] SyncSaw
+- [x] T2K
+- [x] T2A
+- [x] Line 
+_bug fixed, removed from Ctor:_
 ```supercoller
 } else {
 	unit->mLevel = start;
 	unit->mSlope = (end - start) / unit->mCounter;
 //	unit->mLevel += unit->mSlope; // mtm - REMOVED shouldn't advance here
 ```
-
-**XLine**
+- [ ] Impulse _Untouched: larger fix done in pending PR_ #4150
+- [x] XLine
+_bug fixed:_
 ```supercoller
 } else {
 	ZOUT0(0) = start;
@@ -32,6 +37,27 @@ removed from Ctor:
 //	unit->mLevel = start * unit->mGrowth;
 	unit->mLevel = start; // mtm
 ```
+- [x] Cutoff _Struct is there but UGen doesn't exist - card created to potentially remove this_
+- [x] LinExp 
+Note: repeated code removed from setcalc
+- [x] Clip _OK: uses next_ii to init_
+- [x] Wrap
+_OK but filed _ #4261
+- [x] Fold 
+_OK but filed _ #4261
+- [x] Unwrap
+- [x] ModDif _OK_
+- [x] AmpComp _OK_
+- [x] AmpCompA _OK_
+- [x] InRect 
+_OK, but filed _ #4228
+- [x] InRange 
+_OK, but filed _ #4228
+- [x] Trapezoid _does't actually exist_
+- [x] A2K _OK_
+- [x] EnvGen _should be reviewed? see below_
+- [x] IEnvGen _OK, but should be reviewed? see below_
+- [x] DC _OK_
 
 **Unit Test results**
 
@@ -45,6 +71,7 @@ In particular `m_stage = ENVGEN_NOT_STARTED` and `m_shape = shape_Hold`
 **IEnvGen**
 
 Seems OK based on output. Continue testing?
+
 
 ## OscUGens
 
