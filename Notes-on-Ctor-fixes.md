@@ -49,7 +49,9 @@ Seems OK based on output. Continue testing?
 ## OscUGens
 
 **DegreeToKey**
+
 Also corrected back checking of input rate of wrong arg:
+line 415/416:
 ```
 //    } else if (INRATE(0) == calc_FullRate) {
     } else if (INRATE(1) == calc_FullRate) { // mtm fix: check index input, not bufnum (bufnum wouldn't be fullRate)
