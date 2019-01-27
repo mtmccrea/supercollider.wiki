@@ -1,4 +1,4 @@
-🚁 **LFUGens - notes** 🚁
+## LFUGens
 
 _Notes on changes not necessarily related to init sample_
 
