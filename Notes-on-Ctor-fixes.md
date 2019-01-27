@@ -41,3 +41,7 @@ There were breakages from `TestCoreUGens: test_ugen_generator_equivalences`, but
 
 Corrected, though this is a very complex UGen, and I can't be certain all state variables should be reset - could use another pair of eyes on it. 
 In particular `m_stage = ENVGEN_NOT_STARTED` and `m_shape = shape_Hold`
+
+**IEnvGen**
+
+Seems OK based on output. Continue testing?
