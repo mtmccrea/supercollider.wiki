@@ -3,6 +3,7 @@
 _Notes on changes not necessarily related to init sample_
 
 **LinExp**
+
 repeated code removed from setcalc
 
 **VarSaw**
@@ -12,6 +13,7 @@ repeated code removed from setcalc
 ```
 
 **Line**
+
 removed from Ctor:
 ```supercoller
 } else {
@@ -31,4 +33,5 @@ removed from Ctor:
 ```
 
 **Unit Test results**
+
 There were breakages from `TestCoreUGens: test_ugen_generator_equivalences`, but these were confirmed to be from the fact that `OscUGens` has not yet been fixed. (A quick fix of those shows the breakage is remedied)
