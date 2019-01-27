@@ -1,6 +1,7 @@
-## LFUGens
 
-_Notes on changes not necessarily related to init sample_
+_Notes on other changes or observations not directly related to init sample_
+
+## LFUGens
 
 **LinExp**
 
