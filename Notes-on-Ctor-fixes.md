@@ -9,8 +9,11 @@ _Notes on other changes or observations not directly related to init sample_
 - [x] LFPar
 - [x] LFCub
 - [x] LFTri
-- [x] LFGauss _OK, already does the right thing :)_
+- [x] LFGauss 
+
+_OK, already does the right thing :)_
 - [x] VarSaw
+
 _bug fix, removed from Ctor:
 ```supercoller
 //	ZOUT0(0) = 0.f; // bad, ignores iphase
@@ -19,6 +22,7 @@ _bug fix, removed from Ctor:
 - [x] T2K
 - [x] T2A
 - [x] Line 
+
 _bug fixed, removed from Ctor:_
 ```supercoller
 } else {
@@ -26,7 +30,9 @@ _bug fixed, removed from Ctor:_
 	unit->mSlope = (end - start) / unit->mCounter;
 //	unit->mLevel += unit->mSlope; // mtm - REMOVED shouldn't advance here
 ```
-- [ ] Impulse _Untouched: larger fix done in pending PR_ #4150
+- [ ] Impulse
+
+_Untouched: larger fix done in pending PR_ [#4150](https://github.com/supercollider/supercollider/pull/4150)
 - [x] XLine
 _bug fixed:_
 ```supercoller
@@ -42,17 +48,18 @@ _bug fixed:_
 Note: repeated code removed from setcalc
 - [x] Clip _OK: uses next_ii to init_
 - [x] Wrap
-_OK but filed _ #4261
+
+_OK but filed_ [#4261](https://github.com/supercollider/supercollider/issues/4261)
 - [x] Fold 
-_OK but filed _ #4261
+_OK but filed_ [#4261](https://github.com/supercollider/supercollider/issues/4261)
 - [x] Unwrap
 - [x] ModDif _OK_
 - [x] AmpComp _OK_
 - [x] AmpCompA _OK_
 - [x] InRect 
-_OK, but filed _ #4228
+_OK, but filed_ [#4228](https://github.com/supercollider/supercollider/issues/4228)
 - [x] InRange 
-_OK, but filed _ #4228
+_OK, but filed_ [#4228](https://github.com/supercollider/supercollider/issues/4228)
 - [x] Trapezoid _does't actually exist_
 - [x] A2K _OK_
 - [x] EnvGen _should be reviewed? see below_
@@ -84,7 +91,7 @@ line 415/416:
     } else if (INRATE(1) == calc_FullRate) { // mtm fix: check index input, not bufnum (bufnum wouldn't be fullRate)
 ```
 
-- [ ] Select
+- [x] Select _OK_
 - [ ] TWindex
 - [ ] Index
 - [ ] IndexL
