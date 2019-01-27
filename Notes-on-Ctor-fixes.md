@@ -36,3 +36,8 @@ removed from Ctor:
 **Unit Test results**
 
 There were breakages from `TestCoreUGens: test_ugen_generator_equivalences`, but these were confirmed to be from the fact that `OscUGens` has not yet been fixed. (A quick fix of those shows the breakage is remedied)
+
+**EnvGen**
+
+Corrected, though this is a very complex UGen, and I can't be certain all state variables should be reset - could use another pair of eyes on it. 
+In particular `m_stage = ENVGEN_NOT_STARTED` and `m_shape = shape_Hold`
