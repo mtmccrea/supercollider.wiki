@@ -48,7 +48,7 @@ Seems OK based on output. Continue testing?
 
 ## OscUGens
 
-**DegreeToKey**
+- [x] DegreeToKey
 
 Also corrected back checking of input rate of wrong arg:
 line 415/416:
@@ -56,3 +56,28 @@ line 415/416:
 //    } else if (INRATE(0) == calc_FullRate) {
     } else if (INRATE(1) == calc_FullRate) { // mtm fix: check index input, not bufnum (bufnum wouldn't be fullRate)
 ```
+
+- [ ] Select
+- [ ] TWindex
+- [ ] Index
+- [ ] IndexL
+- [ ] FoldIndex
+- [ ] WrapIndex
+- [ ] Shaper
+- [ ] DetectIndex
+- [ ] IndexInBetween
+- [ ] FSinOsc
+- [ ] PsinGrain
+- [ ] SinOsc
+- [ ] Osc
+- [ ] OscN
+- [ ] COsc
+- [ ] VOsc
+- [ ] Formant
+- [ ] Blip
+- [ ] Saw
+- [ ] Pulse
+- [ ] Klang
+- [ ] Klank
+
+- [ ] Run CoreUGens unit test to confirm changes are safe
