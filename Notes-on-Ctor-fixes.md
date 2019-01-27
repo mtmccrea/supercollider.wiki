@@ -1,0 +1,37 @@
+## LFUGens
+
+_Notes on changes not necessarily related to init sample_
+
+**LinExp**
+
+repeated code removed from setcalc
+
+**VarSaw**
+```supercoller
+(bug fix) removed from Ctor:
+//	ZOUT0(0) = 0.f; // bad, ignores iphase
+```
+
+**Line**
+
+removed from Ctor:
+```supercoller
+} else {
+	unit->mLevel = start;
+	unit->mSlope = (end - start) / unit->mCounter;
+//	unit->mLevel += unit->mSlope; // mtm - REMOVED shouldn't advance here
+```
+
+**XLine**
+```supercoller
+} else {
+	ZOUT0(0) = start;
+	unit->mCounter = counter;
+	unit->mGrowth = pow(end / start, 1.0 / counter);
+//	unit->mLevel = start * unit->mGrowth;
+	unit->mLevel = start; // mtm
+```
+
+**Unit Test results**
+
+There were breakages from `TestCoreUGens: test_ugen_generator_equivalences`, but these were confirmed to be from the fact that `OscUGens` has not yet been fixed. (A quick fix of those shows the breakage is remedied)
