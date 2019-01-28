@@ -96,55 +96,13 @@ line 415/416:
 
 Ctor functionality rewritten (functionality changes): there was an an erroneous assumption that a trigger will 
 always happen on the first sample (thereby always generating an initial random value), because `unit->m_trig = -1.f;`), which isn't the case if first trig input is `<=0`, and because `m_index` is initialized to `0`. So if first trig input is `<=0`, the first output is _always 0_. This change fixes that, achieving both a guaranteed random value on the first sample, and also that it will match the initialization sample.
-```supercollider
-void TWindex_Ctor(TWindex *unit)
-{
-	if (INRATE(0) == calc_FullRate) {
-		SETCALC(TWindex_next_ak); // todo : ar
-	} else {
-		SETCALC(TWindex_next_k);
-	}
-	
-	// Generate a random value here for the initialization sample
-	// and to manage the trigger state of the first output frame
-	int maxindex = unit->mNumInputs;
-	int32 index = maxindex;
-	float sum = 0.f;
-	float maxSum = 0.f;
-	float normalize = ZIN0(1);
-	
-	if(normalize == 1) {
-		for (int32 k=2; k<maxindex; ++k) { maxSum += ZIN0(k); }
-	} else {
-		maxSum = 1.f;
-	}
-	RGen& rgen = *unit->mParent->mRGen;
-	float max = maxSum * rgen.frand();
-	
-	for (int32 k=2; k<maxindex; ++k) {
-		sum += ZIN0(k);
-		if(sum >= max) {
-			index = k - 2;
-			break;
-		}
-	}
-	
-	printf("[TWindex] init sample %d:\n", index);
-	OUT0(0) = index;
-	
-	// ensure a first-sample trigger doesn't cause another rand val,
-	// so initialization sample will equal first output sample
-	// (from user's perspective, the first sample is random either way)
-	unit->m_trig = 1.f;
-	unit->m_prevIndex = index;
 
-//	unit->m_prevIndex = 0; // mtm
-//	unit->m_trig = -1.f;   // mtm: make it trigger the first time << mtm: this won't ensure it triggers the first time, if input <= 0
-//	TWindex_next_k(unit, 1); // don't call this
-	printf("[TWindex] first sample:\n\t");
-}
+Also: fix ar calc function, refactor both ar and kr calc functions ‘sum’ var was not being reset in the correct scope, causing it to
+continually increment and quickly growing larger than maxSum, causing
+first index of weights to always be output (0).
+Kr refactored to only aggregate max sum if a trigger occurs, it’s not
+needed otherwise.
 
-```
 - [ ] Index
 - [ ] IndexL
 - [ ] FoldIndex
