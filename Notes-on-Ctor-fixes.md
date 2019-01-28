@@ -97,10 +97,11 @@ line 415/416:
 Ctor functionality rewritten (functionality changes): there was an an erroneous assumption that a trigger will 
 always happen on the first sample (thereby always generating an initial random value), because `unit->m_trig = -1.f;`), which isn't the case if first trig input is `<=0`, and because `m_index` is initialized to `0`. So if first trig input is `<=0`, the first output is _always 0_. This change fixes that, achieving both a guaranteed random value on the first sample, and also that it will match the initialization sample.
 
-Also: fix ar calc function, refactor both ar and kr calc functions ‘sum’ var was not being reset in the correct scope, causing it to
-continually increment and quickly growing larger than maxSum, causing
-first index of weights to always be output (0).
-Kr refactored to only aggregate max sum if a trigger occurs, it’s not
+Also, fix `ak` calc function:  `sum` var was not being reset in the correct scope, causing it to
+continually increment and quickly growing larger than `maxSum`, causing
+first index of weights to always be output (`0`).
+
+And, both `ak` and `k` calc functions refactored to only aggregate `maxSum` if a trigger occurs—it’s not
 needed otherwise.
 
 - [ ] Index
