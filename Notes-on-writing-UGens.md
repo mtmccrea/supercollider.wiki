@@ -1,6 +1,7 @@
 # General pattern
 ## The basics
 The most basic pattern for the sample-generating loop looks like:
+
 ~ begin the sample loop iteration
 1. read in the state of the UGen
 2. calculate and write out the current output value
