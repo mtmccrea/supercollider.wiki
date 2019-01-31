@@ -71,10 +71,12 @@ There's no interpolation of the k-rate `in` argument:
 	int32 index = (int32)ZIN0(1);
 
 	index = sc_clip(index, 0, maxindex);
-	float val = table[index];
-	printf("[Index_next_k] \t%f\n", val); //mtm
+	float val = table[index];            // output value calculated only once, before the sample loop
 	LOOP1(inNumSamples,
-		ZXP(out) = val;
+		ZXP(out) = val;              // same value written out to every frame in the block
 	);
 ```
-The `in` argument (the index into the array), so the output for the entire first block of 64 samples is `10.0`, the first value in the array, despite the fact that over
+Because the `in` argument (the index into the array) isn't interpolated over the block, the output jumps from `20.0` on block 2, to `40.0` on block 3. The more accurate result would have been at some point midway through block 2, an output of `30.0`, then `40.0`. 
+The advantage is that you save operations by not incrementing the index by a slope value and looking up that value in `table` on every frame. Arguably, if you want this level of accuracy, you should provide an audio-rate input signal to the `in` argument. The counter to this argument is that in that case you not only incurring the cost of the table lookup on every frame, you're also incurring the cost of generating whatever that input signal is, at audio-rate. 
+
+So without direction from a spec for UGens, it's up to the author to decide how to handle input/output rate mismatches. For example, in the above case, interpolating the index argument increases accuracy, but the savings lost by that accuracy gain may make the savings negligible compared to simply an audio-rate input. On the other hand, one might argue that if the output is audio-rate, it's best to make the UGen as accurate as possible, even when provided k-rate argument inputs. After all, if the musician want's the savings of control rates, the UGen could simply be run at k-rate (currently `Index.ar` run with a k-rate `in` is equivalent to `K2A.ar(Index.kr)`), and leave it up to downstream UGens to take advantage of that efficiency gain (or not), effectively "upsampling" only at the last stage when audio is generated.
