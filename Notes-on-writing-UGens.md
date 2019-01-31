@@ -1,15 +1,20 @@
 # General pattern
-## The very basics
-1. write out a current value a value out
-2. increment variables based on updated state to prepare for next sample out
-3. end sample loop
+## The basics
+The most basic pattern for the sample-generating loop looks like:
+~ begin the sample loop iteration
+1. read in the state of the UGen
+2. calculate and write out the current output value
+3. advance the UGen state based on the new inputs to prepare for next sample iteration
+
+~ end sample loop iteration
 
 But there are conceptual considerations regarding when in the sample calculation loop the inputs to the UGen are used.
  
 ## How inputs affect the state: this output frame or the next?
-A trigger input for example, should probably impact the current sample's output. For example, `Phasor`'s first argument is `trig`, which is a trigger that resets the phasor to it's start position. In other words, despite the phase increment calculated for this frame's output sample on the _previous_ frame, the trigger input overrides this state, and causes the output to be the value of `startPos` and resets the phasor. After this output is set, but still in this calculation cycle, the phase is incremented to ready the state for the next output frame.
+The most obvious input to a UGen which would affect the current frame's output is audio signal input. The audio signal sample is read in, the state of the UGen is imparted on this input, and it is written out in the current frame.
+A trigger is another example: A trigger input likely impacts the current frame's output. For example, `Phasor`'s first argument is `trig`, which is a trigger that resets the phasor to it's start position. So despite the phase increment calculated for this frame's output sample on the _previous_ frame, the trigger input overrides this state, resets the phasor and causes the output sample to be the value of the `startPos` input. After this output is determined, but still in this sample iteration, the phase is incremented to ready the state of the UGen for the next output frame.
 
-However, when an input is something like `freq`, a new state for this input won't "take effect" until the next frame. This is because `freq` affects the _rate of change_ of the `phase` pointer value. So in this case, the current output sample will be a result of the `UGen`s state on the previous sample period (i.e. phase was advanced based on the previous frame's `freq`). In this way, the new frequency will actually impact the outcome of the _next_ sample (frequency, being a rate of change, needs time to accumulate to mean anything).
+However, when an input is something like `freq`, a new state for this input won't "take effect" until the next frame. This is because `freq` affects the _rate of change_ of the `phase` pointer value. So the current output sample will be a result of the `UGen`s state on the previous sample period (i.e. phase was advanced based on the previous frame's `freq`). The new frequency input will now be used to calculate how much the phase advances to determine the _next_ sample. (Frequency, being a rate of change, needs time to accumulate to mean anything.)
 
 ## In-place operation
 Based on the description above, it might seem like there are many cases where the order of operations in a `UGen` would be:
@@ -31,4 +36,3 @@ But the input buffer and output buffer actually share space in memory. So in fac
 
 **4.** and **5.** above could be safely swapped, it just depends on what makes most intuitive sense for your UGen. 
 The thing to understand about this is that the current output sample is a combination of the state of the previous frame, and some (but maybe not all or any) of the inputs.
-
