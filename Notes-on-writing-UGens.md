@@ -65,4 +65,16 @@ a[64..68] // beginning of block 2
 a[126..130] // end of block 2 into beginning of block 3
 // -> FloatArray[ 20.0, 20.0, 40.0, 40.0, 40.0 ]
 ```
-There's no interpolation of the k-rate `in` argument (the index into the array), so the output for the entire first block of 64 samples is `10.0`, the first value in the array, despite the fact that over
+There's no interpolation of the k-rate `in` argument:
+(from `Line_next_k`)
+```
+	int32 index = (int32)ZIN0(1);
+
+	index = sc_clip(index, 0, maxindex);
+	float val = table[index];
+	printf("[Index_next_k] \t%f\n", val); //mtm
+	LOOP1(inNumSamples,
+		ZXP(out) = val;
+	);
+```
+The `in` argument (the index into the array), so the output for the entire first block of 64 samples is `10.0`, the first value in the array, despite the fact that over
