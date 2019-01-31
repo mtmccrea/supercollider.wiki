@@ -44,9 +44,20 @@ SC doesn't seem to have a spec on when to interpolate k-rate inputs if the outpu
 Intuitively it seems interpolating most all k-rate inputs is desirable—that means the audio output will be more "accurate". If inputs are "stepped" every control period, that means to some degree the audio output will be stepped, introducing sidebands, noise, etc. The degree to which this is acceptable seems to be up to the author, though it would be good to keep an eye out for specs in other languages/plugins, etc...
 
 ### An example:
-`Index` outputs the value of an array based on in `index` argument:
-```supercollider
+`Index` outputs the value of an array based on in `index` argument.
+There's no interpolation of the k-rate `in` argument. Here's part of the calculation function in `Line` used for a k-rate `in` argument (`Line_next_k`):
+```
+        // ...
+	int32 index = (int32)ZIN0(1);
 
+	index = sc_clip(index, 0, maxindex);
+	float val = table[index];            // output value calculated only once, before the sample loop
+	LOOP1(inNumSamples,
+		ZXP(out) = val;              // same value written out to every frame in the block
+	);
+```
+Now an example of the output:
+```supercollider
 (
 s.waitForBoot({ // ar out, kr arg
 	{
@@ -55,7 +66,7 @@ s.waitForBoot({ // ar out, kr arg
 			LocalBuf.newFrom(vals),
 			Line.kr(0, vals.size-1, (1  * s.options.blockSize / s.sampleRate)), // to the end on block 2
 		)
-	}.loadToFloatArray((64*6 / s.sampleRate), action: {|arr| a  = arr});
+	}.loadToFloatArray((64*4 / s.sampleRate), action: {|arr| a  = arr});
 })
 )
 
@@ -65,18 +76,9 @@ a[64..68] // beginning of block 2
 a[126..130] // end of block 2 into beginning of block 3
 // -> FloatArray[ 20.0, 20.0, 40.0, 40.0, 40.0 ]
 ```
-There's no interpolation of the k-rate `in` argument:
-(from `Line_next_k`)
-```
-	int32 index = (int32)ZIN0(1);
+Because the `in` argument (the index into the array) isn't interpolated over the block, the output jumps from `20.0` on block 2, to `40.0` on block 3. The more accurate result would have been at some point midway through block two, the output would have crossed to `30.0`, then to `40.0`. 
+The advantage of not interpolating is that you save operations by not incrementing the index by a slope value and looking up that value in `table` on every frame. Interpolating the index argument increases accuracy, but the cost of that accuracy gain may make the savings of k-rate input negligible compared to simply an audio-rate input. It seems the author judged that if you want this level of accuracy, you should provide an audio-rate input signal to the `in` argument.
 
-	index = sc_clip(index, 0, maxindex);
-	float val = table[index];            // output value calculated only once, before the sample loop
-	LOOP1(inNumSamples,
-		ZXP(out) = val;              // same value written out to every frame in the block
-	);
-```
-Because the `in` argument (the index into the array) isn't interpolated over the block, the output jumps from `20.0` on block 2, to `40.0` on block 3. The more accurate result would have been at some point midway through block 2, an output of `30.0`, then `40.0`. 
-The advantage is that you save operations by not incrementing the index by a slope value and looking up that value in `table` on every frame. Arguably, if you want this level of accuracy, you should provide an audio-rate input signal to the `in` argument. The counter to this argument is that in that case you not only incurring the cost of the table lookup on every frame, you're also incurring the cost of generating whatever that input signal is, at audio-rate. 
+On the other hand, one might argue that if the output is audio-rate, it's best to make the UGen as accurate as possible, even when provided k-rate inputs. I.e. always interpolate relevant k-rate inputs. (I tend toward this line of thiking.) After all, if the musician want's the savings of control rates, the UGen could simply be run at k-rate and leave it up to downstream UGens to take advantage of that efficiency gain (or not). This method serves the approach of "upsampling" control signals only at the last possible stage when actual audio output is generated. (Currently `Index.ar` run with a k-rate `in` is equivalent to `K2A.ar(Index.kr)`.)
 
-So without direction from a spec for UGens, it's up to the author to decide how to handle input/output rate mismatches. For example, in the above case, interpolating the index argument increases accuracy, but the savings lost by that accuracy gain may make the savings negligible compared to simply an audio-rate input. On the other hand, one might argue that if the output is audio-rate, it's best to make the UGen as accurate as possible, even when provided k-rate argument inputs. After all, if the musician want's the savings of control rates, the UGen could simply be run at k-rate (currently `Index.ar` run with a k-rate `in` is equivalent to `K2A.ar(Index.kr)`), and leave it up to downstream UGens to take advantage of that efficiency gain (or not), effectively "upsampling" only at the last stage when audio is generated.
+So without guidance from a spec for UGens, it's up to the author to decide how to handle input/output rate mismatches. 
