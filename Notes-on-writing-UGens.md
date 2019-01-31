@@ -66,7 +66,11 @@ s.waitForBoot({ // ar out, kr arg
 		var vals = [ 10.0, 20.0, 30.0, 40.0 ];
 		Index.ar(
 			LocalBuf.newFrom(vals),
-			Line.kr(0, vals.size-1, (1  * s.options.blockSize / s.sampleRate)), // to the end on block 2
+			Line.kr(
+				0,            // start 
+				vals.size-1,  // end
+				(2  * s.options.blockSize / s.sampleRate) // to the end by block 3
+			),
 		)
 	}.loadToFloatArray(
 		(64*4 / s.sampleRate),     // store 4 blocks of output
