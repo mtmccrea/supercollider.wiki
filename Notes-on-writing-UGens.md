@@ -37,3 +37,32 @@ But the input buffer and output buffer actually share space in memory. So in fac
 
 **4.** and **5.** above could be safely swapped, it just depends on what makes most intuitive sense for your UGen. 
 The thing to understand about this is that the current output sample is a combination of the state of the previous frame, and some (but maybe not all or any) of the inputs.
+
+# k-rate interpolation
+SC doesn't seem to have a spec on when to interpolate k-rate inputs if the output is audio-rate. 
+
+Intuitively it seems interpolating most all k-rate inputs is desirable—that means the audio output will be more "accurate". If inputs are "stepped" every control period, that means to some degree the audio output will be stepped, introducing sidebands, noise, etc. The degree to which this is acceptable seems to be up to the author, though it would be good to keep an eye out for specs in other languages/plugins, etc...
+
+### An example:
+`Index` outputs the value of an array based on in `index` argument:
+```supercollider
+
+(
+s.waitForBoot({ // ar out, kr arg
+	{
+		var vals = [ 10.0, 20.0, 30.0, 40.0 ];
+		Index.ar(
+			LocalBuf.newFrom(vals),
+			Line.kr(0, vals.size-1, (1  * s.options.blockSize / s.sampleRate)), // to the end on block 2
+		)
+	}.loadToFloatArray((64*6 / s.sampleRate), action: {|arr| a  = arr});
+})
+)
+
+a[64..68] // beginning of block 2
+// -> FloatArray[ 20.0, 20.0, 20.0, 20.0, 20.0 ]
+
+a[126..130] // end of block 2 into beginning of block 3
+// -> FloatArray[ 20.0, 20.0, 40.0, 40.0, 40.0 ]
+```
+There's no interpolation of the k-rate `in` argument (the index into the array), so the output for the entire first block of 64 samples is `10.0`, the first value in the array, despite the fact that over
