@@ -91,3 +91,104 @@ The advantage of not interpolating is that you save operations by not incrementi
 On the other hand, one might argue that if the output is audio-rate, it's best to make the UGen as accurate as possible, even when provided k-rate inputs. I.e. always interpolate relevant k-rate inputs. (I tend toward this line of thiking.) After all, if the musician want's the savings of control rates, the UGen could simply be run at k-rate and leave it up to downstream UGens to take advantage of that efficiency gain (or not). This method serves the approach of "upsampling" control signals only at the last possible stage when actual audio output is generated. (Currently `Index.ar` run with a k-rate `in` is equivalent to `K2A.ar(Index.kr)`.)
 
 So without guidance from a spec for UGens, it's up to the author to decide how to handle input/output rate mismatches. 
+
+## Initializing the UGen: or, initialization sample vs. the first output sample.
+(from https://github.com/supercollider/supercollider/issues/4127)
+
+ This issue is more generally about setting the proper state of the UGen ahead of the initialization sample calculation, then restoring that state after the initialization sample calculation. Furthermore, some ideas on guidelines that should at some point be agreed on and committed to docs.
+
+### One illustrative example using `Osc` with a sine table:
+```supercollider
+(
+var p1, p2, buf1, buf2, numSampsToPlot = 10;
+fork ({
+	s = Server.local;
+	buf1 = Buffer.alloc(s, 8192, 1);
+	buf2 = Buffer.alloc(s, 8192, 1); // just for plotting
+
+	0.3.wait;
+	buf1.sine1(1.0, true, true, true);
+
+	// plot the source wavetable, not in wavetable format
+	buf2.sine1(1.0, true, false, true);
+	buf2.loadToFloatArray(action: {|arr|
+		var win = arr[0..numSampsToPlot-1].round(1e-7);
+		postf("Wavetable source\n>> %\n", win);
+		p1 = win.plot("Wavetable source, starts at t=0").plotMode_(\points)
+	});
+
+	p2 = {
+		Osc.ar(buf1.bufnum, (8192/s.sampleRate).reciprocal, 0)
+	}.plot(
+		numSampsToPlot+1/s.sampleRate,
+		bounds: p1.parent.bounds.left_(p1.parent.bounds.right)
+	).plotMode_(\points);
+	
+	// p.name_("Doesn't work"); // Plotter:name_ bug
+	p2.parent.name_("Osc UGen, starts at t=1");
+	
+	0.2.wait;
+	postf("Osc UGen\n>> %\n", p2.data[0][0..numSampsToPlot-1].round(1e-7));
+	x = p2
+}, AppClock)
+)
+
+/*
+Wavetable source
+>> [ 0.0, 0.000767, 0.001534, 0.002301, 0.003068, 0.0038349, 0.0046019, 0.0053689, 0.0061359, 0.0069029 ]
+Osc UGen
+>> [ 0.000767, 0.001534, 0.002301, 0.003068, 0.0038349, 0.0046019, 0.0053689, 0.0061359, 0.0069029, 0.0076698 ]
+*/
+```
+
+### Or simply, with `SinOsc`:
+```supercollider
+p = {SinOsc.kr(10, 0)}.plot(duration:0.02).plotMode_(\points);
+p.data;
+
+// >> [ [ 0.091058231890202, 0.18135985732079, 0.27015459537506, ...
+````
+
+**Expected Behavior:** 
+The first sample in both of the above examples should be `0`.
+
+**Current Behavior**
+What's happening here is that many UGens are initialized using `UGen_next(unit, 1)`, in order to provide downstream UGens with their proper initial input sample value. This generates the first sample **and advances the state of the UGen to sample 1, y(1)**.  This value is subsequently recalculated at the start of the first sample loop, i.e. **y(0)**, though the state of the UGen has been advanced ahead of it.
+
+In the case of `SinOsc`, the problem looks like this in the Ctor function:
+https://github.com/supercollider/supercollider/blob/f65a1ef7bfb100f4ccb7dcab3a6dff6826be4344/server/plugins/OscUGens.cpp#L1569-L1571
+
+and the fix looks like this:
+```supercollider
+	int32 initPhase = unit->m_phase; // store init state
+	SinOsc_next_ikk(unit, 1);
+	unit->m_phase = initPhase; // restore initial state
+```
+This is not the only approach to doing this correctly, and shouldn't be considered a one-size-fits all solution, but this works in lots of cases. The general approach is to store the state of any member variables before using `UGen_next(unit, 1)` to generate a first sample value, then restore that state afterwards.
+
+The problem is that this aspect of initializing UGens has been poorly documented, so authors have either reasoned through the initialization stage with their own solutions, followed other erroneous UGens, or lost sight of solutions that were previously modeled. Shaper, for example handles this with a dedicated function for calculating the first sample:
+https://github.com/supercollider/supercollider/blob/f65a1ef7bfb100f4ccb7dcab3a6dff6826be4344/server/plugins/OscUGens.cpp#L1143-L1153
+
+
+I'd like to invite a discussion on this to flush out anything I may have overlooked, and come up with a way forward.
+
+First, regarding documentation:
+- Clarify the role of initializing the UGen in documentation: Ditch the language of  "priming  the pump" (it's unspecific) and "calculating the first sample" (misleading).  Part of the role of the Ctor is to _temporarily_ set the output of ZOUT0(0) for downstream UGen initialization. This sample will be calculated _again_ as the first sample out.
+  - perhaps calling it an "initialization sample" or something similar would help distinguish it from the "first sample".
+
+I'll summarize what I've gathered from [#2333, #2343] and propose these guidelines for initializing UGens:
+- The **initialization sample and the first sample should be equal** and both represent the unit's
+output at time 0, y(0). Make no assumptions about how your signal will be used downstream (e.g. as a trigger). 
+   - It seems like this is the emerging consensus, I'm not clear on the argument against this aside from a [large effort to remedy the many UGens](https://github.com/supercollider/supercollider/pull/2864#issuecomment-299810967).
+- If the initialization sample represents anything other than y(0), it needs to be clearly documented as and exception to the rule, what it is and why.
+- For units requiring values for y(-1), y(-2), etc, it's the author's responsibility to 
+   - a) provide an interface to them. I'd consider this best practice: optional arguments to the UGen to directly provide these values. 
+     - See the `zi` argument in [scipy.signal.sosfilt](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.sosfilt.html), and 
+      - the `skip` argument in CSound's [tone](http://www.csounds.com/manual/html/tone.html).
+   - or b) set these manually with values that are sensible for the algorithm. 
+   In both cases, the decision should be clearly documented, both in the source and the help docs for the UGen.
+- Triggerd inputs should default to their "untriggered" state (usually the value 0) so as to
+be ready for a trigger on the first sample (at time 0);
+- If using your calculation function to calculate the ZOUT0(0), you must restore
+your unit's state properly so that this state will occur again when calculating the first sample.
+   - IOW, as shown above in the `SinOsc` fix, if your calculation function advances the state of member variables to time y(1), you need to follow up your call to `next(1)` in your constructor with resetting member variables to the state before calling `next(1)`.
