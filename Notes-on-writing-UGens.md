@@ -177,18 +177,18 @@ First, regarding documentation:
   - perhaps calling it an "initialization sample" or something similar would help distinguish it from the "first sample".
 
 I'll summarize what I've gathered from [#2333, #2343] and propose these guidelines for initializing UGens:
-- The **initialization sample and the first sample should be equal** and both represent the unit's
+1. The **initialization sample and the first sample should be equal** and both represent the unit's
 output at time 0, y(0). Make no assumptions about how your signal will be used downstream (e.g. as a trigger). 
    - It seems like this is the emerging consensus, I'm not clear on the argument against this aside from a [large effort to remedy the many UGens](https://github.com/supercollider/supercollider/pull/2864#issuecomment-299810967).
-- If the initialization sample represents anything other than y(0), it needs to be clearly documented as and exception to the rule, what it is and why.
-- For units requiring values for y(-1), y(-2), etc, it's the author's responsibility to 
+2. If the initialization sample represents anything other than y(0), it needs to be clearly documented as and exception to the rule, what it is and why.
+3. For units requiring values for y(-1), y(-2), etc, it's the author's responsibility to 
    - a) provide an interface to them. I'd consider this best practice: optional arguments to the UGen to directly provide these values. 
      - See the `zi` argument in [scipy.signal.sosfilt](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.sosfilt.html), and 
       - the `skip` argument in CSound's [tone](http://www.csounds.com/manual/html/tone.html).
    - or b) set these manually with values that are sensible for the algorithm. 
    In both cases, the decision should be clearly documented, both in the source and the help docs for the UGen.
-- Triggerd inputs should default to their "untriggered" state (usually the value 0) so as to
+4. Triggerd inputs should default to their "untriggered" state (usually the value 0) so as to
 be ready for a trigger on the first sample (at time 0);
-- If using your calculation function to calculate the ZOUT0(0), you must restore
+5. If using your calculation function to calculate the ZOUT0(0), you must restore
 your unit's state properly so that this state will occur again when calculating the first sample.
-   - IOW, as shown above in the `SinOsc` fix, if your calculation function advances the state of member variables to time y(1), you need to follow up your call to `next(1)` in your constructor with resetting member variables to the state before calling `next(1)`.
+   - IOW, as shown above in the `SinOsc` fix, if your calculation function `UGen_next(unit, 1)` advances the state of member variables by 1 frame, generating `y(0)`, in your constructor you need to follow up your call to `next(1)` by resetting member variables to the state before calling `next(1)`, so that the first sample output will again be y(0).
