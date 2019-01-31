@@ -41,6 +41,8 @@ The thing to understand about this is that the current output sample is a combin
 # k-rate interpolation
 SC doesn't seem to have a spec on when to interpolate k-rate inputs if the output is audio-rate. 
 
+(review SC book Ch. 25)
+
 Intuitively it seems interpolating most all k-rate inputs is desirable—that means the audio output will be more "accurate". If inputs are "stepped" every control period, that means to some degree the audio output will be stepped, introducing sidebands, noise, etc. The degree to which this is acceptable seems to be up to the author, though it would be good to keep an eye out for specs in other languages/plugins, etc...
 
 ### An example:
@@ -66,7 +68,10 @@ s.waitForBoot({ // ar out, kr arg
 			LocalBuf.newFrom(vals),
 			Line.kr(0, vals.size-1, (1  * s.options.blockSize / s.sampleRate)), // to the end on block 2
 		)
-	}.loadToFloatArray((64*4 / s.sampleRate), action: {|arr| a  = arr});
+	}.loadToFloatArray(
+		(64*4 / s.sampleRate),     // store 4 blocks of output
+		action: { |arr| a  = arr }
+	);
 })
 )
 
