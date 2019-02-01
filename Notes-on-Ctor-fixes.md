@@ -1,6 +1,9 @@
 
 _Notes on other changes or observations not directly related to init sample_
 
+Jump to
+- (lfugens)[#lfugens]
+- (Notes-on-Ctor-fixes#oscugens)
 ## LFUGens
 
 - [x] Vibrato
