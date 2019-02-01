@@ -192,3 +192,26 @@ be ready for a trigger on the first sample (at time 0);
 5. If using your calculation function to calculate the ZOUT0(0), you must restore
 your unit's state properly so that this state will occur again when calculating the first sample.
    - IOW, as shown above in the `SinOsc` fix, if your calculation function `UGen_next(unit, 1)` advances the state of member variables by 1 frame, generating `y(0)`, in your constructor you need to follow up your call to `next(1)` by resetting member variables to the state before calling `next(1)`, so that the first sample output will again be y(0).
+
+## Calculation functions: Input rates, output rates, rate checking.
+### How many rates to support? A calc function for each combination?
+All input rates should be considered when designing the calculation functions. Ideally there would be a calculation function for every combination of input/output rate. Though this can quickly turn into many calculation functions. 
+
+Some calculation functions can serve multiple purposes, though, because they are called with the `inNumSamples` argument, which tells it how many times to iterate to generate output samples. For example, an audio-rate UGen will have a calculation function that accommodates all of its input arguments being audio-rate. This function may also be set as the calculation function for the control-rate output version of the UGen, because although the calc function will be reading inputs from an input pointer 
+```
+const float * in = IN(0)
+```
+as opposed to dereferencing the first value in the input buffer with `IN0(0)`, which is typical in k-rate calc functions, the effect is the same because the sample loop in the audio-rate calc function will only iterate 1 time.
+
+There's no one-size-fits-all pattern, but some forethought can lead to some clever optimizations.
+
+### Rate checking:
+For some UGens it doesn't make much sense to support all possible input rates. An obvious case is that control-rate UGens don't need to support audio-rate inputs. But unless you explicitly catch this case and handle it, you may get unexpected results, or an error.
+
+**An example of an existing problem:**
+
+"Index" UGens: `Index`, `IndexL`, `FoldIndex`, etc., and likely others, error out (in a non-descriptive way) when a `kr` rate UGen receives an `ar` input:
+_File '/Users/admin/Library/Application Support/SuperCollider/tmp/-9878902' could not be opened: Format not recognised._
+There should be rate checking.
+
+**TODO:** add a list of methods used for rate checking.
