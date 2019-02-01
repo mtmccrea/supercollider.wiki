@@ -104,10 +104,10 @@ first index of weights to always be output (`0`).
 And, both `ak` and `k` calc functions refactored to only aggregate `maxSum` if a trigger occurs—it’s not
 needed otherwise.
 
-- [ ] Index
-- [ ] IndexL
-- [ ] FoldIndex
-- [ ] WrapIndex
+- [x] Index _OK_ [note doesn't interp k-rate arg at a-rate](https://github.com/mtmccrea/supercollider/wiki/Notes-on-writing-UGens#k-rate-interpolation)
+- [x] IndexL _OK_ note doesn't interp k-rate arg at a-rate
+- [x] FoldIndex _OK_ note doesn't interp k-rate arg at a-rate
+- [x] WrapIndex _OK_ note doesn't interp k-rate arg at a-rate
 - [ ] Shaper
 - [ ] DetectIndex
 - [ ] IndexInBetween
