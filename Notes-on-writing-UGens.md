@@ -8,6 +8,7 @@ A collection of topics on writing `UGen`s. This isn't meant as a linear tutorial
   - [In-place operation](#in-place-operation)
   - [k-rate interpolation](#k-rate-interpolation)
   - [Input rates, output, rates, rate checking](#input-rates-output-rates-rate-checking)
+  - [Multi-channel inputs and outputs](#Multi-channel-inputs-and-outputs)
 
 # Initializing the UGen
 ## Initialization sample vs. the first output sample
