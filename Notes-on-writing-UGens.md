@@ -1,101 +1,20 @@
-# General pattern
-## The basics
-The most basic pattern for the sample-generating loop looks like:
+A collection of topics on writing `UGen`s. This isn't meant as a linear tutorial, just observations and pointers gathered along the way...
 
-~ begin the sample loop iteration
-1. read in the state of the UGen
-2. calculate and write out the current output value
-3. advance the UGen state based on the new inputs to prepare for next sample iteration
+- [Initializing the UGen](Initializing-the-UGen)
+  - [Initialization sample vs. the first output sample](Initialization–sample–vs.–the–first-output-sample)
+  - [Steps toward specifying proper UGen initialization](Steps-toward-specifying-proper-UGen-initialization)
+- [Calculation functions](calculation-functions)
+  - [Order of operations](order-of-operations) 
+  - [In-place operation](in-place-operation)
+  - [k-rate interpolation](k-rate-interpolation)
+  - [Input rates, output, rates, rate checking](input-rates-output-rates-rate-checking)
 
-~ end sample loop iteration
+# Initializing the UGen
+## Initialization sample vs. the first output sample
 
-But there are conceptual considerations regarding when in the sample calculation loop the inputs to the UGen are used.
- 
-## How inputs affect the state: this output frame or the next?
-The most obvious input to a UGen which would affect the current frame's output is audio signal input. The audio signal sample is read in, the state of the UGen is imparted on this input, and it is written out in the current frame.
-A trigger is another example: A trigger input likely impacts the current frame's output. For example, `Phasor`'s first argument is `trig`, which is a trigger that resets the phasor to it's start position. So despite the phase increment calculated for this frame's output sample on the _previous_ frame, the trigger input overrides this state, resets the phasor and causes the output sample to be the value of the `startPos` input. After this output is determined, but still in this sample iteration, the phase is incremented to ready the state of the UGen for the next output frame.
-
-However, when an input is something like `freq`, a new state for this input won't "take effect" until the next frame. This is because `freq` affects the _rate of change_ of the `phase` pointer value. So the current output sample will be a result of the `UGen`s state on the previous sample period (i.e. phase was advanced based on the previous frame's `freq`). The new frequency input will now be used to calculate how much the phase advances to determine the _next_ sample. (Frequency, being a rate of change, needs time to accumulate to mean anything.)
-
-## In-place operation
-Based on the description above, it might seem like there are many cases where the order of operations in a `UGen` would be:
-1. Read the state of the UGen, as set on the previous frame, storing the state in local variables.
-2. Write the sample output based on the current state.
-2. Read the inputs.
-3. Use the inputs to calculate the new state.
-4. Save the state for the next frame.
-
-But the input buffer and output buffer actually share space in memory. So in fact if you write the outputs first, you would be overwriting the inputs, and when you then read the input, you'd be reading in the value you just wrote to the output. This allows for efficient _in-place operation_ in the UGen graph inside SynthDef as each UGen passes its output on the input of the next, and so on. For this reason, you need read the inputs before writing the outputs. This likely requires storing inputs into variables local to the sample loop. So the order actually looks something like this:
-
-1. Read the "current" state of the UGen, as calculated in the previous frame, storing the state in local variables.
-2. Read the inputs, storing the state in local variables.
-3. Process any inputs that impact the output of the current frame (e.g. did a trigger occur on input 3? yes? set the output to the reset position and reset the phase pointer).
-
-(after this point the order is less important)
-4. Write out the output sample(s) of the current frame based on the state that was read in and any inputs that affect the current output.
-5. Advance the UGen's state for the next frame, based on new inputs (e.g. phase pointer advances based on the frequency).
-
-**4.** and **5.** above could be safely swapped, it just depends on what makes most intuitive sense for your UGen. 
-The thing to understand about this is that the current output sample is a combination of the state of the previous frame, and some (but maybe not all or any) of the inputs.
-
-# k-rate interpolation
-SC doesn't seem to have a spec on when to interpolate k-rate inputs if the output is audio-rate. 
-
-(review SC book Ch. 25)
-
-Intuitively it seems interpolating most all k-rate inputs is desirable—that means the audio output will be more "accurate". If inputs are "stepped" every control period, that means to some degree the audio output will be stepped, introducing sidebands, noise, etc. The degree to which this is acceptable seems to be up to the author, though it would be good to keep an eye out for specs in other languages/plugins, etc...
-
-### An example:
-`Index` outputs the value of an array based on in `index` argument.
-There's no interpolation of the k-rate `in` argument. Here's part of the calculation function in `Line` used for a k-rate `in` argument (`Line_next_k`):
-```
-        // ...
-	int32 index = (int32)ZIN0(1);
-
-	index = sc_clip(index, 0, maxindex);
-	float val = table[index];            // output value calculated only once, before the sample loop
-	LOOP1(inNumSamples,
-		ZXP(out) = val;              // same value written out to every frame in the block
-	);
-```
-Now an example of the output:
-```supercollider
-(
-s.waitForBoot({ // ar out, kr arg
-	{
-		var vals = [ 10.0, 20.0, 30.0, 40.0 ];
-		Index.ar(
-			LocalBuf.newFrom(vals),
-			Line.kr(
-				0,            // start 
-				vals.size-1,  // end
-				(2  * s.options.blockSize / s.sampleRate) // to the end by block 3
-			),
-		)
-	}.loadToFloatArray(
-		(64*4 / s.sampleRate),     // store 4 blocks of output
-		action: { |arr| a  = arr }
-	);
-})
-)
-
-a[64..68] // beginning of block 2
-// -> FloatArray[ 20.0, 20.0, 20.0, 20.0, 20.0 ]
-
-a[126..130] // end of block 2 into beginning of block 3
-// -> FloatArray[ 20.0, 20.0, 40.0, 40.0, 40.0 ]
-```
-Because the `in` argument (the index into the array) isn't interpolated over the block, the output jumps from `20.0` on block 2, to `40.0` on block 3. The more accurate result would have been at some point midway through block two, the output would have crossed to `30.0`, then to `40.0`. 
-The advantage of not interpolating is that you save operations by not incrementing the index by a slope value and looking up that value in `table` on every frame. Interpolating the index argument increases accuracy, but the cost of that accuracy gain may make the savings of k-rate input negligible compared to simply an audio-rate input. It seems the author judged that if you want this level of accuracy, you should provide an audio-rate input signal to the `in` argument.
-
-On the other hand, one might argue that if the output is audio-rate, it's best to make the UGen as accurate as possible, even when provided k-rate inputs. I.e. always interpolate relevant k-rate inputs. (I tend toward this line of thiking.) After all, if the musician want's the savings of control rates, the UGen could simply be run at k-rate and leave it up to downstream UGens to take advantage of that efficiency gain (or not). This method serves the approach of "upsampling" control signals only at the last possible stage when actual audio output is generated. (Currently `Index.ar` run with a k-rate `in` is equivalent to `K2A.ar(Index.kr)`.)
-
-So without guidance from a spec for UGens, it's up to the author to decide how to handle input/output rate mismatches. 
-
-## Initializing the UGen: or, initialization sample vs. the first output sample.
 (from https://github.com/supercollider/supercollider/issues/4127)
 
- This issue is more generally about setting the proper state of the UGen ahead of the initialization sample calculation, then restoring that state after the initialization sample calculation. Furthermore, some ideas on guidelines that should at some point be agreed on and committed to docs.
+This issue is more generally about setting the proper state of the UGen ahead of the initialization sample calculation, then restoring that state after the initialization sample calculation. Furthermore, some ideas on guidelines that should at some point be agreed on and committed to docs.
 
 ### One illustrative example using `Osc` with a sine table:
 ```supercollider
@@ -169,8 +88,7 @@ This is not the only approach to doing this correctly, and shouldn't be consider
 The problem is that this aspect of initializing UGens has been poorly documented, so authors have either reasoned through the initialization stage with their own solutions, followed other erroneous UGens, or lost sight of solutions that were previously modeled. Shaper, for example handles this with a dedicated function for calculating the first sample:
 https://github.com/supercollider/supercollider/blob/f65a1ef7bfb100f4ccb7dcab3a6dff6826be4344/server/plugins/OscUGens.cpp#L1143-L1153
 
-
-I'd like to invite a discussion on this to flush out anything I may have overlooked, and come up with a way forward.
+### Steps toward specifying proper UGen initialization
 
 First, regarding documentation:
 - Clarify the role of initializing the UGen in documentation: Ditch the language of  "priming  the pump" (it's unspecific) and "calculating the first sample" (misleading).  Part of the role of the Ctor is to _temporarily_ set the output of ZOUT0(0) for downstream UGen initialization. This sample will be calculated _again_ as the first sample out.
@@ -193,7 +111,106 @@ be ready for a trigger on the first sample (at time 0);
 your unit's state properly so that this state will occur again when calculating the first sample.
    - IOW, as shown above in the `SinOsc` fix, if your calculation function `UGen_next(unit, 1)` advances the state of member variables by 1 frame, generating `y(0)`, in your constructor you need to follow up your call to `next(1)` by resetting member variables to the state before calling `next(1)`, so that the first sample output will again be y(0).
 
-## Calculation functions: Input rates, output rates, rate checking.
+
+# Calculation functions
+
+## Order of operations 
+**The general pattern**
+The most basic pattern for the sample-generating loop looks like:
+
+~ begin the sample loop iteration
+1. read in the state of the UGen
+2. calculate and write out the current output value
+3. advance the UGen state based on the new inputs to prepare for next sample iteration
+
+~ end sample loop iteration
+
+But there are conceptual considerations regarding when in the sample calculation loop the inputs to the UGen are used.
+ 
+## How inputs affect the UGen's state
+#### This output frame or the next?
+The most obvious input to a UGen which would affect the current frame's output is audio signal input. The audio signal sample is read in, the state of the UGen is imparted on this input, and it is written out in the current frame.
+A trigger is another example: A trigger input likely impacts the current frame's output. For example, `Phasor`'s first argument is `trig`, which is a trigger that resets the phasor to it's start position. So despite the phase increment calculated for this frame's output sample on the _previous_ frame, the trigger input overrides this state, resets the phasor and causes the output sample to be the value of the `startPos` input. After this output is determined, but still in this sample iteration, the phase is incremented to ready the state of the UGen for the next output frame.
+
+However, when an input is something like `freq`, a new state for this input won't "take effect" until the next frame. This is because `freq` affects the _rate of change_ of the `phase` pointer value. So the current output sample will be a result of the `UGen`s state on the previous sample period (i.e. phase was advanced based on the previous frame's `freq`). The new frequency input will now be used to calculate how much the phase advances to determine the _next_ sample. (Frequency, being a rate of change, needs time to accumulate to mean anything.)
+
+## In-place operation
+Based on the description above, it might seem like there are many cases where the order of operations in a `UGen` would be:
+1. Read the state of the UGen, as set on the previous frame, storing the state in local variables.
+2. Write the sample output based on the current state.
+2. Read the inputs.
+3. Use the inputs to calculate the new state.
+4. Save the state for the next frame.
+
+But the input buffer and output buffer actually share space in memory. So in fact if you write the outputs first, you would be overwriting the inputs, and when you then read the input, you'd be reading in the value you just wrote to the output. This allows for efficient _in-place operation_ in the UGen graph inside SynthDef as each UGen passes its output on the input of the next, and so on. For this reason, you need read the inputs before writing the outputs. This likely requires storing inputs into variables local to the sample loop. So the order actually looks something like this:
+
+1. Read the "current" state of the UGen, as calculated in the previous frame, storing the state in local variables.
+2. Read the inputs, storing the state in local variables.
+3. Process any inputs that impact the output of the current frame (e.g. did a trigger occur on input 3? yes? set the output to the reset position and reset the phase pointer).
+
+(after this point the order is less important)
+4. Write out the output sample(s) of the current frame based on the state that was read in and any inputs that affect the current output.
+5. Advance the UGen's state for the next frame, based on new inputs (e.g. phase pointer advances based on the frequency).
+
+**4.** and **5.** above could be safely swapped, it just depends on what makes most intuitive sense for your UGen. 
+The thing to understand about this is that the current output sample is a combination of the state of the previous frame, and some (but maybe not all or any) of the inputs.
+
+## k-rate interpolation
+SC doesn't seem to have a spec on when to interpolate k-rate inputs if the output is audio-rate. 
+
+(review SC book Ch. 25)
+
+Intuitively it seems interpolating most all k-rate inputs is desirable—that means the audio output will be more "accurate". If inputs are "stepped" every control period, that means to some degree the audio output will be stepped, introducing sidebands, noise, etc. The degree to which this is acceptable seems to be up to the author, though it would be good to keep an eye out for specs in other languages/plugins, etc...
+
+### An example:
+`Index` outputs the value of an array based on in `index` argument.
+There's no interpolation of the k-rate `in` argument. Here's part of the calculation function in `Line` used for a k-rate `in` argument (`Line_next_k`):
+```
+        // ...
+	int32 index = (int32)ZIN0(1);
+
+	index = sc_clip(index, 0, maxindex);
+	float val = table[index];            // output value calculated only once, before the sample loop
+	LOOP1(inNumSamples,
+		ZXP(out) = val;              // same value written out to every frame in the block
+	);
+```
+Now an example of the output:
+```supercollider
+(
+s.waitForBoot({ // ar out, kr arg
+	{
+		var vals = [ 10.0, 20.0, 30.0, 40.0 ];
+		Index.ar(
+			LocalBuf.newFrom(vals),
+			Line.kr(
+				0,            // start 
+				vals.size-1,  // end
+				(2  * s.options.blockSize / s.sampleRate) // to the end by block 3
+			),
+		)
+	}.loadToFloatArray(
+		(64*4 / s.sampleRate),     // store 4 blocks of output
+		action: { |arr| a  = arr }
+	);
+})
+)
+
+a[64..68] // beginning of block 2
+// -> FloatArray[ 20.0, 20.0, 20.0, 20.0, 20.0 ]
+
+a[126..130] // end of block 2 into beginning of block 3
+// -> FloatArray[ 20.0, 20.0, 40.0, 40.0, 40.0 ]
+```
+Because the `in` argument (the index into the array) isn't interpolated over the block, the output jumps from `20.0` on block 2, to `40.0` on block 3. The more accurate result would have been at some point midway through block two, the output would have crossed to `30.0`, then to `40.0`. 
+The advantage of not interpolating is that you save operations by not incrementing the index by a slope value and looking up that value in `table` on every frame. Interpolating the index argument increases accuracy, but the cost of that accuracy gain may make the savings of k-rate input negligible compared to simply an audio-rate input. It seems the author judged that if you want this level of accuracy, you should provide an audio-rate input signal to the `in` argument.
+
+On the other hand, one might argue that if the output is audio-rate, it's best to make the UGen as accurate as possible, even when provided k-rate inputs. I.e. always interpolate relevant k-rate inputs. (I tend toward this line of thiking.) After all, if the musician want's the savings of control rates, the UGen could simply be run at k-rate and leave it up to downstream UGens to take advantage of that efficiency gain (or not). This method serves the approach of "upsampling" control signals only at the last possible stage when actual audio output is generated. (Currently `Index.ar` run with a k-rate `in` is equivalent to `K2A.ar(Index.kr)`.)
+
+So without guidance from a spec for UGens, it's up to the author to decide how to handle input/output rate mismatches. 
+
+
+## Input rates, output rates, rate checking
 ### How many rates to support? A calc function for each combination?
 All input rates should be considered when designing the calculation functions. Ideally there would be a calculation function for every combination of input/output rate. Though this can quickly turn into many calculation functions. 
 
