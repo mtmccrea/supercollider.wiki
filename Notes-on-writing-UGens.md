@@ -1,7 +1,7 @@
 A collection of topics on writing `UGen`s. This isn't meant as a linear tutorial, just observations and pointers gathered along the way...
 
 - [Initializing the UGen](#Initializing-the-UGen)
-  - [Initialization sample vs. the first output sample](#Initialization–sample–vs.–the–first-output-sample)
+  - [Initialization sample vs. the first output sample](#Initialization–sample–vs–the–first-output-sample)
   - [Steps toward specifying proper UGen initialization](#Steps-toward-specifying-proper-UGen-initialization)
 - [Calculation functions](#calculation-functions)
   - [Order of operations](#order-of-operations) 
