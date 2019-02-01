@@ -109,8 +109,8 @@ needed otherwise.
 - [x] FoldIndex _OK_ note doesn't interp k-rate arg at a-rate
 - [x] WrapIndex _OK_ note doesn't interp k-rate arg at a-rate
 - [ ] Shaper
-- [ ] DetectIndex
-- [ ] IndexInBetween
+- [x] DetectIndex _Fixed an edge case: uninitialized member var in constructor_
+- [x] IndexInBetween _OK_
 - [ ] FSinOsc
 - [ ] PsinGrain
 - [ ] SinOsc
