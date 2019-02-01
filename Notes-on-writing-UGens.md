@@ -212,6 +212,9 @@ For some UGens it doesn't make much sense to support all possible input rates. A
 
 "Index" UGens: `Index`, `IndexL`, `FoldIndex`, etc., and likely others, error out (in a non-descriptive way) when a `kr` rate UGen receives an `ar` input:
 _File '/Users/admin/Library/Application Support/SuperCollider/tmp/-9878902' could not be opened: Format not recognised._
-There should be rate checking.
+
+There should be rate checking in either the `_Ctor` to handle this gracefully, or in the SC class definition.
+
+_Question:_ is there guidance on what rates "should" be supported in existing resources?
 
 **TODO:** add a list of methods used for rate checking.
