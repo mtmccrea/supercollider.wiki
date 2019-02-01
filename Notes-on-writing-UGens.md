@@ -218,3 +218,36 @@ There should be rate checking in either the `_Ctor` to handle this gracefully, o
 _Question:_ is there guidance on what rates "should" be supported in existing resources?
 
 **TODO:** add a list of methods used for rate checking.
+
+
+## Multi-channel inputs and outputs
+
+I've set up a template for reading inputs that are arrays of variable size, and multichannel output, [here](https://github.com/mtmccrea/MultiInOut-UGen).
+
+### gotcha with `.dup` and `!`
+An edge case gotcha that came up involves reading inputs and setting outputs in a loop in which each output successively fed into the neighboring input. This was because the inputs were a multichannel signal created with `.dup(size)`. Here's an example using `MultiInOut`, the source for which is linked above.
+```supercollider
+
+(
+d = SynthDef(\testMulti, {
+	
+	/* BREAKS: One UGen is created, with 5 pointers to it's location */
+	var in = DC.ar(1).dup(5);
+	
+	/* OK: 5 distinct UGens are created via multichannel expansion */
+	// var in = DC.ar(1.dup(5)); 	
+
+	Out.ar(2, 
+		MultiInOut.ar(in, modFreq: 5, modDepth: 0.5);
+	);
+})
+)
+
+/* Observe the graph! */
+d.dumpUGens
+// -> ...
+// [ 0_DC, audio, [ 1 ] ]
+// [ 1_MultiInOut, audio, [ 5, 0.5, 0_DC[0], 0_DC[0], 0_DC[0], 0_DC[0], 0_DC[0] ] ]
+// [ 2_Out, audio, [ 2, 1_MultiInOut[0], 1_MultiInOut[1], 1_MultiInOut[2], 1_MultiInOut[3], 1_MultiInOut[4] ] ]
+```
+Note all of the `0_DC[0]` in the `MultiInOut` inputs of MultiInOut. You can see that each channel is actually pointing to the same place, so on account of the [in-place operation](#in-place-operation) of UGen, if you read input and write output in a single loop, the output of channel 1 will be read into the input of channel 2, etc.  Note this is an edge case specific to duplicated channels created with `.dup(size)` or `mySignal ! size` (which are equivalent).
