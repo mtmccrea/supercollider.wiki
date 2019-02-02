@@ -53,17 +53,17 @@ Note: repeated code removed from setcalc
 - [x] Clip _OK: uses next_ii to init_
 - [x] Wrap
 
-_OK but filed_ [#4261](https://github.com/supercollider/supercollider/issues/4261)
+_OK bug filed_ [#4261](https://github.com/supercollider/supercollider/issues/4261)
 - [x] Fold 
-_OK but filed_ [#4261](https://github.com/supercollider/supercollider/issues/4261)
+_OK bug filed_ [#4261](https://github.com/supercollider/supercollider/issues/4261)
 - [x] Unwrap
 - [x] ModDif _OK_
 - [x] AmpComp _OK_
 - [x] AmpCompA _OK_
 - [x] InRect 
-_OK, but filed_ [#4228](https://github.com/supercollider/supercollider/issues/4228)
+_OK, bug filed_ [#4228](https://github.com/supercollider/supercollider/issues/4228)
 - [x] InRange 
-_OK, but filed_ [#4228](https://github.com/supercollider/supercollider/issues/4228)
+_OK, bug filed_ [#4228](https://github.com/supercollider/supercollider/issues/4228)
 - [x] Trapezoid _does't actually exist_
 - [x] A2K _OK_
 - [x] EnvGen _should be reviewed? see below_
