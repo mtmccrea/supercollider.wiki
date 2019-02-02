@@ -112,7 +112,7 @@ needed otherwise.
 - [x] IndexL _OK_ note doesn't interp k-rate arg at a-rate
 - [x] FoldIndex _OK_ note doesn't interp k-rate arg at a-rate
 - [x] WrapIndex _OK_ note doesn't interp k-rate arg at a-rate
-- [x] Shaper _FIXED:_ `next_kr` calc function and initializing `mPrevIn` (see "test shaper.scd") 2bf9862ccde8bb97cf3ec0d82c5c0da390ad13a5
+- [x] Shaper _FIXED:_ `next_kr` calc function and initializing `mPrevIn` (see "test shaper.scd") [here](https://github.com/mtmccrea/supercollider/commit/2bf9862ccde8bb97cf3ec0d82c5c0da390ad13a5)
 - [x] DetectIndex _Fixed an edge case: uninitialized member var in constructor_
 - [x] IndexInBetween _OK_
 - [ ] FSinOsc
