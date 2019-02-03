@@ -115,7 +115,7 @@ needed otherwise.
 - [x] Shaper _FIXED:_ `next_kr` calc function and initializing `mPrevIn` (see "test shaper.scd") and [here](https://github.com/mtmccrea/supercollider/commit/2bf9862ccde8bb97cf3ec0d82c5c0da390ad13a5)
 - [x] DetectIndex _Fixed an edge case: uninitialized member var in constructor_
 - [x] IndexInBetween _OK_
-- [ ] FSinOsc
+- [x] FSinOsc _Fixed:_ proper calc of init sample: was outputting y(-1) for init sample and setting y(-1) to y(0) and y(-2) to y(-1)
 - [ ] PsinGrain
 - [ ] SinOsc
 - [ ] Osc
