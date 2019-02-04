@@ -119,7 +119,7 @@ needed otherwise.
 - [x] PsinGrain _FIXED:_  fix init/first sample in ctor
 - [x] SinOsc _FIXED:_ call proper calc functions for init sample based on input rates. Reset state for first sample.
 - [x] SinOscFB _FIXED:_ reset ctor state
-- [ ] Osc
+- [x] Osc _FIXED:_ same as SinOsc
 - [ ] OscN
 - [ ] COsc
 - [ ] VOsc
