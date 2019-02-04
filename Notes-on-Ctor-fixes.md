@@ -120,7 +120,7 @@ needed otherwise.
 - [x] SinOsc _FIXED:_ call proper calc functions for init sample based on input rates. Reset state for first sample.
 - [x] SinOscFB _FIXED:_ reset ctor state
 - [x] Osc _FIXED:_ same as SinOsc
-- [ ] OscN
+- [x] OscN _FIXED:_ same as SinOsc
 - [ ] COsc
 - [ ] VOsc
 - [ ] Formant
