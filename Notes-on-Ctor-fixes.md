@@ -118,7 +118,7 @@ needed otherwise.
 - [x] FSinOsc _FIXED:_ proper calc of init sample: was outputting y(-1) for init sample and setting y(-1) to y(0) and y(-2) to y(-1)
 - [x] PsinGrain _FIXED:_  fix init/first sample in ctor
 - [x] SinOsc _FIXED:_ call proper calc functions for init sample based on input rates. Reset state for first sample.
-- [ ] SinOscFB
+- [x] SinOscFB _FIXED:_ reset ctor state
 - [ ] Osc
 - [ ] OscN
 - [ ] COsc
