@@ -113,11 +113,12 @@ needed otherwise.
 - [x] FoldIndex _OK_ note doesn't interp k-rate arg at a-rate
 - [x] WrapIndex _OK_ note doesn't interp k-rate arg at a-rate
 - [x] Shaper _FIXED:_ `next_kr` calc function and initializing `mPrevIn` (see "test shaper.scd") and [here](https://github.com/mtmccrea/supercollider/commit/2bf9862ccde8bb97cf3ec0d82c5c0da390ad13a5)
-- [x] DetectIndex _Fixed an edge case: uninitialized member var in constructor_
+- [x] DetectIndex _FIXED:_ Fix an edge case: uninitialized member var in constructor
 - [x] IndexInBetween _OK_
-- [x] FSinOsc _Fixed:_ proper calc of init sample: was outputting y(-1) for init sample and setting y(-1) to y(0) and y(-2) to y(-1)
-- [ ] PsinGrain
-- [ ] SinOsc
+- [x] FSinOsc _FIXED:_ proper calc of init sample: was outputting y(-1) for init sample and setting y(-1) to y(0) and y(-2) to y(-1)
+- [x] PsinGrain _FIXED:_  fix init/first sample in ctor
+- [x] SinOsc _FIXED:_ call proper calc functions for init sample based on input rates. Reset state for first sample.
+- [ ] SinOscFB
 - [ ] Osc
 - [ ] OscN
 - [ ] COsc
