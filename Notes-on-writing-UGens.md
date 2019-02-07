@@ -116,15 +116,43 @@ your unit's state properly so that this state will occur again when calculating 
 
 ### Catching unexpected input values
 
+You could send all kinds of values into a UGen's inputs, and your UGen should check for these if it doesn't know how to, e.g., consume a `NaN`.
+
+In the `MovingXCtorHelper` example in the [next section](#allocating-memory), you'll see a few checks, which will error out if any answer `true`:
+
+| test  | description |
+| ------------- | ------------- |
+| `ZIN0(2) < 1`  | maximum summing window size can't be less than 1 sample  |
+| `ZIN0(2) > std::numeric_limits<int>::max()`  | maximum summing window size can't be larger than integer resolution  |
+| `!std::isfinite(ZIN0(2))` | maximum window size must be finite, i.e. not `NaN` or `inf` |
 
 ### Allocating memory
 
-A few things to look out for when allocating memory
+A few things to look out for when allocating memory.
+The basic allocation in the constructor looks like this:
+```
+unit->myArray  = (float*)RTAlloc(unit->mWorld, sizeOfArray * sizeof(float));
+```
+In this case the data stored are `float`s, so the returned type is `float *`, though the data type could be another type.
+
+Importantly, this isn't guaranteed to succeed, if, for example, there isn't enough memory available. So after trying to allocate this memory, you need to check that it succeeded, and if not, exit gracefully. The pattern for that is in the following example.
+
+Also note that if there are other points of failure, say catching bad input values, the UGen will still be instantiated and run, but will (likely) just be outputting `0`s, assuming the response to the bad values is to 
+```
+SETCALC(*ClearUnitOutputs);
+ClearUnitOutputs(unit, 1);
+unit->mDone = true;
+return;
+```
+If this error is caught and the constructor returns before a member variable is assigned, any future access to that member variable will be undefined behavior. So if there is a risk that any of the variables will still be called after the constructor, these should be initialized to `nullptr` before any error checking is done.
+This is the case in the following example with `unit->msquares`. An early version of the Ctor didn't initialize this member variable, and when an input error was caught, the synth started, and when subsequently `cmd + .` was called, the server crashed because the Dtor tried freeing `unit->msquares`, which was uninitialized.
+
 ```
 inline void MovingXCtorHelper( MovingX* unit, UnitCalcFunc calcFunc )
 {
     unit->msquares = nullptr; // in case we error out before msquares is assigned
 
+    // check that input values are sane
     if (ZIN0(2) < 1 || ZIN0(2) > std::numeric_limits<int>::max() || !std::isfinite(ZIN0(2))) {
         Print("MovingSum/Average Error:\n\t'maxsamp' argument must be >= 1, and within integer resolution.\n\tReceived: %f\n", ZIN0(2));
         SETCALC(*ClearUnitOutputs);
@@ -153,7 +181,12 @@ inline void MovingXCtorHelper( MovingX* unit, UnitCalcFunc calcFunc )
         }
         return;
     }
-// ...
+
+    // zero the summing buffer
+    for (int i=0; i < unit->maxSamps; ++i)
+        unit->msquares[i] = 0.f;
+
+    ZOUT0(0) = ZIN0(0); // note, not actual init sample, just here for brevity (this wouldn't be correct for Moving Average).
 }
 ```
 
