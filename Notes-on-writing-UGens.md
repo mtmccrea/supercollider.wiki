@@ -3,6 +3,8 @@ A collection of topics on writing `UGen`s. This isn't meant as a linear tutorial
 - [Initializing the UGen](#Initializing-the-UGen)
   - [Initialization sample vs. the first output sample](#initialization-sample-vs-the-first-output-sample)
   - [Steps toward specifying proper UGen initialization](#steps-toward-specifying-proper-UGen-initialization)
+  - [Allocating memory](#allocating-memory)
+  - [Catching unexpected input values](#catching-unexpected-input-values)
 - [Calculation functions](#calculation-functions)
   - [Order of operations](#order-of-operations) 
   - [In-place operation](#in-place-operation)
@@ -112,6 +114,48 @@ be ready for a trigger on the first sample (at time 0);
 your unit's state properly so that this state will occur again when calculating the first sample.
    - IOW, as shown above in the `SinOsc` fix, if your calculation function `UGen_next(unit, 1)` advances the state of member variables by 1 frame, generating `y(0)`, in your constructor you need to follow up your call to `next(1)` by resetting member variables to the state before calling `next(1)`, so that the first sample output will again be y(0).
 
+### Catching unexpected input values
+
+
+### Allocating memory
+
+A few things to look out for when allocating memory
+```
+inline void MovingXCtorHelper( MovingX* unit, UnitCalcFunc calcFunc )
+{
+    unit->msquares = nullptr; // in case we error out before msquares is assigned
+
+    if (ZIN0(2) < 1 || ZIN0(2) > std::numeric_limits<int>::max() || !std::isfinite(ZIN0(2))) {
+        Print("MovingSum/Average Error:\n\t'maxsamp' argument must be >= 1, and within integer resolution.\n\tReceived: %f\n", ZIN0(2));
+        SETCALC(*ClearUnitOutputs);
+        ClearUnitOutputs(unit, 1);
+        unit->mDone = true;
+        return;
+    }
+
+    unit->mCalcFunc = calcFunc;
+
+    unit->maxSamps  = (int) ZIN0(2);
+    unit->nsamps    = sc_clip((int) ZIN0(1), 1, unit->maxSamps);
+    unit->msum      = 0.0f;
+    unit->msum2     = 0.0f;
+    unit->resetCounter = 0;
+    unit->head      = 0;    // first write position
+    unit->tail      = unit->maxSamps - unit->nsamps;
+    unit->reset     = false;
+    unit->msquares  = (float*)RTAlloc(unit->mWorld, unit->maxSamps * sizeof(float));
+
+    if (unit->msquares == nullptr) {
+        SETCALC(*ClearUnitOutputs);
+        ClearUnitOutputs(unit, 1);
+        if (unit->mWorld->mVerbosity > -2) {
+            Print("Failed to allocate memory for MovingSum/Average\n");
+        }
+        return;
+    }
+// ...
+}
+```
 
 # Calculation functions
 
