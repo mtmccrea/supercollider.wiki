@@ -5,6 +5,8 @@ A collection of topics on writing `UGen`s. This isn't meant as a linear tutorial
   - [Steps toward specifying proper UGen initialization](#steps-toward-specifying-proper-UGen-initialization)
   - [Catching unexpected input values](#catching-unexpected-input-values)
   - [Allocating memory](#allocating-memory)
+  - [Order of operations](#order-of-operations)
+  - [Naming conventions](#naming-conventions)
 - [Calculation functions](#calculation-functions)
   - [Order of operations](#order-of-operations) 
   - [In-place operation](#in-place-operation)
@@ -189,6 +191,26 @@ inline void MovingXCtorHelper( MovingX* unit, UnitCalcFunc calcFunc )
     ZOUT0(0) = ZIN0(0); // note, not actual init sample, just here for brevity (this wouldn't be correct for Moving Average).
 }
 ```
+
+### Order of operations
+As seen in the previous section, the order of operations in the constructor is important, so you need to strike a balance between what is intuitive and methodical, and necessary for proper handling of errors.
+The order (work in progress):
+1. Initialize member variables
+   * Identify if you'll need to be allocating memory, initialize those variables to `nullptr`.
+   * Allocate memory, assigning to the member variable, exit if necessary.
+   * Identify if you'll need to check the range of initial input values. Check and set those, exit if necessary.
+   * Initialize all other member variables, reading `IN0(x)`, etc.
+2. If in the course of generating the init sample, you'll be calling a calculation function, storing the state of your member variables which may be changed/advanced in that function call (so you can restore this value afterward)
+3. Set the calculation function based on input rates, etc.
+4. Calculate and set the first output sample/frame
+   * This might mean calling calculation function, e.g. `next_aa(1)`
+   * This might mean simply making the calculation to ensure that the init sample will match the first-generated sample
+5. If the state of the UGen was advanced in **4.**, reset the state of member variables for the calculation of the first block.
+
+
+### Naming conventions
+`SCUnit` inherits a number of member variables from `Unit`, and your UGen will inherit these from `SCUnit` as well. The convention is that these variables are prepended with `m`, e.g. `mCalcFunc`, `mNumInputs`, `**mInBuf`, etc. In some pre-existing UGens, authors have taken to distinguishing these from variables that are local to the UGen with the prefix `m_`, e.g. `m_phase`. This could be useful...
+
 
 # Calculation functions
 
