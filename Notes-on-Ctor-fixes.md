@@ -15,13 +15,15 @@ Jump to
 - [x] LFTri
 - [x] LFGauss 
 
-_OK, already does the right thing :)_
+_OK, already does the right thing_
+
 - [x] VarSaw
 
 _bug fix, removed from Ctor:
 ```supercoller
 //	ZOUT0(0) = 0.f; // bad, ignores iphase
 ```
+
 - [x] SyncSaw
 - [x] T2K
 - [x] T2A
