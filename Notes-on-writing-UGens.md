@@ -13,6 +13,9 @@ A collection of topics on writing `UGen`s. This isn't meant as a linear tutorial
   - [k-rate interpolation](#k-rate-interpolation)
   - [Input rates, output, rates, rate checking](#input-rates-output-rates-rate-checking)
   - [Multi-channel inputs and outputs](#Multi-channel-inputs-and-outputs)
+- [Documentation](#documentation)
+  - [Rates](#rates)
+  - [Notes on efficiency](#notes-on-efficiency)
 
 # Initializing the UGen
 ## Initialization sample vs. the first output sample
@@ -368,3 +371,15 @@ d.dumpUGens
 // [ 2_Out, audio, [ 2, 1_MultiInOut[0], 1_MultiInOut[1], 1_MultiInOut[2], 1_MultiInOut[3], 1_MultiInOut[4] ] ]
 ```
 Note all of the `0_DC[0]` in the `MultiInOut` inputs of MultiInOut. You can see that each channel is actually pointing to the same place, so on account of the [in-place operation](#in-place-operation) of UGen, if you read input and write output in a single loop, the output of channel 1 will be read into the input of channel 2, etc.  Note this is an edge case specific to duplicated channels created with `.dup(size)` or `mySignal ! size` (which are equivalent).
+
+
+# Documentation
+Document all aspects of your UGen!
+
+### Rates
+What are the supported rates for the UGen itself, and each of its arguments.
+
+Further, for inputs rates of the arguments, specify what rates are accepted, and _how those rates are processed_. For example, if your UGen is running at `ar`, specify whether or not interpolation is performed on `kr` input rates (i.e. slewing to the new input value over the sample block loop).
+
+### Notes on efficiency
+Are there any circumstances in which your UGen may cause CPU spikes? If so, document it.
