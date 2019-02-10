@@ -121,8 +121,8 @@ needed otherwise.
 - [x] SinOscFB _FIXED:_ reset ctor state
 - [x] Osc _FIXED:_ same as SinOsc
 - [x] OscN _FIXED:_ same as SinOsc
-- [ ] COsc
-- [ ] VOsc
+- [x] COsc _FIXED:_ reset state, improved help examples
+- [x] VOsc _FIXED:_ reset state, improved help examples
 - [ ] Formant
 - [ ] Blip
 - [ ] Saw
