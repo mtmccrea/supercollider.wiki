@@ -377,9 +377,9 @@ Note all of the `0_DC[0]` in the `MultiInOut` inputs of MultiInOut. You can see 
 Document all aspects of your UGen!
 
 ### Rates
-What are the supported rates for the UGen itself, and each of its arguments.
+What are the supported output rates for the UGen? And each of its arguments?
 
-Further, for inputs rates of the arguments, specify what rates are accepted, and _how those rates are processed_. For example, if your UGen is running at `ar`, specify whether or not interpolation is performed on `kr` input rates (i.e. slewing to the new input value over the sample block loop).
+For inputs rates of the arguments, specify which rates are accepted, and _how those rates are processed_. For example, if your UGen is running at `ar`, specify whether or not interpolation is performed on `kr` input signals (i.e. slewing to the new input value over the sample block loop).
 
 ### Notes on efficiency
 Are there any circumstances in which your UGen may cause CPU spikes? If so, document it.
