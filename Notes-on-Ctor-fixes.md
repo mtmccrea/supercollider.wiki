@@ -123,7 +123,7 @@ needed otherwise.
 - [x] OscN _FIXED:_ same as SinOsc
 - [x] COsc _FIXED:_ reset state, improved help examples
 - [x] VOsc _FIXED:_ reset state, improved help examples
-- [ ] Formant
+- [x] Formant _FIXED:_ reset state
 - [ ] Blip
 - [ ] Saw
 - [ ] Pulse
