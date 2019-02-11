@@ -126,7 +126,7 @@ needed otherwise.
 - [x] COsc _FIXED:_ reset state, improved help examples
 - [x] VOsc _FIXED:_ reset state, improved help examples
 - [x] Formant _FIXED:_ reset state
-- [ ] Blip
+- [x] Blip _FIXED:_ reset state
 - [ ] Saw
 - [ ] Pulse
 - [ ] Klang
