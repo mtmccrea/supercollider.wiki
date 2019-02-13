@@ -127,7 +127,7 @@ needed otherwise.
 - [x] VOsc _FIXED:_ reset state, improved help examples
 - [x] Formant _FIXED:_ reset state
 - [x] Blip _FIXED:_ reset state
-- [ ] Saw
+- [x] Saw _FIXED_: reset init state, remove *kr from class definition (not implemented in UGen source)
 - [ ] Pulse
 - [ ] Klang
 - [ ] Klank
