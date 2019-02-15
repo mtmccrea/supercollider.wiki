@@ -128,7 +128,11 @@ needed otherwise.
 - [x] Formant _FIXED:_ reset state
 - [x] Blip _FIXED:_ reset state
 - [x] Saw _FIXED_: reset init state, remove *kr from class definition (not implemented in UGen source)
-- [ ] Pulse
+- [X] Pulse _FIXED_: reset init state, properly set m_phaseoff and m_y1.
+**NOTE** this change improves the initial behavior of Pulse, whereas before starting at phase at 0 along with y1 at 0 caused the phase to be misaligned and a nasty "warm up".
+The new y1 was arrived at empirically and conforms to another similar "magic number" in Saw, which follows a similar algorithm.
+This could use a deeper look to tease out exactly where behavior gets wacky in both cases (e.g. very low freqs and freqs above the duty's nyquist (fs/4)... see commented out frequecies/duty in work file.). After running a number of tests, the new version seems to behave consistently better/less bad than the original.
+
 - [ ] Klang
 - [ ] Klank
 
