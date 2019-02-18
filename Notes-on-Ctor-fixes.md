@@ -133,7 +133,11 @@ needed otherwise.
 The new y1 was arrived at empirically and conforms to another similar "magic number" in Saw, which follows a similar algorithm.
 This could use a deeper look to tease out exactly where behavior gets wacky in both cases (e.g. very low freqs and freqs above the duty's nyquist (fs/4)... see commented out frequecies/duty in work file.). After running a number of tests, the new version seems to behave consistently better/less bad than the original.
 
-- [ ] Klang
-- [ ] Klank
+- [x] Klang _FIXED:_ Previously the init sample was correct, but y1 was set to the same
+value as y0, and y2 was set to the value of y1. This update makes y0
+independent, properly sets y1 and y2 such that the both the init sample
+and the first sample will be equal and in their proper place in time.
+
+- [x] Klank _FIXED:_ reorganize coeff calc func and ctor to get correct init sample
 
 - [ ] Run CoreUGens unit test to confirm changes are safe
