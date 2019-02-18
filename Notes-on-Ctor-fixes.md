@@ -72,10 +72,6 @@ _OK, bug filed_ [#4228](https://github.com/supercollider/supercollider/issues/42
 - [x] IEnvGen _OK, but should be reviewed? see below_
 - [x] DC _OK_
 
-**Unit Test results**
-
-There were breakages from `TestCoreUGens: test_ugen_generator_equivalences`, but these were confirmed to be from the fact that `OscUGens` has not yet been fixed. (A quick fix of those shows the breakage is remedied)
-
 **EnvGen**
 
 Corrected, though this is a very complex UGen, and I can't be certain all state variables should be reset - could use another pair of eyes on it. 
@@ -84,6 +80,11 @@ In particular `m_stage = ENVGEN_NOT_STARTED` and `m_shape = shape_Hold`
 **IEnvGen**
 
 Seems OK based on output. Continue testing?
+
+
+**Unit Test results**
+
+There were breakages from `TestCoreUGens: test_ugen_generator_equivalences`, but these were confirmed to be from the fact that `OscUGens` has not yet been fixed. (A quick fix of those and tests pass)
 
 
 ## OscUGens
@@ -140,4 +141,7 @@ and the first sample will be equal and in their proper place in time.
 
 - [x] Klank _FIXED:_ reorganize coeff calc func and ctor to get correct init sample
 
-- [ ] Run CoreUGens unit test to confirm changes are safe
+- [x] Run CoreUGens unit test to confirm changes are safe
+**Unit Test results**
+Once fixes from `LFUGens` were migrated in and quick fixes to `Trig` and `Trig1` (in `TriggerUGens`), tests pass.
+There are outstanding failures in Duty, but those are unrelated to any of the UGens in this set of fixes.
