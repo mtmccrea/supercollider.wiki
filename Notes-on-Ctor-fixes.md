@@ -15,6 +15,9 @@ Jump to
 
 - test all rate combinations of input arguments, even if the UGen doesn't accept them. You can find bugs wherein invalid input rates aren't caught and produce erroneous results.
 
+- Plot the initial response of the UGen, from a few block cycles to several. "ringing" behavior should be observed and reasoned through: is this the expected response of the UGen's algorithm, or a problem introduced by an **incorrect** or **improperly reset** init/first sample or other member vars like `y1`, `y2` (previous samples), `b1` (filter coefficients), etc.
+
+
 ## LFUGens
 
 - [x] Vibrato
