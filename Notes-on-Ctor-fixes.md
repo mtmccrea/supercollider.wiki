@@ -8,6 +8,7 @@ Jump to
 ## Notes on testing technique
 - For Ugens with an input signal:
   - a. use a signal known to be fixed already (Oscillator, DC, etc.)
+    - `SinOsc`, `Impulse`, and `DC` can be sensible choices. Consider using all 3...
   - b. use a signal not random (needs to be the same each time)
   - c. use a signal can be made to start at value other than `0`. For example, changing the initial phase of an oscillator. initial values of `0` can mask init sample bugs if there is multiplication of that sample involved, in which case a "correct" init/first sample of `0` is indistinguishable from an init sample that was erroneously set manually to `0`
   - d. run the input signal at multiple frequencies (if applicable), very low, very high, and something more "common". Some bugs will be more obvious toward the edges of the frequency range.
