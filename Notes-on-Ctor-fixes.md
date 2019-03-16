@@ -6,10 +6,11 @@ Jump to
 - [OscUGens](#oscugens)
 
 ## Notes on testing technique
-- For Ugens with an input signal, use a signal which is:
-  - a. known to be fixed already (Oscillator, DC, etc.)
-  - b. not random (needs to be the same each time)
-  - c. can be made to start at value other than `0`. For example, changing the initial phase of an oscillator. initial values of `0` can mask init sample bugs if there is multiplication of that sample involved, in which case a "correct" init/first sample of `0` is indistinguishable from an init sample that was erroneously set manually to `0`
+- For Ugens with an input signal:
+  - a. use a signal known to be fixed already (Oscillator, DC, etc.)
+  - b. use a signal not random (needs to be the same each time)
+  - c. use a signal can be made to start at value other than `0`. For example, changing the initial phase of an oscillator. initial values of `0` can mask init sample bugs if there is multiplication of that sample involved, in which case a "correct" init/first sample of `0` is indistinguishable from an init sample that was erroneously set manually to `0`
+  - d. run the input signal at multiple frequencies (if applicable), very low, very high, and something more "common". Some bugs will be more obvious toward the edges of the frequency range.
 
 - Modulate parameters at a rate fast enough to distinguish between a-rate modulation and k-rate modulation
 
