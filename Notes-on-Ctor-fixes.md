@@ -5,6 +5,16 @@ Jump to
 - [LFUgens](#lfugens)
 - [OscUGens](#oscugens)
 
+## Notes on testing technique
+- For Ugens with an input signal, use a signal which is:
+  - a. known to be fixed already (Oscillator, DC, etc.)
+  - b. not random (needs to be the same each time)
+  - c. can be made to start at value other than `0`. For example, changing the initial phase of an oscillator. initial values of `0` can mask init sample bugs if there is multiplication of that sample involved, in which case a "correct" init/first sample of `0` is indistinguishable from an init sample that was erroneously set manually to `0`
+
+- Modulate parameters at a rate fast enough to distinguish between a-rate modulation and k-rate modulation
+
+- test all rate combinations of input arguments, even if the UGen doesn't accept them. You can find bugs wherein invalid input rates aren't caught and produce erroneous results.
+
 ## LFUGens
 
 - [x] Vibrato
