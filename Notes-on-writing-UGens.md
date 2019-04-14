@@ -258,6 +258,12 @@ But the input buffer and output buffer actually share space in memory. So in fac
 **4.** and **5.** above could be safely swapped, it just depends on what makes most intuitive sense for your UGen. 
 The thing to understand about this is that the current output sample is a combination of the state of the previous frame, and some (but maybe not all or any) of the inputs.
 
+### A note on buffer aliasing
+While buffer aliasing is useful for optimization through in-place operations, note that the input and output buffer pointers *may not be equal*, and shouldn't be assumed to be even is buffer aliasing is enabled. Whether or not these pointers are equal are out of your control as a UGen author, which shouldn't necessarily deter you from writing your UGen with aliased buffers.
+See this issue for context:
+https://github.com/supercollider/supercollider/issues/4382#issuecomment-482908321
+
+
 ## k-rate interpolation
 SC doesn't seem to have a spec on when to interpolate k-rate inputs if the output is audio-rate. 
 
