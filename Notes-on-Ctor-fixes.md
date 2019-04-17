@@ -1,7 +1,15 @@
 
 _Notes on other changes or observations not directly related to init sample_
 
+Table of Contents
+=================
 
+* [Notes on testing technique](#notes-on-testing-technique)
+* [LFUGens](#lfugens)
+* [OscUGens](#oscugens)
+* [FilterUGens](#filterugens)
+
+Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go)
 
 ### Notes on testing technique
 
@@ -20,7 +28,7 @@ _Notes on other changes or observations not directly related to init sample_
 
 - Strictly speaking, the goal is to fix init sample problems, but other bugs turn up along the way. If fixing them, try to commit those separately, as separate PRs, or if not fixing them, at least file an issue.
 
-
+[^top^](#table-of-contents)
 # LFUGens
 
 - [x] Vibrato
@@ -102,8 +110,8 @@ Seems OK based on output. Continue testing?
 
 There were breakages from `TestCoreUGens: test_ugen_generator_equivalences`, but these were confirmed to be from the fact that `OscUGens` has not yet been fixed. (A quick fix of those and tests pass)
 
-
-# OscUGens
+[^top^](#table-of-contents)
+# OscUGens 
 
 - [x] DegreeToKey
 
@@ -162,6 +170,7 @@ and the first sample will be equal and in their proper place in time.
 Once fixes from `LFUGens` were migrated in and quick fixes to `Trig` and `Trig1` (in `TriggerUGens`), tests pass.
 There are outstanding failures in Duty, but those are unrelated to any of the UGens in this set of fixes.
 
+[^top^](#table-of-contents)
 # FilterUGens
 
 ### Lag 
