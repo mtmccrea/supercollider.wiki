@@ -1,11 +1,10 @@
 
 _Notes on other changes or observations not directly related to init sample_
 
-Jump to
-- [LFUgens](#lfugens)
-- [OscUGens](#oscugens)
 
-# Notes on testing technique
+
+Notes on testing technique
+--------------------------
 - For Ugens with an input signal:
   - a. use a signal known to be fixed already (Oscillator, DC, etc.)
     - `SinOsc`, `Impulse`, and `DC` can be sensible choices. Consider using all 3...
@@ -21,8 +20,8 @@ Jump to
 
 - Strictly speaking, the goal is to fix init sample problems, but other bugs turn up along the way. If fixing them, try to commit those separately, as separate PRs, or if not fixing them, at least file an issue.
 
-# LFUGens
-
+LFUGens
+--------------------------
 - [x] Vibrato
 - [x] LFPulse
 - [x] LFSaw
@@ -103,8 +102,8 @@ Seems OK based on output. Continue testing?
 There were breakages from `TestCoreUGens: test_ugen_generator_equivalences`, but these were confirmed to be from the fact that `OscUGens` has not yet been fixed. (A quick fix of those and tests pass)
 
 
-# OscUGens
-
+OscUGens
+--------------------------
 - [x] DegreeToKey
 
 Also corrected back checking of input rate of wrong arg:
