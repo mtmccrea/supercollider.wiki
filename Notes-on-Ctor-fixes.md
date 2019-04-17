@@ -176,6 +176,11 @@ There are outstanding failures in Duty, but those are unrelated to any of the UG
 # FilterUGens
 [^top^](#table-of-contents)
 
+### Ramp
+- [x] _OK_
+
+Ramp's init/first sample are OK, but [issue added](https://github.com/mtmccrea/supercollider/projects/2#card-18501426) to personal todo list
+
 ### Lag 
 - [x] _FIXED_  
 ### Lag2  
@@ -188,9 +193,12 @@ There are outstanding failures in Duty, but those are unrelated to any of the UG
 - [x] _FIXED_  
 ### Lag3UD  
 - [x] _FIXED_  
+
 ### VarLag 
 - [x] _skipped_ 
+
 UGen is overwritten by pseudo UGen  
+
 ### OnePole 
 - [x] _FIXED_ with future work
 
@@ -201,7 +209,7 @@ FIXED:
    - for kr output that doesn't test for coeff change and calc a slope, because no slope necessary.
    - There was no dedicated calc func for `kr` output with `ar` `coeff` input. This is a degenerate case, but was "allowed", `next_1` takes care of this. 
    - benchmarked, found to be faster than `next_a` (~10% self-weight in context of Graph_Calc)
-     - ***TODO:***Could still do rate checking to warn user (rate mismatch needs to be caught in the lang when SynthDef is built).
+     - **FUTURE** Could still do rate checking to warn user (rate mismatch needs to be caught in the lang when SynthDef is built).
  - `next_i` added for audio-rate output with scalar-rate `coeff` input
    - (`next_1` handles the case for control-rate output with scalar-rate `coeff` input
 
