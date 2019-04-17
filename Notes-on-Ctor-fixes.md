@@ -5,7 +5,7 @@ Jump to
 - [LFUgens](#lfugens)
 - [OscUGens](#oscugens)
 
-## Notes on testing technique
+# Notes on testing technique
 - For Ugens with an input signal:
   - a. use a signal known to be fixed already (Oscillator, DC, etc.)
     - `SinOsc`, `Impulse`, and `DC` can be sensible choices. Consider using all 3...
@@ -21,7 +21,7 @@ Jump to
 
 - Strictly speaking, the goal is to fix init sample problems, but other bugs turn up along the way. If fixing them, try to commit those separately, as separate PRs, or if not fixing them, at least file an issue.
 
-## LFUGens
+# LFUGens
 
 - [x] Vibrato
 - [x] LFPulse
@@ -103,7 +103,7 @@ Seems OK based on output. Continue testing?
 There were breakages from `TestCoreUGens: test_ugen_generator_equivalences`, but these were confirmed to be from the fact that `OscUGens` has not yet been fixed. (A quick fix of those and tests pass)
 
 
-## OscUGens
+# OscUGens
 
 - [x] DegreeToKey
 
@@ -161,3 +161,101 @@ and the first sample will be equal and in their proper place in time.
 **Unit Test results**
 Once fixes from `LFUGens` were migrated in and quick fixes to `Trig` and `Trig1` (in `TriggerUGens`), tests pass.
 There are outstanding failures in Duty, but those are unrelated to any of the UGens in this set of fixes.
+
+# FilterUGens
+
+### Lag 
+- [x] _FIXED_  
+### Lag2  
+- [x] _FIXED_  
+### Lag3  
+- [x] _FIXED_  
+### LagUD  
+- [x] _FIXED_  
+### Lag2UD  
+- [x] _FIXED_  
+### Lag3UD  
+- [x] _FIXED_  
+### VarLag 
+- [x] _skipped_ 
+UGen is overwritten by pseudo UGen  
+### OnePole 
+- [ ] __
+### OneZero 
+- [ ] __
+### Integrator 
+- [ ] __
+### Decay 
+- [ ] __
+### Decay2 
+- [ ] __
+### LeakDC 
+- [ ] __
+### TwoPole 
+- [ ] __
+### TwoZero 
+- [ ] __
+### APF 
+- [ ] __
+### LPZ1
+- [ ] __
+### HPZ1
+- [ ] __
+### Slope 
+- [ ] __
+### Delay1 
+- [ ] __
+### Delay2 
+- [ ] __
+### LPZ2
+- [ ] __
+### HPZ2
+- [ ] __
+### BPZ2 
+- [ ] __
+### BRZ2
+- [ ] __
+### Slew
+- [ ] __
+### RLPF
+- [ ] __
+### RHPF
+- [ ] __
+### LPF 
+- [ ] __
+### HPF 
+- [ ] __
+### BPF 
+- [ ] __
+### BRF 
+- [ ] __
+### Median   
+- [ ] __
+### MidEQ   
+- [ ] __
+### Resonz   
+- [ ] __
+### Ringz   
+- [ ] __
+### Formlet   
+- [ ] __
+### FOS 
+- [ ] __
+### SOS 
+- [ ] __
+### Normalizer   
+- [ ] __
+### Limiter   
+- [ ] __
+### Compander   
+- [ ] __
+### Amplitude   
+- [ ] __
+### DetectSilence   
+- [ ] __
+### Hilbert   
+- [ ] __
+### FreqShift   
+- [ ] __
+### MoogFF   
+- [ ] __
