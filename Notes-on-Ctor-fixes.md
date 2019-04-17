@@ -28,8 +28,9 @@ Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go)
 
 - Strictly speaking, the goal is to fix init sample problems, but other bugs turn up along the way. If fixing them, try to commit those separately, as separate PRs, or if not fixing them, at least file an issue.
 
-[^top^](#table-of-contents)
+
 # LFUGens
+[^top^](#table-of-contents)
 
 - [x] Vibrato
 - [x] LFPulse
@@ -110,8 +111,9 @@ Seems OK based on output. Continue testing?
 
 There were breakages from `TestCoreUGens: test_ugen_generator_equivalences`, but these were confirmed to be from the fact that `OscUGens` has not yet been fixed. (A quick fix of those and tests pass)
 
-[^top^](#table-of-contents)
+
 # OscUGens 
+[^top^](#table-of-contents)
 
 - [x] DegreeToKey
 
@@ -170,8 +172,9 @@ and the first sample will be equal and in their proper place in time.
 Once fixes from `LFUGens` were migrated in and quick fixes to `Trig` and `Trig1` (in `TriggerUGens`), tests pass.
 There are outstanding failures in Duty, but those are unrelated to any of the UGens in this set of fixes.
 
-[^top^](#table-of-contents)
+
 # FilterUGens
+[^top^](#table-of-contents)
 
 ### Lag 
 - [x] _FIXED_  
@@ -189,7 +192,24 @@ There are outstanding failures in Duty, but those are unrelated to any of the UG
 - [x] _skipped_ 
 UGen is overwritten by pseudo UGen  
 ### OnePole 
-- [ ] __
+- [x] _FIXED_ with future work
+OnePole: 
+FIXED:
+ - Init sample 
+ - negative coeff bug in `next_a` calc func
+ - set a calc function for kr output that doesn't test for coeff change and calc a slope, because no slope necessary. Could just call `next_a(1)`
+ - `next_1` added
+  - benchmarked, found to be faster than `next_a` (~10% self-weight in context of Graph_Calc)
+  - There was no dedicated calc func for `kr` out with `ar` `coeff` input. This is a degenerate case, but was "allowed", `next_1` takes care of this. 
+   - Could still do rate checking to warn user (rate mismatch needs to be caught in the lang when SynthDef is built).
+ - `next_i` added for audio rate output 
+  - (`next_1` will handle kr output with scalar rate coeff just fine)
+
+See notes in both ctor and calc funcs about other possible fixes / optimizations
+sweep response for testing:
+`"/Users/admin/Desktop/StupidCollider/test/UGEN FIX/OnePole/freq response/sweep_magnitude_response.scd"`
+
+
 ### OneZero 
 - [ ] __
 ### Integrator 
