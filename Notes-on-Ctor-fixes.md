@@ -193,21 +193,21 @@ There are outstanding failures in Duty, but those are unrelated to any of the UG
 UGen is overwritten by pseudo UGen  
 ### OnePole 
 - [x] _FIXED_ with future work
-OnePole: 
+
 FIXED:
  - Init sample 
- - negative coeff bug in `next_a` calc func
- - set a calc function for kr output that doesn't test for coeff change and calc a slope, because no slope necessary. Could just call `next_a(1)`
+ - negative coeff yielded incorrect output in `next_a` calc func
  - `next_1` added
-  - benchmarked, found to be faster than `next_a` (~10% self-weight in context of Graph_Calc)
-  - There was no dedicated calc func for `kr` out with `ar` `coeff` input. This is a degenerate case, but was "allowed", `next_1` takes care of this. 
-   - Could still do rate checking to warn user (rate mismatch needs to be caught in the lang when SynthDef is built).
- - `next_i` added for audio rate output 
-  - (`next_1` will handle kr output with scalar rate coeff just fine)
+   - for kr output that doesn't test for coeff change and calc a slope, because no slope necessary.
+   - There was no dedicated calc func for `kr` output with `ar` `coeff` input. This is a degenerate case, but was "allowed", `next_1` takes care of this. 
+   - benchmarked, found to be faster than `next_a` (~10% self-weight in context of Graph_Calc)
+     - ***TODO:***Could still do rate checking to warn user (rate mismatch needs to be caught in the lang when SynthDef is built).
+ - `next_i` added for audio-rate output with scalar-rate `coeff` input
+   - (`next_1` handles the case for control-rate output with scalar-rate `coeff` input
 
-See notes in both ctor and calc funcs about other possible fixes / optimizations
-sweep response for testing:
-`"/Users/admin/Desktop/StupidCollider/test/UGEN FIX/OnePole/freq response/sweep_magnitude_response.scd"`
+There are spurious notes in the calc funcs about other possible fixes / optimizations, but having benchmarked them, unlikely to be worthwhile—-it seems `y1 = (1.f - std::abs(b1)) * y0 + b1 * y1;` is plenty fast, i.e. factoring out `std::abs` isn't worthwhile.
+
+Sweep response for testing: `"/Users/admin/Desktop/StupidCollider/test/UGEN FIX/OnePole/freq response/sweep_magnitude_response.scd"`
 
 
 ### OneZero 
