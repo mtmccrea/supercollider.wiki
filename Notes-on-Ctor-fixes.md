@@ -219,7 +219,19 @@ Sweep response for testing: `"/Users/admin/Desktop/StupidCollider/test/UGEN FIX/
 
 
 ### OneZero 
-- [ ] __
+- [x] _FIXED_
+
+Init sample is fixed, but...
+**FUTURE** this `OneZero` doens't implement audio-rate modulation of `coef`! Logged to [personal issue](https://github.com/mtmccrea/supercollider/projects/2#card-20373376)
+
+Note from the test file:
+```
+~t1a.(OneZero, 'ar', case:1, sigin:{SinOsc.ar(11000, pi/4)}, inargs:[ -0.95 ], arcycles: 8, krcycles:8, deltafac:-1, postoutput:false)
+~t1a.(OneZero, 'ar', case:2, sigin:{SinOsc.ar(11000, pi/4)}, inargs:[ -0.95 ], arcycles: 8, krcycles:8, deltafac:-1, postoutput:false)
+```
+This test pair should at least be _similar_ (only difference is ar vs kr modulation)--we'd expect the coefficient signal slewed over the block in the kr argument case. But turns out this UGen doens't implement ar modulation! So they're identical (both KR mod rates).
+
+
 ### Integrator 
 - [ ] __
 ### Decay 
