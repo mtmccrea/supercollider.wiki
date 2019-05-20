@@ -233,9 +233,15 @@ This test pair should at least be _similar_ (only difference is ar vs kr modulat
 
 
 ### Integrator 
-- [ ] __
+- [x] _FIXED_
+init != first sample
+`y1` isn't reset so initial impulse is integrated twice
+
 ### Decay 
-- [ ] __
+- [x] _FIXED_
+init != first sample
+`y1` isn't reset so initial impulse is integrated twice
+
 ### Decay2 
 - [ ] __
 ### LeakDC 
