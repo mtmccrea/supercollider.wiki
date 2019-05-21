@@ -247,7 +247,12 @@ init != first sample
 `y1` isn't reset so initial impulse is integrated twice
 
 ### Decay2 
-- [ ] __
+- [x] _FIXED_
+
+init != first sample
+
+`y1` isn't reset so initial impulse is integrated twice
+
 ### LeakDC 
 - [ ] __
 ### TwoPole 
