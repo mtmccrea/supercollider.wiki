@@ -254,6 +254,9 @@ This test pair should at least be _similar_ (only difference is ar vs kr modulat
 
 ### TwoPole 
 - [ ] __
+##### Implementation issues
+- should `b1 += b1_slope; b2 += b2_slope;` happen between each `ZOUT(out)` in `next`? Seems like slope may only be incremented once every 3 output samples. And what happens on the last `filterRemain` loop wrt the incrementing slop?
+
 ### TwoZero 
 - [ ] __
 ### APF 
