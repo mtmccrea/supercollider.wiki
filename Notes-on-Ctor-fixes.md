@@ -253,32 +253,59 @@ This test pair should at least be _similar_ (only difference is ar vs kr modulat
 - x1 and y1 weren't reset
 
 ### TwoPole 
-- [ ] __
+- [X] _FIXED_
 ##### Implementation issues
 - should `b1 += b1_slope; b2 += b2_slope;` happen between each `ZOUT(out)` in `next`? Seems like slope may only be incremented once every 3 output samples. And what happens on the last `filterRemain` loop wrt the incrementing slop?
+- init != first sample
+- corrected the coefficient initialization and member var reset after init sample
 
 ### TwoZero 
-- [ ] __
+- [X] _FIXED_
+- init != first sample
+- corrected the coefficient initialization and member var reset after init sample
+
 ### APF 
-- [ ] __
+- [X] _FIXED_
+- Fixed resetting of initial state, proper calc of coefficients
+- TODO: seemingly no filter effect at `kr`. quick look at the algorithm looks like
+the filter algo may simply cancel out the coefficients feeding back because prev
+input gets set to prev output, then on the next cycle, these vals are subtracted
+creating `b1 * 0`, etc, so no feedback happens.
+- APF (audio peaking filter) needs docs.
+
 ### LPZ1
-- [ ] __
+- [X] _FIXED_
+- reset x1 after init sample is calculated
+
 ### HPZ1
-- [ ] __
+- [X] _FIXED_
+- reset x1 after init sample is calculated
+
 ### Slope 
 - [ ] __
+
 ### Delay1 
 - [ ] __
+
 ### Delay2 
 - [ ] __
+
 ### LPZ2
-- [ ] __
+- [X] _FIXED_
+- reset x1 after init sample is calculated
+
 ### HPZ2
-- [ ] __
+- [X] _FIXED_
+- reset x1 after init sample is calculated
+
 ### BPZ2 
-- [ ] __
+- [X] _FIXED_
+- reset x1 after init sample is calculated
+
 ### BRZ2
-- [ ] __
+- [X] _FIXED_
+- reset x1 after init sample is calculated
+
 ### Slew
 - [ ] __
 ### RLPF
