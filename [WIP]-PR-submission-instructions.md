@@ -18,6 +18,26 @@ _This document is intended to provide instructions for Pull Request authors, as 
 
 While this is intended primarily for _authors_ of PRs, we encourage you to familiarize yourself with the [Reviewers' instructions and guidelines](https://github.com/supercollider/supercollider/wiki/%5BWIP%5D-Reviewer-instructions) so you know the roles and responsibilities of the Reviewers.
 
+### Guidelines for pull request authors
+
+[x] **A good title and description in GitHub.**
+Code review is a drag. If you want your work reviewed and discussed in a timely manner, it's really important that you make things as painless and clear as possible for anyone who reviews your work. Even if your PR builds on prior discussions, you should recap for people who haven't been following along.
+
+[x] **Make a clean commit history.**
+
+[x] **Documentation.** 
+New features and behavior changes should be accompanied with documentation.
+
+[x] **Unit tests.**
+
+#### Other tips
+
+**Open PRs when they are truly ready for review.** 
+The list of open PRs is intended to be the SC "workspace," the list of patches that are currently being worked on and discussed. Cluttering it with incomplete work makes the pull requests page overwhelming to assess for Reviewers and authors!
+
+**Break a large project into bite-sized chunks.**
+Several small PRs will get merged much faster than one big one.
+
 ### Naming and describing your PR
 
 #### Naming
@@ -37,11 +57,11 @@ If you think something should be cherrypicked but hasn't, you're free to ping th
 
 ### The release cycle and version numbers
 
-A month or so before the beta release, the release manager branches off `develop` to create a new branch named after the release, say `3.9`. Uncontroversial bug fixes are merged into the `3.9` branch for further testing as a release candidate. 
+A month or so before the beta release, the release manager branches off `develop` to create a new branch named after the release, say `3.9`. Uncontroversial bug fixes are merged into the `3.9` branch for further testing as a release candidate. This ensures that those changes already slated for the `3.9` release are sandboxed and given a grace period to ensure stability of those features. As issues are discovered in this period, patches need to be made.
 
-Further PR additions continue being merged into the `develop` branch. This gives us a grace period to ensure stability of features. Often new features are merged into `develop` and issues are discovered before being officially released, so patches need to be made.
+This causes the `3.9` and `develop` branches to diverge, so any fixes added to the `3.9` branch are periodically be merged back into `develop` to keep `develop` up to date. **Note:** prereleases are not merged back into `master`! `master` is stable!
 
-This also causes the `3.9` and `develop` branches to diverge, so any fixes added to the `3.9` branch are periodically be merged back into `develop` to keep `develop` up to date. **Note:** prereleases are not merged back into `master`! `master` is stable!
+After a release branch is created, any new PRs reviewed and merged into the `develop` branch. They will be assigned milestone tags that designate which future release they are slated for.
 
 #### For each **beta release**:
 
@@ -75,6 +95,14 @@ If you find that your PR has been sitting in waiting for a long time, your PR ha
 #### That said, is there a **rough time estimate** on when versions increment? 
 
 Ideally we aim for **3-4 months** though it usually it extends to **6+ months**. The timing of `3.x` release is dependent on the amount of work that gets done -- at least one big new feature per `3.x` release. If the releases are too quick then it's overwhelming for users, if they're too slow then we lose development momentum.
+
+### Your PR's Milestone tags
+
+Milestones help to prioritize your PR as well as identify where it fits most appropriately in the release cycle, given the scope of the change and how it relates other changes already positioned in the release cycle.
+
+### Scope of your PR's changes and versioning
+
+SuperCollider
 
 ### A note about `sc3-plugins`
 The **merge process** described above is slightly different for the [sc3-plugins project](https://github.com/supercollider/sc3-plugins). There is no `develop` branch, `master` serves the role of a development branch. That is to say that versions are branched off of `master` for releases. For example, at some point we go into release mode for `3.9` by creating a `3.9` branch off `master`, so that branch will automatically have any previously merged PRs embedded in it, so no cherry-picking is necessary.
