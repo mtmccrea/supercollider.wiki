@@ -7,6 +7,7 @@ Table of Contents
     * [How the PR moves from develop to 3\.x\.x](#how-the-pr-moves-from-develop-to-3xx)
     * [The release cycle and version numbers](#the-release-cycle-and-version-numbers)
     * [Turnaround time for PRs and version increments](#turnaround-time-for-prs-and-version-increments)
+    * [A note about sc3\-plugins](#a-note-about-sc3-plugins)
 
 Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go)
 
