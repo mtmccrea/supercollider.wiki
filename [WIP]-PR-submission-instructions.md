@@ -2,12 +2,15 @@ Table of Contents
 =================
 
 * [Table of Contents](#table-of-contents)
-    * [Purpose and motivation](#purpose-and-motivation)
-    * [Naming and describing your PR](#naming-and-describing-your-pr)
+  * [Purpose and motivation](#purpose-and-motivation)
+    * [Guidelines for pull request authors](#guidelines-for-pull-request-authors)
+  * [Naming and describing your PR](#naming-and-describing-your-pr)
     * [How the PR moves from develop to release 3\.x\.x](#how-the-pr-moves-from-develop-to-release-3xx)
-    * [The release cycle and version numbers](#the-release-cycle-and-version-numbers)
-    * [Turnaround time for PRs and version increments](#turnaround-time-for-prs-and-version-increments)
-    * [A note about sc3\-plugins](#a-note-about-sc3-plugins)
+  * [The release cycle and version numbers](#the-release-cycle-and-version-numbers)
+  * [Turnaround time for merging PRs, and incrementing versions](#turnaround-time-for-merging-prs-and-incrementing-versions)
+  * [Your PR's Milestone tags](#your-prs-milestone-tags)
+  * [Scope of your PR's changes and how it fits into SC's versioning](#scope-of-your-prs-changes-and-how-it-fits-into-scs-versioning)
+  * [A note about sc3\-plugins](#a-note-about-sc3-plugins)
 
 Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go)
 
