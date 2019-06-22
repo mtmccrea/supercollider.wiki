@@ -72,7 +72,7 @@ If you find that your PR has been sitting in waiting for a long time, your PR ha
 
 Ideally we aim for **3-4 months** though it usually it extends to **6+ months**. The timing of `3.x` release is dependent on the amount of work that gets done -- at least one big new feature per `3.x` release. If the releases are too quick then it's overwhelming for users, if they're too slow then we lose development momentum.
 
-#### sc3-plugins
-no need to do so -- master is 3.11. at some point we will go into release mode for 3.11 by creating a 3.11 branch off master, and that branch will automatically have #213 embedded in it, so nothing is required from your end.
+#### A note about `sc3-plugins`
+The **merge process** described above is slightly different for the [sc3-plugins project](https://github.com/supercollider/sc3-plugins). There is no `develop` branch, `master` serves the role of a development branch. That is to say that versions are branched off of `master` for releases. For example, at some point we go into release mode for `3.9` by creating a `3.9` branch off `master`, so that branch will automatically have any previously merged PRs embedded in it, so no cherry-picking is necessary.
 
-in the particular case of sc3-plugins, the plugin release cycle of 3.x versions is strictly simultaneous with that of core supercollider versions. the reasons are not because of any development cycle of sc3-plugins, but because it's confusing for users if they're out of sync. it's easiest to simply declare that 3.10 supercollider works with 3.10 plugins, and so forth.
+The plugin **release cycle** of `3.x` versions is strictly simultaneous with that of core SuperCollider versions. The reasons are not because of any development cycle of `sc3-plugins`, but because it's confusing for users if they're out of sync! So we can simply declare that 3.10 supercollider works with 3.10 plugins, and so forth.
