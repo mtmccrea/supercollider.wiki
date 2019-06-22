@@ -46,10 +46,12 @@ This also causes the `3.9` and `develop` branches to diverge, so any fixes added
 - Announcements are made everywhere: sc-users, sc-dev, Slack, Discourse, Facebook. (Reddit?) Celebrations, bake a cake.
 
 #### For **patch releases**:
-The process is the same as the release proper. We keep the `3.9` branch for all the `3.9.x` releases.
+- The process is the same as the release proper. We keep the `3.9` branch for all the `3.9.x` releases.
 
 ### Turnaround time for PRs and version increments
-The PR process is variable depending on a number of issues: the size and complexity of the proposed change, Reviewer availability, responsiveness of the author, to name a few. We recognize that everyone's time is valuable and we make best efforts to move the project forward! If you find that your PR has been sitting in waiting for a long time, your PR hasn't been intentionally ignored! Reviewers' availability fluctuates. Feel free to ping the PR Conversation to draw attention back to your PR.  **You're an active part of the process!** There are also guidelines for Reviewers to assist in keeping review moving forward. For example, if a Reviewer becomes unavailable to follow through with your PR, another may be assigned to it to see it through.
+The PR process is variable depending on a number of issues: the size and complexity of the proposed change, Reviewer availability, responsiveness of the author, to name a few. We recognize that everyone's time is valuable and we make best efforts to move the project forward! You will find it useful to familiarize yourself with the [Reviewers' instructions and guidelines](https://github.com/supercollider/supercollider/wiki/%5BWIP%5D-Reviewer-instructions) so you know what they are responsible for on their end.
+
+If you find that your PR has been sitting in waiting for a long time, your PR hasn't been intentionally ignored! Feel free to ping the PR Conversation to draw attention back to your PR.  **You're an active part of the process!** Reviewers' availability fluctuates. There are also guidelines for Reviewers to assist in keeping review moving forward. For example, if a Reviewer becomes unavailable to follow through with your PR, another may be assigned to it to see it through.
 
 #### That said, is there a **rough time estimate** on when versions increment? 
 
