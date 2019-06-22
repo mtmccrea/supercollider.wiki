@@ -1,11 +1,12 @@
 Table of Contents
 =================
 
-* [Purpose and motivation](#purpose-and-motivation)
-* [Naming and describing your PR](#naming-and-describing-your-pr)
-* [How the PR moves from develop to 3\.x\.x](#how-the-pr-moves-from-develop-to-3xx)
-* [The release cycle and version numbers](#the-release-cycle-and-version-numbers)
-* [Turnaround time for PRs and version increments](#turnaround-time-for-prs-and-version-increments)
+* [Table of Contents](#table-of-contents)
+    * [Purpose and motivation](#purpose-and-motivation)
+    * [Naming and describing your PR](#naming-and-describing-your-pr)
+    * [How the PR moves from develop to 3\.x\.x](#how-the-pr-moves-from-develop-to-3xx)
+    * [The release cycle and version numbers](#the-release-cycle-and-version-numbers)
+    * [Turnaround time for PRs and version increments](#turnaround-time-for-prs-and-version-increments)
 
 Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go)
 
