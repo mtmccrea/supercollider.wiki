@@ -1,4 +1,17 @@
+Table of Contents
+=================
+
+* [Purpose and motivation](#purpose-and-motivation)
+* [Naming and describing your PR](#naming-and-describing-your-pr)
+* [How the PR moves from develop to 3\.x\.x](#how-the-pr-moves-from-develop-to-3xx)
+* [The release cycle and version numbers](#the-release-cycle-and-version-numbers)
+* [Turnaround time for PRs and version increments](#turnaround-time-for-prs-and-version-increments)
+
+Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go)
+
 ### Purpose and motivation
+First and foremost, thank you for your time and enthusiasm you've put into the SuperCollider project! We're glad you're here and are excited to be building SC together.
+
 _This document is intended to provide instructions for Pull Request authors, as well as contextual information around the review process and merge/release timelines_
 
 ### Naming and describing your PR
