@@ -1,6 +1,7 @@
+### Purpose and motivation
+_This document is intended to provide instructions for Pull Request authors, as well as contextual information around the review process and merge/release timelines_
 
-
-#### The PR moves from `develop` to `3.x.x`
+### The PR moves from `develop` to `3.x.x`
 
 Your PR will be cherry-picked (or, more commonly, rebased) from `develop` onto a release branch, `3.x.x`, according to the nature of the changes introduced and where we are in the release cycle.
 
@@ -9,13 +10,13 @@ As someone who contributes pull requests, you don't necessarily need to do the c
 If you think something should be cherrypicked but hasn't, you're free to ping them. If you have familiarized yourself with the process, it's also OK for you to do it yourself.
 
 
-#### The release cycle and version numbers
+### The release cycle and version numbers
 
 A month or so before the beta release, the release manager branches off `develop` to create a new branch named after the release, say `3.9`. Uncontroversial bug fixes are merged into the `3.9` branch for further testing as a release candidate. 
 Further PR additions continue being merged into the `develop` branch. This gives us a grace period to ensure stability of features. Often new features are merged into `develop` and issues are discovered before being officially released.
 This also causes the `3.9` and `develop` branches to diverge, so any fixes added to the `3.9` branch are periodically be merged back into `develop` to keep `develop` up to date. **Note:** prereleases are not merged back into `master`! `master` is stable!
 
-##### For each **beta release**:
+#### For each **beta release**:
 
 - In the `3.9` branch, the version is bumped from 3.9dev to 3.9.0-beta1 (or from 3.9.0-beta1 to 3.9.0-beta2, etc), and the release is tagged accordingly.
 - The changelog is updated, along with the "News in 3.9" help file.
@@ -23,7 +24,7 @@ This also causes the `3.9` and `develop` branches to diverge, so any fixes added
 - The same is done for `sc3-plugins`.
 - Announcements go out to the mailing list, Facebook, etc.
 
-##### For the **release proper**:
+#### For the **release proper**:
 
 - In the `3.9` branch, bump up the version in `SCVersion.txt` to 3.9.0.
 - Copy the changelog again and convert it to schelp if there were any new changes.
@@ -36,14 +37,15 @@ This also causes the `3.9` and `develop` branches to diverge, so any fixes added
 - Updates are made to the website download page, [the Wikipedia page](https://en.wikipedia.org/wiki/SuperCollider).
 - Announcements are made everywhere: sc-users, sc-dev, Slack, Discourse, Facebook. (Reddit?) Celebrations, bake a cake.
 
-##### For **patch releases**:
+#### For **patch releases**:
 The process is the same as the release proper. We keep the `3.9` branch for all the `3.9.x` releases.
 
-#### Turnaround time for PRs and version increments
+### Turnaround time for PRs and version increments
 The PR process is variable depending on a number of issues: the size and complexity of the proposed change, Reviewer availability, responsiveness of the author, to name a few. We recognize that everyone's time is valuable and we make best efforts to move the project forward! If you find that your PR has been sitting in waiting for a long time, your PR hasn't been intentionally ignored! Reviewers' availability fluctuates. Feel free to ping the PR Conversation to draw attention back to your PR.  **You're an active part of the process!** There are also guidelines for Reviewers to assist in keeping review moving forward. For example, if a Reviewer becomes unavailable to follow through with your PR, another may be assigned to it to see it through.
 
-That said, is there a **rough time estimate** on when versions increment? 
-Ideally we aim for 3-4 months though it usually it extends to 6+ months. The timing of `3.x` release is dependent on the amount of work that gets done -- at least one big new feature per `3.x` release. If the releases are too quick then it's overwhelming for users, if they're too slow then we lose development momentum.
+#### That said, is there a **rough time estimate** on when versions increment? 
+
+Ideally we aim for **3-4 months** though it usually it extends to **6+ months**. The timing of `3.x` release is dependent on the amount of work that gets done -- at least one big new feature per `3.x` release. If the releases are too quick then it's overwhelming for users, if they're too slow then we lose development momentum.
 
 #### sc3-plugins
 no need to do so -- master is 3.11. at some point we will go into release mode for 3.11 by creating a 3.11 branch off master, and that branch will automatically have #213 embedded in it, so nothing is required from your end.
