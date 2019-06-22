@@ -11,7 +11,7 @@ Table of Contents
 
 Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go)
 
-### Purpose and motivation
+## Purpose and motivation
 First and foremost, thank you for your time and enthusiasm you've put into the SuperCollider project! We're glad you're here and are excited to be building SC together.
 
 _This document is intended to provide instructions for Pull Request authors, as well as contextual information around the review process and merge/release timelines._
@@ -38,7 +38,7 @@ The list of open PRs is intended to be the SC "workspace," the list of patches t
 **Break a large project into bite-sized chunks.**
 Several small PRs will get merged much faster than one big one.
 
-### Naming and describing your PR
+## Naming and describing your PR
 
 #### Naming
 
@@ -55,7 +55,7 @@ As someone who contributes pull requests, you don't necessarily need to do the c
 If you think something should be cherrypicked but hasn't, you're free to ping them. If you have familiarized yourself with the process, it's also OK for you to do it yourself.
 
 
-### The release cycle and version numbers
+## The release cycle and version numbers
 
 A month or so before the beta release, the release manager branches off `develop` to create a new branch named after the release, say `3.9`. Uncontroversial bug fixes are merged into the `3.9` branch for further testing as a release candidate. This ensures that those changes already slated for the `3.9` release are sandboxed and given a grace period to ensure stability of those features. As issues are discovered in this period, patches need to be made.
 
@@ -87,7 +87,7 @@ After a release branch is created, any new PRs reviewed and merged into the `dev
 #### For **patch releases**:
 - The process is the same as the release proper. We keep the `3.9` branch for all the `3.9.x` releases.
 
-### Turnaround time for merging PRs, and incrementing versions
+## Turnaround time for merging PRs, and incrementing versions
 The PR process is variable depending on a number of issues: the size and complexity of the proposed change, Reviewer availability, responsiveness of the author, to name a few. We recognize that everyone's time is valuable and we make best efforts to move the project forward!
 
 If you find that your PR has been sitting in waiting for a long time, your PR hasn't been intentionally ignored! Feel free to ping the PR Conversation to draw attention back to your PR.  **You're an active part of the process!** Reviewers' availability fluctuates. There are also guidelines for Reviewers to assist in keeping review moving forward. For example, if a Reviewer becomes unavailable to follow through with your PR, another may be assigned to it to see it through.
@@ -96,15 +96,17 @@ If you find that your PR has been sitting in waiting for a long time, your PR ha
 
 Ideally we aim for **3-4 months** though it usually it extends to **6+ months**. The timing of `3.x` release is dependent on the amount of work that gets done -- at least one big new feature per `3.x` release. If the releases are too quick then it's overwhelming for users, if they're too slow then we lose development momentum.
 
-### Your PR's Milestone tags
+## Your PR's Milestone tags
 
 Milestones help to prioritize your PR as well as identify where it fits most appropriately in the release cycle, given the scope of the change and how it relates other changes already positioned in the release cycle.
 
-### Scope of your PR's changes and versioning
+## Scope of your PR's changes and how it fits into SC's versioning
 
-SuperCollider
+SuperCollider uses semantic versioning...
 
-### A note about `sc3-plugins`
+## A note about `sc3-plugins`
+_Note: new additions to the `sc3-plugins` project is currently suspended, pending a revision of third-party plugin distribution._
+
 The **merge process** described above is slightly different for the [sc3-plugins project](https://github.com/supercollider/sc3-plugins). There is no `develop` branch, `master` serves the role of a development branch. That is to say that versions are branched off of `master` for releases. For example, at some point we go into release mode for `3.9` by creating a `3.9` branch off `master`, so that branch will automatically have any previously merged PRs embedded in it, so no cherry-picking is necessary.
 
 The plugin **release cycle** of `3.x` versions is strictly simultaneous with that of core SuperCollider versions. The reasons are not because of any development cycle of `sc3-plugins`, but because it's confusing for users if they're out of sync! So we can simply declare that 3.10 supercollider works with 3.10 plugins, and so forth.
