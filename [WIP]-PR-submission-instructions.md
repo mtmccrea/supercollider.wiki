@@ -1,6 +1,14 @@
 ### Purpose and motivation
 _This document is intended to provide instructions for Pull Request authors, as well as contextual information around the review process and merge/release timelines_
 
+### Naming and describing your PR
+
+#### Naming
+
+#### Description: purpose and motivation
+
+#### The PR template and other helpful information
+
 ### The PR moves from `develop` to `3.x.x`
 
 Your PR will be cherry-picked (or, more commonly, rebased) from `develop` onto a release branch, `3.x.x`, according to the nature of the changes introduced and where we are in the release cycle.
