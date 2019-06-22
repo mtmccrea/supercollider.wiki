@@ -38,7 +38,9 @@ If you think something should be cherrypicked but hasn't, you're free to ping th
 ### The release cycle and version numbers
 
 A month or so before the beta release, the release manager branches off `develop` to create a new branch named after the release, say `3.9`. Uncontroversial bug fixes are merged into the `3.9` branch for further testing as a release candidate. 
-Further PR additions continue being merged into the `develop` branch. This gives us a grace period to ensure stability of features. Often new features are merged into `develop` and issues are discovered before being officially released.
+
+Further PR additions continue being merged into the `develop` branch. This gives us a grace period to ensure stability of features. Often new features are merged into `develop` and issues are discovered before being officially released, so patches need to be made.
+
 This also causes the `3.9` and `develop` branches to diverge, so any fixes added to the `3.9` branch are periodically be merged back into `develop` to keep `develop` up to date. **Note:** prereleases are not merged back into `master`! `master` is stable!
 
 #### For each **beta release**:
