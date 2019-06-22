@@ -14,7 +14,7 @@ First and foremost, thank you for your time and enthusiasm you've put into the S
 
 _This document is intended to provide instructions for Pull Request authors, as well as contextual information around the review process and merge/release timelines_
 
-This is intended primarily for _authors_ of PRs, but you will find it useful to familiarize yourself with the [Reviewers' instructions and guidelines](https://github.com/supercollider/supercollider/wiki/%5BWIP%5D-Reviewer-instructions) so you know the roles and responsibilities of the Reviewers.
+While this is intended primarily for _authors_ of PRs, we encourage you to familiarize yourself with the [Reviewers' instructions and guidelines](https://github.com/supercollider/supercollider/wiki/%5BWIP%5D-Reviewer-instructions) so you know the roles and responsibilities of the Reviewers.
 
 ### Naming and describing your PR
 
