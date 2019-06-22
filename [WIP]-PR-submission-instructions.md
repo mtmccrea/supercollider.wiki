@@ -4,7 +4,7 @@ Table of Contents
 * [Table of Contents](#table-of-contents)
     * [Purpose and motivation](#purpose-and-motivation)
     * [Naming and describing your PR](#naming-and-describing-your-pr)
-    * [How the PR moves from develop to 3\.x\.x](#how-the-pr-moves-from-develop-to-3xx)
+    * [How the PR moves from develop to release 3\.x\.x](#how-the-pr-moves-from-develop-to-release-3xx)
     * [The release cycle and version numbers](#the-release-cycle-and-version-numbers)
     * [Turnaround time for PRs and version increments](#turnaround-time-for-prs-and-version-increments)
     * [A note about sc3\-plugins](#a-note-about-sc3-plugins)
@@ -14,7 +14,7 @@ Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go)
 ### Purpose and motivation
 First and foremost, thank you for your time and enthusiasm you've put into the SuperCollider project! We're glad you're here and are excited to be building SC together.
 
-_This document is intended to provide instructions for Pull Request authors, as well as contextual information around the review process and merge/release timelines_
+_This document is intended to provide instructions for Pull Request authors, as well as contextual information around the review process and merge/release timelines._
 
 While this is intended primarily for _authors_ of PRs, we encourage you to familiarize yourself with the [Reviewers' instructions and guidelines](https://github.com/supercollider/supercollider/wiki/%5BWIP%5D-Reviewer-instructions) so you know the roles and responsibilities of the Reviewers.
 
@@ -26,7 +26,7 @@ While this is intended primarily for _authors_ of PRs, we encourage you to famil
 
 #### The PR template and other helpful information
 
-### How the PR moves from `develop` to `3.x.x`
+### How the PR moves from `develop` to release `3.x.x`
 
 Your PR will be cherry-picked (or, more commonly, rebased) from `develop` onto a release branch, `3.x.x`, according to the nature of the changes introduced and where we are in the release cycle.
 
