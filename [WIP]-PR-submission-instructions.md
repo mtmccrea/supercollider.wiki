@@ -1,7 +1,5 @@
-Table of Contents
-=================
-
-* [Table of Contents](#table-of-contents)
+## Table of Contents
+  * [Table of Contents](#table-of-contents)
   * [Purpose and motivation](#purpose-and-motivation)
     * [Guidelines for pull request authors](#guidelines-for-pull-request-authors)
   * [Naming and describing your PR](#naming-and-describing-your-pr)
