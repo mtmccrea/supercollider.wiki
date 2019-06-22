@@ -14,6 +14,8 @@ First and foremost, thank you for your time and enthusiasm you've put into the S
 
 _This document is intended to provide instructions for Pull Request authors, as well as contextual information around the review process and merge/release timelines_
 
+This is intended primarily for _authors_ of PRs, but you will find it useful to familiarize yourself with the [Reviewers' instructions and guidelines](https://github.com/supercollider/supercollider/wiki/%5BWIP%5D-Reviewer-instructions) so you know the roles and responsibilities of the Reviewers.
+
 ### Naming and describing your PR
 
 #### Naming
@@ -62,7 +64,7 @@ This also causes the `3.9` and `develop` branches to diverge, so any fixes added
 - The process is the same as the release proper. We keep the `3.9` branch for all the `3.9.x` releases.
 
 ### Turnaround time for PRs and version increments
-The PR process is variable depending on a number of issues: the size and complexity of the proposed change, Reviewer availability, responsiveness of the author, to name a few. We recognize that everyone's time is valuable and we make best efforts to move the project forward! You will find it useful to familiarize yourself with the [Reviewers' instructions and guidelines](https://github.com/supercollider/supercollider/wiki/%5BWIP%5D-Reviewer-instructions) so you know what they are responsible for on their end.
+The PR process is variable depending on a number of issues: the size and complexity of the proposed change, Reviewer availability, responsiveness of the author, to name a few. We recognize that everyone's time is valuable and we make best efforts to move the project forward!
 
 If you find that your PR has been sitting in waiting for a long time, your PR hasn't been intentionally ignored! Feel free to ping the PR Conversation to draw attention back to your PR.  **You're an active part of the process!** Reviewers' availability fluctuates. There are also guidelines for Reviewers to assist in keeping review moving forward. For example, if a Reviewer becomes unavailable to follow through with your PR, another may be assigned to it to see it through.
 
