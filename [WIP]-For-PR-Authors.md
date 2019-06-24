@@ -1,14 +1,15 @@
 ## Table of Contents
-  * [Table of Contents](#table-of-contents)
-  * [Purpose and motivation](#purpose-and-motivation)
-    * [Guidelines for pull request authors](#guidelines-for-pull-request-authors)
-  * [Naming and describing your PR](#naming-and-describing-your-pr)
-    * [How the PR moves from develop to release 3\.x\.x](#how-the-pr-moves-from-develop-to-release-3xx)
-  * [The release cycle and version numbers](#the-release-cycle-and-version-numbers)
-  * [Turnaround time for merging PRs, and incrementing versions](#turnaround-time-for-merging-prs-and-incrementing-versions)
-  * [Your PR's Milestone tags](#your-prs-milestone-tags)
-  * [Scope of your PR's changes and how it fits into SC's versioning](#scope-of-your-prs-changes-and-how-it-fits-into-scs-versioning)
-  * [A note about sc3\-plugins](#a-note-about-sc3-plugins)
+* [Table of Contents](#table-of-contents)
+* [Purpose and motivation](#purpose-and-motivation)
+  * [Guidelines for pull request authors](#guidelines-for-pull-request-authors)
+* [Naming and describing your PR](#naming-and-describing-your-pr)
+* [Managing your commit history](#managing-your-commit-history)
+* [How your PR moves from develop to release 3\.x\.x](#how-your-pr-moves-from-develop-to-release-3xx)
+* [The release cycle and version numbers](#the-release-cycle-and-version-numbers)
+* [Turnaround time for merging PRs, and incrementing versions](#turnaround-time-for-merging-prs-and-incrementing-versions)
+* [Your PR's Milestone tags](#your-prs-milestone-tags)
+* [Scope of your PR's changes and how it fits into SC's versioning](#scope-of-your-prs-changes-and-how-it-fits-into-scs-versioning)
+* [A note about sc3\-plugins](#a-note-about-sc3-plugins)
 
 Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go)
 
@@ -52,9 +53,9 @@ Preferred prefix tags in the summary line...
 Summary line...
 Description...
 
-### Managing your commit history
+## Managing your commit history
 
-### How your PR moves from `develop` to release `3.x.x`
+## How your PR moves from `develop` to release `3.x.x`
 
 Your PR will be cherry-picked (or, more commonly, rebased) from `develop` onto a release branch, `3.x.x`, according to the nature of the changes introduced and where we are in the release cycle.
 
