@@ -54,6 +54,8 @@ Summary line...
 Description...
 
 ## Managing your commit history
+clean, squashed when necessary, etc.
+rebasing if it has lagged behind 'develop'
 
 ## How your PR moves from `develop` to release `3.x.x`
 
