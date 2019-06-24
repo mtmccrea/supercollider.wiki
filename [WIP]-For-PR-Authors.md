@@ -47,7 +47,14 @@ Several small PRs will get merged much faster than one big one.
 
 #### The PR template and other helpful information
 
-### How the PR moves from `develop` to release `3.x.x`
+#### Commit messages
+Preferred prefix tags in the summary line...
+Summary line...
+Description...
+
+### Managing your commit history
+
+### How your PR moves from `develop` to release `3.x.x`
 
 Your PR will be cherry-picked (or, more commonly, rebased) from `develop` onto a release branch, `3.x.x`, according to the nature of the changes introduced and where we are in the release cycle.
 
