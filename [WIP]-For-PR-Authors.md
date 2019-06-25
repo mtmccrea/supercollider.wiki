@@ -43,10 +43,13 @@ Several small PRs will get merged much faster than one big one.
 ## Naming and describing your PR
 
 #### Naming
+...
 
 #### Description: purpose and motivation
+...
 
 #### The PR template and other helpful information
+...
 
 #### Commit messages
 Preferred prefix tags in the summary line...
