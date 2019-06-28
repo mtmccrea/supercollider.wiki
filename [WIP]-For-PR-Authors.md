@@ -118,6 +118,22 @@ Milestones help to prioritize your PR as well as identify where it fits most app
 
 SuperCollider uses semantic versioning...
 
+## Channels of communication
+- GitHub
+- developer list
+- Slack
+- telegram
+- dev meetings
+- users list
+
+**Contributors who want a say in project decisions are expected to follow at least the sc-dev list and GitHub.** 
+
+We make a point of not finalizing any important/controversial decisions on Slack or in the developer meetings, since not everyone is comfortable using those and people are in different time zones. 
+- 
+
+We strive to upholding civility and ensuring psychological/emotional safety in the SC community.
+Links to code of conduct.
+
 ## A note about `sc3-plugins`
 _Note: new additions to the `sc3-plugins` project is currently suspended, pending a revision of third-party plugin distribution._
 
