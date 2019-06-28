@@ -1,4 +1,5 @@
 ## Table of Contents
+
 * [Table of Contents](#table-of-contents)
 * [Purpose and motivation](#purpose-and-motivation)
   * [Guidelines for pull request authors](#guidelines-for-pull-request-authors)
@@ -9,6 +10,7 @@
 * [Turnaround time for merging PRs, and incrementing versions](#turnaround-time-for-merging-prs-and-incrementing-versions)
 * [Your PR's Milestone tags](#your-prs-milestone-tags)
 * [Scope of your PR's changes and how it fits into SC's versioning](#scope-of-your-prs-changes-and-how-it-fits-into-scs-versioning)
+* [Channels of communication](#channels-of-communication)
 * [A note about sc3\-plugins](#a-note-about-sc3-plugins)
 
 Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go)
