@@ -23,6 +23,7 @@ _This document is intended to provide instructions for Pull Request authors, as 
 While this is intended primarily for _authors_ of PRs, we encourage you to familiarize yourself with the [Reviewers' instructions and guidelines](https://github.com/supercollider/supercollider/wiki/%5BWIP%5D-Reviewer-instructions) so you know the roles and responsibilities of the Reviewers.
 
 ### Guidelines for pull request authors
+[This should be consolidated into a quick overview checklist, linking to more detailed descriptions following]
 
 - [x] **A good title and description in GitHub.**
 Code review is a drag. If you want your work reviewed and discussed in a timely manner, it's really important that you make things as painless and clear as possible for anyone who reviews your work. Even if your PR builds on prior discussions, you should recap for people who haven't been following along.
@@ -59,8 +60,9 @@ Summary line...
 Description...
 
 ## Managing your commit history
-clean, squashed when necessary, etc.
-rebasing if it has lagged behind 'develop'
+[clean, squashed when necessary, etc.]
+
+[rebasing if it has lagged behind 'develop']
 
 ## How your PR moves from `develop` to release `3.x.x`
 
@@ -114,11 +116,17 @@ Ideally we aim for **3-4 months** though it usually it extends to **6+ months**.
 
 ## Your PR's Milestone tags
 
+The Reviewer will assign a release milestone to your PR, which determines where in the release cycle your changes will be merged into the main distribution.
+
 Milestones help to prioritize your PR as well as identify where it fits most appropriately in the release cycle, given the scope of the change and how it relates other changes already positioned in the release cycle.
+
+[link/discription to semantic versioning below]
 
 ## Scope of your PR's changes and how it fits into SC's versioning
 
-SuperCollider uses semantic versioning...
+[SuperCollider uses semantic versioning...]
+
+[Define specifically "API change"]
 
 ## Channels of communication
 [links to be added]
