@@ -331,9 +331,15 @@ creating `b1 * 0`, etc, so no feedback happens.
 ### Formlet   
 - [ ] __
 ### FOS 
-- [ ] __
+- [x] _Fixed_
+
+Fixed init sample, reset y1 after init sample is calculated
+
 ### SOS 
-- [ ] __
+- [x] _Fixed_
+
+Fixed init sample, reset y1, y2 after init sample is calculated
+
 ### Normalizer   
 - [ ] __
 ### Limiter   
