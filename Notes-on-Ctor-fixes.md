@@ -275,20 +275,23 @@ creating `b1 * 0`, etc, so no feedback happens.
 
 ### LPZ1
 - [X] _FIXED_
-- reset x1 after init sample is calculated
+- fixed init sample: reset x1 after init sample is calculated
 
 ### HPZ1
 - [X] _FIXED_
-- reset x1 after init sample is calculated
+- fixed init sample: reset x1 after init sample is calculated
 
 ### Slope 
-- [ ] __
+- [x] _FIXED_ 
+- fixed init sample: re/set x1 to 0
 
 ### Delay1 
-- [ ] __
+- [x] _FIXED_ 
+- fixed init sample: re/set x1 to 0.0, first sample out is 0.f
 
 ### Delay2 
-- [ ] __
+- [x] _FIXED_ 
+- fixed init sample: re/set x1, x2 to 0.0, first sample out is 0.f
 
 ### LPZ2
 - [X] _FIXED_
@@ -296,22 +299,29 @@ creating `b1 * 0`, etc, so no feedback happens.
 
 ### HPZ2
 - [X] _FIXED_
-- reset x1 after init sample is calculated
+- fixed init sample: reset x1 after init sample is calculated
 
 ### BPZ2 
 - [X] _FIXED_
-- reset x1 after init sample is calculated
+- fixed init sample: reset x1 after init sample is calculated
 
 ### BRZ2
 - [X] _FIXED_
-- reset x1 after init sample is calculated
+- fixed init sample: reset x1 after init sample is calculated
 
 ### Slew
-- [ ] __
+- [X] _FIXED_
+- fixed init sample: set proper mLevel (x1)
+- NOTE: could add support for ar args, and k2a interp
+
 ### RLPF
-- [ ] __
+- [X] _FIXED_
+- fixed init sample: reset y1, y2
+
 ### RHPF
-- [ ] __
+- [X] _FIXED_
+- fixed init sample: reset y1, y2
+
 ### LPF 
 - [ ] __
 ### HPF 
