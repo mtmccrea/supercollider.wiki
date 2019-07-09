@@ -323,13 +323,25 @@ creating `b1 * 0`, etc, so no feedback happens.
 - fixed init sample: reset y1, y2
 
 ### LPF 
-- [ ] __
+- [x] _FIXED_
+- fixed init sample: reset y1, y2
+- *NOTE:* See slope advancement of `a0`, `b1`, an `b2` - Seems like slope may only be incremented once every 3 output samples, but not on the last `filterRemain` loop, so it would never arrive at it's final value for that block period?
+
 ### HPF 
-- [ ] __
+- [x] _FIXED_
+- fixed init sample: reset y1, y2
+- *NOTE:* See slope advancement of `a0`, `b1`, an `b2` - Seems like slope may only be incremented once every 3 output samples, but not on the last `filterRemain` loop, so it would never arrive at it's final value for that block period?
+
 ### BPF 
-- [ ] __
+- [x] _FIXED_
+- fixed init sample: reset y1, y2
+- *NOTE:* See slope advancement of `a0`, `b1`, an `b2` - Seems like slope may only be incremented once every 3 output samples, but not on the last `filterRemain` loop, so it would never arrive at it's final value for that block period?
+
 ### BRF 
-- [ ] __
+- [x] _FIXED_
+- fixed init sample: reset y1, y2
+- *NOTE:* See slope advancement of `a0`, `b1`, an `b2` - Seems like slope may only be incremented once every 3 output samples, but not on the last `filterRemain` loop, so it would never arrive at it's final value for that block period?
+
 ### Median   
 - [ ] __
 ### MidEQ   
