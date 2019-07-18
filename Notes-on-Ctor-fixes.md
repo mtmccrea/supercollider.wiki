@@ -343,7 +343,18 @@ creating `b1 * 0`, etc, so no feedback happens.
 - *NOTE:* See slope advancement of `a0`, `b1`, an `b2` - Seems like slope may only be incremented once every 3 output samples, but not on the last `filterRemain` loop, so it would never arrive at it's final value for that block period?
 
 ### Median   
-- [ ] __
+- [x] _ FIXED_
+- Fill initial history buffer with 0.f, not the first sample
+  - `unit->m_medianValue[i] = 0.f; // fill with history of silence`
+- clip median size to `[1, kMAXMEDIANSIZE]`, not `[0, kMAXMEDIANSIZE]`
+  - `0` isn't a valid size and causes undefined behavior
+- re-initialize member vars
+- *TODO:* document Median's behavior more clearly:
+Median keeps track of a history of length samples, sorts them, and
+outputs the sample value at the center of that sorted history.
+length is non-modulatable.
+- *TODO:* consider posting a warning if length is outside of [1, 32]
+
 ### MidEQ   
 - [ ] __
 ### Resonz   
