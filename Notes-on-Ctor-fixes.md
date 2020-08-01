@@ -9,6 +9,8 @@ Table of Contents
 * [OscUGens](#oscugens)
 * [FilterUGens](#filterugens)
 
+* [Misc notes along the way](#Misc-notes-along-the-way)
+
 Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go)
 
 ### Notes on testing technique
@@ -389,3 +391,16 @@ Fixed init sample, reset y1, y2 after init sample is calculated
 - [ ] __
 ### MoogFF   
 - [ ] __
+
+# Misc notes along the way
+
+Some UGens were apparently given more attention than others:
+See Clip vs. Wrap vs. Fold, as these seemingly have similar internals.
+
+Clip seems to suggest some generalizable approach to many rate combinations
+(though not necessarily the cleanest).
+
+Clip also suggests a useful solution to calulating the initialization sample:
+for all i-rate args, no internal state vars are advanced (I assume), which
+makes this a good candidate to call next_ii(unit, 1) on.
+i.e. Require UGen authors to include and all i-rate calc func for this purpose.
