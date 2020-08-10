@@ -150,7 +150,7 @@ unit->mDone = true;
 return;
 ```
 If this error is caught and the constructor returns before a member variable is assigned, any future access to that member variable will be undefined behavior. So if there is a risk that any of the variables will still be called after the constructor, these should be initialized to `nullptr` before any error checking is done.
-This is the case in the following example with `unit->msquares`. An early version of the Ctor didn't initialize this member variable, and when an input error was caught, the synth started, and when subsequently `cmd + .` was called, the server crashed because the Dtor tried freeing `unit->msquares`, which was uninitialized.
+This is the case in the following example with `unit->msquares`. An early version of the Ctor didn't initialize this member variable, and when an input error was caught, the synth started, and when subsequently `cmd + .` was called, the server crashed because the Dtor tried freeing `unit->msquares`, which was uninitialized. (An example is mentioned [here](https://github.com/supercollider/supercollider/issues/4387#issuecomment-483884935).)
 
 ```
 inline void MovingXCtorHelper( MovingX* unit, UnitCalcFunc calcFunc )
