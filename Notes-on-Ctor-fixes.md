@@ -139,6 +139,8 @@ first index of weights to always be output (`0`).
 And, both `ak` and `k` calc functions refactored to only aggregate `maxSum` if a trigger occurs—it’s not
 needed otherwise.
 
+**NOTE** will need to be reconciled with a more recent change: https://github.com/supercollider/supercollider/commit/2b3e0af56f1286db7595dfc732a25a3f32af7a9e#diff-3d26df370674c5b458177347c749df05b6450ba2777ff81197f8b5ab8e40c2b1
+
 - [x] Index _OK_ [note doesn't interp k-rate arg at a-rate](https://github.com/mtmccrea/supercollider/wiki/Notes-on-writing-UGens#k-rate-interpolation)
 - [x] IndexL _OK_ note doesn't interp k-rate arg at a-rate
 - [x] FoldIndex _OK_ note doesn't interp k-rate arg at a-rate
