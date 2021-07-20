@@ -104,6 +104,8 @@ _OK, bug filed_ [#4228](https://github.com/supercollider/supercollider/issues/42
 Corrected, though this is a very complex UGen, and I can't be certain all state variables should be reset - could use another pair of eyes on it. 
 In particular `m_stage = ENVGEN_NOT_STARTED` and `m_shape = shape_Hold`
 
+**NOTE** Needs to be reconciled with more recent updates: https://github.com/supercollider/supercollider/commits/develop/server/plugins/LFUGens.cpp
+
 **IEnvGen**
 
 Seems OK based on output. Continue testing?
