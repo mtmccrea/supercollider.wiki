@@ -105,6 +105,8 @@ Corrected, though this is a very complex UGen, and I can't be certain all state 
 In particular `m_stage = ENVGEN_NOT_STARTED` and `m_shape = shape_Hold`
 
 **NOTE** Needs to be reconciled with more recent updates: https://github.com/supercollider/supercollider/commits/develop/server/plugins/LFUGens.cpp
+- to do this, DON'T commit these changes, just make all other changes, then once the commit history is
+up-to-date, manually re-apply these changes, to retain the previous work done in the above link.
 
 **IEnvGen**
 
