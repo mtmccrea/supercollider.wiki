@@ -371,7 +371,7 @@ length is non-modulatable.
 ### MidEQ   
 - [x] _Fixed_
 - restore y1,y2 for init sample.
-- initialize coeffs in ctor, as opposed to triggering update in `MidEQ_next`, because the coeffs, `a0` in particular, won't be updated until the second block, but should be accurate for the current sample because: `ZXP(out) = zin + a0 * (y0 - y2);`. As it was, `a0` was initialized to 0, so the first sample out was equal to the first sample in.
+- initialize coeffs in ctor, as opposed to triggering update in `MidEQ_next`, because the coeffs, `a0` in particular, won't be updated until the second block, but should be accurate for the current sample because: `ZXP(out) = zin + a0 * (y0 - y2);`. As it was, `a0` was initialized to 0, so the first sample out was equal to the first sample in (although it wasn't visible on account of the initialization bug, but it was passed down the initialization chain).
 
 ### Resonz   
 - [ ] __
