@@ -374,7 +374,10 @@ length is non-modulatable.
 - initialize coeffs in ctor, as opposed to triggering update in `MidEQ_next`, because the coeffs, `a0` in particular, won't be updated until the second block, but should be accurate for the current sample because: `ZXP(out) = zin + a0 * (y0 - y2);`. As it was, `a0` was initialized to 0, so the first sample out was equal to the first sample in (although it wasn't visible on account of the initialization bug, but it was passed down the initialization chain).
 
 ### Resonz   
-- [ ] __
+- [x] _Fixed_
+- restore y1,y2 for init sample.
+- initialize coeffs in ctor, as opposed to triggering update in `_next`, because the coeffs, `a0` in particular, won't be updated until the second block, but should be accurate for the first sample because: `ZXP(out) = a0 * (y0 - y2);`. As it was, `a0` was initialized to 0, so the first sample out (and passed down the initialization chain) was ZERO (although it isn't seen because it's passed over because of the initialization bug, and the second sample is output as if it were the first).
+
 ### Ringz   
 - [ ] __
 ### Formlet   
