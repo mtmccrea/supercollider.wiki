@@ -283,15 +283,15 @@ creating `b1 * 0`, etc, so no feedback happens.
 
 ### LPZ1
 - [X] _FIXED_
-- fixed init sample: reset x1 after init sample is calculated
+- calc init sample directly, no need to call `next(1)` and reset `m_x1` if the init sample is straightforward and explicit
 
 ### HPZ1
 - [X] _FIXED_
-- fixed init sample: reset x1 after init sample is calculated
+- calc init sample directly, no need to call `next(1)` and reset `m_x1` if the init sample is straightforward and explicit
 
 ### Slope 
 - [x] _FIXED_ 
-- fixed init sample: re/set x1 to 0
+- calc init sample directly, no need to call `next(1)` and reset `m_x1` if the init sample is straightforward and explicit
 
 ### Delay1 
 - [x] _FIXED_ 
@@ -372,6 +372,7 @@ length is non-modulatable.
 - [x] _Fixed_
 - restore y1,y2 for init sample.
 - initialize coeffs in ctor, as opposed to triggering update in `MidEQ_next`, because the coeffs, `a0` in particular, won't be updated until the second block, but should be accurate for the current sample because: `ZXP(out) = zin + a0 * (y0 - y2);`. As it was, `a0` was initialized to 0, so the first sample out was equal to the first sample in (although it wasn't visible on account of the initialization bug, but it was passed down the initialization chain).
+  - **UPDATE** refactor filter coeff calculation to inline function for accurate calculation of first block
 
 ### Resonz   
 - [x] _Fixed_
