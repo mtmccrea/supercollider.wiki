@@ -303,19 +303,19 @@ creating `b1 * 0`, etc, so no feedback happens.
 
 ### LPZ2
 - [X] _FIXED_
-- reset x1 after init sample is calculated
+- calc init sample directly
 
 ### HPZ2
 - [X] _FIXED_
-- fixed init sample: reset x1 after init sample is calculated
+- calc init sample directly
 
 ### BPZ2 
 - [X] _FIXED_
-- fixed init sample: reset x1 after init sample is calculated
+- calc init sample directly
 
 ### BRZ2
 - [X] _FIXED_
-- fixed init sample: reset x1 after init sample is calculated
+- calc init sample directly
 
 ### Slew
 - [X] _FIXED_
