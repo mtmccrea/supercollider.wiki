@@ -190,22 +190,23 @@ There are outstanding failures in Duty, but those are unrelated to any of the UG
 Ramp's init/first sample are OK, but [issue added](https://github.com/mtmccrea/supercollider/projects/2#card-18501426) to personal todo list
 
 ### Lag 
-- [x] _FIXED_  
+- [x] _FIXED_
+- `y1` restored to be equal to the first input sample. This runs counter to the general rule of setting assuming silence preceding the first sample, but the `Lag` family of UGens are commonly used for control signals, which cannot be assumed to be bound between [-1,1], so fading in (lagging) from a previous value of 0 is not ideal. 
+- As a consequence some a-rate inputs don't have ideal behavior, such as an impulse train being smoothed (first impulse sample is full while proceeding are attenuated/filtered). Future change could set different `y1` values for `kr` and `ar` inputs, but that needs discussion.  
 ### Lag2  
-- [x] _FIXED_  
+- [x] _FIXED_, see note in `Lag` above
 ### Lag3  
-- [x] _FIXED_  
+- [x] _FIXED_, see note in `Lag` above  
 ### LagUD  
-- [x] _FIXED_  
+- [x] _FIXED_, see note in `Lag` above
 ### Lag2UD  
-- [x] _FIXED_  
+- [x] _FIXED_, see note in `Lag` above
 ### Lag3UD  
-- [x] _FIXED_  
+- [x] _FIXED_, see note in `Lag` above
 
 ### VarLag 
-- [x] _skipped_ 
-
-UGen is overwritten by pseudo UGen  
+- [x] _skipped_
+- it's currently overridden by a pseudo ugen
 
 ### OnePole 
 - [x] _FIXED_ with future work
