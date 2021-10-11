@@ -209,7 +209,7 @@ Ramp's init/first sample are OK, but [issue added](https://github.com/mtmccrea/s
 - it's currently overridden by a pseudo ugen
 
 ### OnePole 
-- [x] _FIXED_ with future work
+- [] _FIXED_ with future work
 
 FIXED:
  - Init sample 
@@ -226,6 +226,7 @@ There are spurious notes in the calc funcs about other possible fixes / optimiza
 
 Sweep response for testing: `"/Users/admin/Desktop/StupidCollider/test/UGEN FIX/OnePole/freq response/sweep_magnitude_response.scd"`
 
+**TODO** ^^ revisit the sweep response and just confirm what the proper target response should be.
 
 ### OneZero 
 - [x] _FIXED_
