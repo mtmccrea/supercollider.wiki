@@ -10,6 +10,7 @@ Table of Contents
 * [FilterUGens](#filterugens)
 
 * [Misc notes along the way](#Misc-notes-along-the-way)
+* [Affected Issues and PRs](#affected-issues-and-prs)
 
 Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go)
 
@@ -424,3 +425,25 @@ Clip also suggests a useful solution to calulating the initialization sample:
 for all i-rate args, no internal state vars are advanced (I assume), which
 makes this a good candidate to call next_ii(unit, 1) on.
 i.e. Require UGen authors to include and all i-rate calc func for this purpose.
+
+# Affected Issues and PRs
+
+**Outstanding issues that are related or would be fixed by this**
+- [Initial state of many UGens is not sample accurate. #4127](https://github.com/supercollider/supercollider/issues/4127)
+- [server plugins: Some UGens fail to calculate one sample of output at Ctor #2333](https://github.com/supercollider/supercollider/issues/2333)
+- [UGens init to unexpected values #2343](https://github.com/supercollider/supercollider/issues/2343)
+- [Line, XLine: Incorrect starting value, early arrival, etc. #4279](https://github.com/supercollider/supercollider/issues/4279)
+- [Delay2: first output sample is garbage #4229](https://github.com/supercollider/supercollider/issues/4229)
+- [Delay1's first output sample is its input, rather than 0 #1313](https://github.com/supercollider/supercollider/issues/1313)
+- [Inconsistent initial state of Delay2 #2322](https://github.com/supercollider/supercollider/issues/2322)
+- [Integrator init issue #4879](https://github.com/supercollider/supercollider/issues/4879)
+- [plugins: Impulse Ctor initial output = 1 for iphase = 0 #2864](https://github.com/supercollider/supercollider/issues/2864)
+
+### Related PRs
+- https://github.com/supercollider/supercollider/pull/4971 (PanAz)
+
+### Related discussions
+- work is well underway, with some spotty notes and records here:
+    - https://github.com/mtmccrea/supercollider/projects/1
+    - https://github.com/mtmccrea/supercollider/wiki/Notes-on-Ctor-fixes
+- "Decide on a policy for handling breaking changes when fixing UGen bugs" https://github.com/supercollider/supercollider/issues/4976
