@@ -22,6 +22,8 @@ Line, XLine |   |   |  
 SinOsc | ✓ | ✓ |  
 LFSaw |   |   |  
 
+[^ back to the top](https://github.com/mtmccrea/supercollider/wiki/UGen-Fix-List/)
+
 
 # OscUGens
 
@@ -53,10 +55,10 @@ Pulse | ✓ | na |  
 Klang | ✓ | _ | deferred
 Klank | ✓ | _ | deferred
 
+[^ back to the top](https://github.com/mtmccrea/supercollider/wiki/UGen-Fix-List/)
+
 
 # LFUGens
-
-
 
 UGen | Reviewed | Change Submitted | Reference
 -- | -- | -- | --
@@ -89,6 +91,8 @@ A2K | ✓ |   |  
 EnvGen | ✓ |   |  
 IEnvGen | ✓ |   |  
 DC | ✓ |   |  
+
+[^ back to the top](https://github.com/mtmccrea/supercollider/wiki/UGen-Fix-List/)
 
 
 # FilterUGens
@@ -144,6 +148,23 @@ Hilbert |   |   |  
 FreqShift |   |   |  
 MoogFF |   |   |  
 
+[^ back to the top](https://github.com/mtmccrea/supercollider/wiki/UGen-Fix-List/)
 
 
+# Notes on testing technique
+
+- For Ugens with an input signal:
+  - a. use a signal known to be fixed already (Oscillator, DC, etc.)
+    - `SinOsc`, `Impulse`, and `DC` can be sensible choices. Consider using all 3...
+  - b. use a signal that isn't not random (needs to be the same each time)
+  - c. use a signal that can be made to start at value other than `0` (or `1`, depending on the case). For example, changing the initial phase of an oscillator. initial values of `0` can mask init sample bugs if there is multiplication of that sample involved, in which case a "correct" init/first sample of `0` is indistinguishable from an init sample that was erroneously set manually to `0`
+  - d. run the input signal at multiple frequencies (if applicable), very low, very high, and something more "common". Some bugs will be more obvious toward the edges of the frequency range.
+
+- Modulate parameters at a rate fast enough to distinguish between a-rate modulation and k-rate modulation
+
+- test all rate combinations of input arguments, even if the UGen doesn't accept them. You can find bugs wherein invalid input rates aren't caught and produce erroneous results.
+
+- Plot the initial response of the UGen, from a few block cycles to several. "ringing" behavior should be observed and reasoned through: is this the expected response of the UGen's algorithm, or a problem introduced by an **incorrect** or **improperly reset** init/first sample or other member vars like `y1`, `y2` (previous samples), `b1` (filter coefficients), etc.
+
+- Strictly speaking, the goal is to fix init sample problems, but other bugs turn up along the way. If fixing them, try to commit those separately, as separate PRs, or if not fixing them, at least file an issue.
 
