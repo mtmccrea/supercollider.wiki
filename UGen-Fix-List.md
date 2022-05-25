@@ -1,14 +1,29 @@
+Table of Contents
+=================
+
+* [Scope](#scope)
+    * [Special cases](#special-cases)
+* [OscUGens](#oscugens)
+* [LFUGens](#lfugens)
+* [FilterUGens](#filterugens)
+* [Notes on testing technique](#notes-on-testing-technique)
+
+Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go)
+
 # Scope
 
 The current scope includes 
 
-- OscUGens
-- LFUgens
-- FilterUGens
+- [OscUGens](#OscUGens)
+- [LFUgens](#LFUGens)
+- [FilterUGens](#FilterUGens)
 
 Contributors wanting to expand the scope can update the list below. 
 
-More about the approach and methodology can be found here: TBA - [[RFC Draft](http...)
+More about the approach and methodology can be found in these resources:
+- [RFC: Fix UGen Initializations](https://github.com/supercollider/rfcs/pull/19)
+- [Notes on writing UGens](https://github.com/mtmccrea/supercollider/wiki/Notes-on-writing-UGens)
+- [Notes on testing technique (below)](#notes-on-testing-technique)
 
 ### Special cases
 
@@ -22,7 +37,7 @@ Line, XLine |   |   |  
 SinOsc | ✓ | ✓ |  
 LFSaw |   |   |  
 
-[^ back to the top](https://github.com/mtmccrea/supercollider/wiki/UGen-Fix-List/)
+[^ back to the top](#table-of-contents)
 
 
 # OscUGens
@@ -55,7 +70,7 @@ Pulse | ✓ | na |  
 Klang | ✓ | _ | deferred
 Klank | ✓ | _ | deferred
 
-[^ back to the top](https://github.com/mtmccrea/supercollider/wiki/UGen-Fix-List/)
+[^ back to the top](#table-of-contents)
 
 
 # LFUGens
@@ -92,7 +107,7 @@ EnvGen | ✓ |   |  
 IEnvGen | ✓ |   |  
 DC | ✓ |   |  
 
-[^ back to the top](https://github.com/mtmccrea/supercollider/wiki/UGen-Fix-List/)
+[^ back to the top](#table-of-contents)
 
 
 # FilterUGens
@@ -148,7 +163,7 @@ Hilbert |   |   |  
 FreqShift |   |   |  
 MoogFF |   |   |  
 
-[^ back to the top](https://github.com/mtmccrea/supercollider/wiki/UGen-Fix-List/)
+[^ back to the top](#table-of-contents)
 
 
 # Notes on testing technique
@@ -168,3 +183,4 @@ MoogFF |   |   |  
 
 - Strictly speaking, the goal is to fix init sample problems, but other bugs turn up along the way. If fixing them, try to commit those separately, as separate PRs, or if not fixing them, at least file an issue.
 
+[^ back to the top](#table-of-contents)
