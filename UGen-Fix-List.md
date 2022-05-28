@@ -30,11 +30,11 @@ More about the approach and methodology can be found in these resources:
 Some UGens need to be working properly in order to accurately test and correct other UGens. These might be submitted out-of-order to support work on the other UGens
 
 
-UGen | Reviewed | Change Submitted | Reference
+UGen | Reviewed | Submitted | Reference
 -- | -- | -- | --
 Impulse | ✓ | ✓ | [#4150](https://github.com/supercollider/supercollider/pull/4150)
 Line, XLine |   |   |  
-SinOsc | ✓ | ✓ |  
+SinOsc | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
 LFSaw |   |   |  
 
 [^ back to the top](#table-of-contents)
@@ -42,30 +42,30 @@ LFSaw |   |   |  
 
 # OscUGens
 
-UGen | Reviewed | Change Submitted | Reference
+UGen | Reviewed | Submitted | Reference
 -- | -- | -- | --
-DegreeToKey | ✓ | ✓ |  
+DegreeToKey | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
 Select | ✓ | na |  
 TWindex | ✓ | na |  
 Index | ✓ | na |  
 IndexL | ✓ | na |  
-FoldIndex | ✓ | ✓ |  
+FoldIndex | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
 WrapIndex | ✓ | na |  
 IndexInBetween | ✓ | na |  
-DetectIndex | ✓ | ✓ |  
-Shaper | ✓ | ✓ |  
-FSinOsc | ✓ | ✓ |  
-PsinGrain | ✓ | ✓ |  
-SinOsc | ✓ | ✓ |  
-SinOscFB | ✓ | ✓ |  
-Osc | ✓ | ✓ |  
-OscN | ✓ | ✓ |  
-COsc | ✓ | ✓ |  
-VOsc | ✓ | ✓ |  
-VOsc3 | ✓ | ✓ |  
-Formant | ✓ | ✓ |  
-Blip | ✓ | ✓ |  
-Saw | ✓ | ✓ |  
+DetectIndex | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
+Shaper | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
+FSinOsc | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
+PsinGrain | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
+SinOsc | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
+SinOscFB | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
+Osc | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
+OscN | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
+COsc | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
+VOsc | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
+VOsc3 | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
+Formant | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
+Blip | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
+Saw | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
 Pulse | ✓ | na |  
 Klang | ✓ | _ | deferred
 Klank | ✓ | _ | deferred
@@ -75,7 +75,7 @@ Klank | ✓ | _ | deferred
 
 # LFUGens
 
-UGen | Reviewed | Change Submitted | Reference
+UGen | Reviewed | Submitted | Reference
 -- | -- | -- | --
 Vibrato | ✓ |   |  
 LFPulse | ✓ |   |  
@@ -112,7 +112,7 @@ DC | ✓ |   |  
 
 # FilterUGens
 
-UGen | Reviewed | Change Submitted | Reference
+UGen | Reviewed | Submitted | Reference
 -- | -- | -- | --
 Ramp | ✓ |   |  
 Lag | ✓ |   |  
