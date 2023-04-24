@@ -93,7 +93,7 @@ SyncSaw | ✓ |   |  
 T2K | ✓ |   |  
 T2A | ✓ |   |  
 Line | ✓ |   |  
-Impulse | ✓ | ✓ | ‣
+Impulse | ✓ | ✓ | [#4150](https://github.com/supercollider/supercollider/pull/4150)
 XLine | ✓ |   |  
 Cutoff | ✓ |   |  
 LinExp | ✓ |   |  
