@@ -131,7 +131,7 @@ OnePole | ✓ |   |  
 OneZero | ✓ |   |  
 TwoPole | ✓ |   |  
 TwoZero | ✓ |   |  
-Integrator | ✓ |   |  
+Integrator | ✓ | ✓ | [#5352](https://github.com/supercollider/supercollider/pull/5352)
 Decay | ✓ |   |  
 Decay2 | ✓ |   |  
 LeakDC | ✓ |   |  
