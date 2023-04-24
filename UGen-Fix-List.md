@@ -21,7 +21,7 @@ The current scope includes:
 
 Out of the current scope, but some changes will be made:
 
-- TriggerUGens
+- [TriggerUGens](#triggerugens)
 
 Contributors wanting to expand the scope can update the list below. 
 
