@@ -6,6 +6,7 @@ Table of Contents
 * [OscUGens](#oscugens)
 * [LFUGens](#lfugens)
 * [FilterUGens](#filterugens)
+* [TriggerUGens](#triggerugens)
 * [Notes on testing technique](#notes-on-testing-technique)
 
 Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go)
@@ -165,6 +166,14 @@ MoogFF |   |   |  
 
 [^ back to the top](#table-of-contents)
 
+# TriggerUGens
+**Note** `TriggerUGens` aren't currently in the scope of work for the initialization bug fixes. 
+But some may be fixed in the course of addressing the above UGens, so those will be noted here.
+UGen | Reviewed | Submitted | Reference
+-- | -- | -- | --
+Poll | ✓ | ✓ |  [#5965](https://github.com/supercollider/supercollider/pull/5965)
+
+[^ back to the top](#table-of-contents)
 
 # Notes on testing technique
 
