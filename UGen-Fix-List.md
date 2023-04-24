@@ -68,8 +68,8 @@ Formant | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/p
 Blip | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
 Saw | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
 Pulse | ✓ | na |  
-Klang | ✓ | _ | deferred
-Klank | ✓ | _ | deferred
+Klang | ✓ | ✓ | [#5817](https://github.com/supercollider/supercollider/pull/5817)
+Klank | ✓ | ✓ | [#5817](https://github.com/supercollider/supercollider/pull/5817)
 
 [^ back to the top](#table-of-contents)
 
