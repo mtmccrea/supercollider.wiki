@@ -13,11 +13,15 @@ Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go)
 
 # Scope
 
-The current scope includes 
+The current scope includes:
 
 - [OscUGens](#OscUGens)
 - [LFUgens](#LFUGens)
 - [FilterUGens](#FilterUGens)
+
+Out of the current scope, but some changes will be made:
+
+- TriggerUGens
 
 Contributors wanting to expand the scope can update the list below. 
 
