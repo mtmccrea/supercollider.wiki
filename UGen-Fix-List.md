@@ -37,10 +37,10 @@ Some UGens need to be working properly in order to accurately test and correct o
 
 UGen | Reviewed | Submitted | Reference
 -- | -- | -- | --
-Impulse | ✓ | ✓ | [#4150](https://github.com/supercollider/supercollider/pull/4150)
-Line, XLine |   |   |  
-SinOsc | ✓ | ✓ |  [#5787](https://github.com/supercollider/supercollider/pull/5787)
-LFSaw |   |   |  
+Impulse     | ✓ | ✓ | [#4150](https://github.com/supercollider/supercollider/pull/4150)
+Line, XLine | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
+SinOsc      | ✓ | ✓ | [#5787](https://github.com/supercollider/supercollider/pull/5787)
+LFSaw       | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
 
 [^ back to the top](#table-of-contents)
 
@@ -81,36 +81,36 @@ Klank | ✓ | ✓ | [#5817](https://github.com/supercollider/supercollider/pull/
 # LFUGens
 
 UGen | Reviewed | Submitted | Reference
--- | -- | -- | --
-Vibrato | ✓ |   |  
+--      | -- | -- | --
+Vibrato | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
 LFPulse | ✓ |   |  
-LFSaw | ✓ |   |  
-LFCub | ✓ |   |  
-LFTri | ✓ |   |  
+LFSaw   | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
+LFCub   | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
+LFTri   | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
 LFGauss | ✓ |   |  
-VarSaw | ✓ |   |  
+VarSaw  | ✓ |   |  
 SyncSaw | ✓ |   |  
-T2K | ✓ |   |  
-T2A | ✓ |   |  
-Line | ✓ |   |  
+T2K     | ✓ |   |  
+T2A     | ✓ |   |  
 Impulse | ✓ | ✓ | [#4150](https://github.com/supercollider/supercollider/pull/4150)
-XLine | ✓ |   |  
-Cutoff | ✓ |   |  
-LinExp | ✓ |   |  
-Clip | ✓ |   |  
-Wrap | ✓ |   |  
-Fold | ✓ |   |  
-Unwrap | ✓ |   |  
-ModDif | ✓ |   |  
+Line    | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
+XLine   | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
+Cutoff  | ✓ |   |  
+LinExp  | ✓ |   |  
+Clip    | ✓ |   |  
+Wrap    | ✓ |   |  
+Fold    | ✓ |   |  
+Unwrap  | ✓ |   |  
+ModDif  | ✓ |   |  
 AmpComp | ✓ |   |  
 AmpCompA | ✓ |   |  
-InRect | ✓ |   |  
+InRect  | ✓ |   |  
 InRange | ✓ |   |  
 Trapezoid | ✓ |   |  
-A2K | ✓ |   |  
-EnvGen | ✓ |   |  
+A2K     | ✓ |   |  
+EnvGen  | ✓ |   |  
 IEnvGen | ✓ |   |  
-DC | ✓ |   |  
+DC      | ✓ |   |  
 
 [^ back to the top](#table-of-contents)
 
