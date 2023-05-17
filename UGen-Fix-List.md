@@ -175,10 +175,12 @@ MoogFF |   |   |  
 **Note** `TriggerUGens` aren't currently in the scope of work for the initialization bug fixes. 
 But some may be fixed in the course of addressing the above UGens, so those will be noted here.
 UGen | Reviewed | Submitted | Reference
--- | -- | -- | --
-Poll | ✓ | ✓ |  [#5965](https://github.com/supercollider/supercollider/pull/5965)
-FreeSelf | ✓ | ✓ |  [#5914](https://github.com/supercollider/supercollider/pull/5914)
-PauseSelf | ✓ | ✓ |  [#5914](https://github.com/supercollider/supercollider/pull/5914)
+--        | -- | -- | --
+Poll      | ✓ | ✓ | [#5965](https://github.com/supercollider/supercollider/pull/5965)
+FreeSelf  | ✓ | ✓ | [#5914](https://github.com/supercollider/supercollider/pull/5914)
+PauseSelf | ✓ | ✓ | [#5914](https://github.com/supercollider/supercollider/pull/5914)
+Trig      | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
+Trig1     | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
 
 
 [^ back to the top](#table-of-contents)
