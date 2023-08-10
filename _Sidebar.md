@@ -14,7 +14,7 @@
  </details>
 
  <details>
- <summary>_ Or not</summary>
+ <summary> &nbsp; Or not</summary>
   <a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Reviewers"> [WIP] For PR Reviewers </a>  <br/>
   <a href= "https://github.com/mtmccrea/supercollider/wiki/Code-style-guidelines"> Code style guidelines </a>  <br/>
  </details>
