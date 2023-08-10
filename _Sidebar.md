@@ -50,7 +50,7 @@
 
 <!-- Unordered lists with category headers-->
 
-# Contributing to SC
+# Contributing to SC (H1)
 
 <details>
 <summary> <b> Using unordered lists </b> </summary>
@@ -75,7 +75,7 @@
 </ul>
 </details>
 
-## Developer Resources
+## Developer Resources (H2)
 
 <details>
 <summary> <b> Using unordered lists </b> </summary>
@@ -100,7 +100,7 @@
 </ul>
 </details>
 
-### Platforms
+### Platforms (H3)
 
 <details>
 <summary> <b> Using unordered lists </b> </summary>
