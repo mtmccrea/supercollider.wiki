@@ -1,8 +1,10 @@
 <details>
 <summary>Category 1</summary>
-- [[WIP] For PR Authors](https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Authors)
-- [[WIP] For PR Reviewers](https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Reviewers)
-- [Code style guidelines](https://github.com/mtmccrea/supercollider/wiki/Code-style-guidelines)
+<ul>
+<li> <a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Authors"> [WIP] For PR Authors </a> </li>
+<li> <a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Reviewers"> [WIP] For PR Reviewers </a> </li>
+<li> <a href= "https://github.com/mtmccrea/supercollider/wiki/Code-style-guidelines"> Code style guidelines </a> </li>
+</ul>
 </details>
 <details>
 <summary>Category 2</summary>
