@@ -248,8 +248,20 @@
 <ul>
 
 <li> <a href= 
-"https://github.com/supercollider/supercollider/wiki/Issue-Labels"
-> Issue labels </a> </li>
+"https://github.com/supercollider/supercollider/wiki/Academic-Papers"
+> Academic Papers </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/sc140"
+> sc140 </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Pieces-with-live-instruments-or-voice"
+> Pieces with live instruments or voice </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/SuperCollider-Symposium"
+> SuperCollider Symposium </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/PlayBuf-2017"
+> PlayBuf 2017 </a> </li>
 
 </details>
 
