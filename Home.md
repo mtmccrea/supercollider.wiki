@@ -2,7 +2,7 @@ Welcome to the SuperCollider Wiki! 👋
 
 This space largely hosts resources for developing SuperCollider, as well as some community resources. 
 
-If you’re here because you’d like to contribute to the project, that's **great**, we’re glad you’re here!  🔊 SC was built by many many enthusiastic people like you, and your contributions mean a lot to the community!
+If you’re here because you’d like to contribute to the project, that's **great**, we’re glad you’re here! SC was built by many many enthusiastic people like you, and your contributions mean a lot to the community! 🔊
 
 If you’re looking for information on *using* SuperCollider, the [project README](https://github.com/supercollider/supercollider/blob/develop/README.md) has general information about SC, installation instructions, links to tutorials, and more.
 
