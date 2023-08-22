@@ -102,19 +102,11 @@
 <ul>
 
 <li> <a href= 
-"https://github.com/supercollider/supercollider/wiki/Issue-Labels"
-> Issue labels </a> </li>
-
-</details>
-
-<!-- TOGGLE :: Reviewing :: -->
-<details>
-<summary> <b> Reviewing </b> </summary>
-<ul>
-
+"https://github.com/supercollider/supercollider/wiki/3.13-Changelog-notes"
+> 3.13 Changelog notes </a> </li>
 <li> <a href= 
-"https://github.com/supercollider/supercollider/wiki/Issue-Labels"
-> Issue labels </a> </li>
+"https://github.com/supercollider/supercollider/wiki/macOS-Signing-and-Notarization"
+> macOS signing and notarization </a> </li>
 
 </details>
 
@@ -124,8 +116,35 @@
 <ul>
 
 <li> <a href= 
-"https://github.com/supercollider/supercollider/wiki/Issue-Labels"
-> Issue labels </a> </li>
+"https://github.com/supercollider/supercollider/wiki/Project-Structure"
+> Project Structure </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Continuous-Integration---GitHub-Actions"
+> Continuous Integration GitHub Actions </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Continuous-Integration---Travis-&-Appveyor"
+> Continuous Integration Travis & Appveyor </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/GitHub-Actions-migration-notes"
+> GitHub Actions migration notes </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Project-tasks-organization"
+> Project tasks organization </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/scsynth-development"
+> scsynth development </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/%5BWIP%5D-notes-for-refactoring-the-server-implementation"
+> Notes for refactoring the server implementation </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Miscellaneous-project-information-(CI,-maintenance-scripts,-etc.))"
+> Miscellaneous project information (CI, maintenance scripts, etc.) </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Project-Directions"
+> Project Directions </a> </li>
+<li> <a href= 
+"https://supercollider.github.io/survey/2019/02/24/supercollider-user-survey-2019-results"
+> SC User Survey </a> </li>
 
 </details>
 
