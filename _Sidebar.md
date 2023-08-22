@@ -165,29 +165,45 @@
 
 ## Learning
 
+- [Tutorials]()
+- [Debugging Tips]()
+- Community (forums, meetings, meetups)
+
+<!-- TOGGLE :: More :: -->
+<details>
+<summary> <b> More </b> </summary>
+<ul>
+
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Errors-FAQ"
+> Errors FAQ </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Recording-in-SuperCollider-(WIP)"
+> Recording in SuperCollider </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Systems-interfacing-with-SC"
+> Systems interfacing with SC </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Plugins-development"
+> Plugins development </a> </li>
+
+</details>
+
 
 ## About and with SC
 
+- [Blogs and Sites]()
+- [awesome-collider](https://github.com/madskjeldgaard/awesome-supercollider)
+- [2019 SC User Survey](https://supercollider.github.io/survey/2019/02/24/supercollider-user-survey-2019-results)
+
+<!-- TOGGLE :: More :: -->
 <details>
-<summary> <b> Using unordered lists </b> </summary>
+<summary> <b> More </b> </summary>
 <ul>
-<li> <a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Authors"> [WIP] For PR Authors </a> </li>
-<li> <a href= "https://github.com/mtmccrea/supercollider/wiki/Development-workflow"> Development workflow </a> </li>
-<details>
-<summary>More Categories</summary>
-  <ul>
-  <li> <a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Reviewers"> [WIP] For PR Reviewers </a> </li>
-  <li> <a href= "https://github.com/mtmccrea/supercollider/wiki/Code-style-guidelines"> Code style guidelines </a> </li>
-  </ul>
-</details>
-<details>
-<summary>Still More Categories</summary>
-  <ul>
-  <li> <a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Reviewers"> [WIP] For PR Reviewers </a> </li>
-  <li> <a href= "https://github.com/mtmccrea/supercollider/wiki/Code-style-guidelines"> Code style guidelines </a> </li>
-  </ul>
-</details>
-<li> <a href= "https://github.com/mtmccrea/supercollider/wiki/Development-workflow"> Development workflow </a> </li>
-</ul>
+
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Issue-Labels"
+> Issue labels </a> </li>
+
 </details>
 
