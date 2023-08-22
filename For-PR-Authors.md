@@ -15,7 +15,7 @@ __**NOTE: This document is not ready for detailed review, and is very much a WIP
 * [Channels of communication](#channels-of-communication)
 * [A note about sc3\-plugins](#a-note-about-sc3-plugins)
 
-Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go)
+<!-- ToC Created by gh-md-toc: https://github.com/ekalinin/github-markdown-toc.go -->
 
 ## Purpose and motivation
 First and foremost, thank you for your time and enthusiasm you've put into the SuperCollider project! We're glad you're here and are excited to be building SC together.
