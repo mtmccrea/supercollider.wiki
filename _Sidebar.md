@@ -154,8 +154,20 @@
 <ul>
 
 <li> <a href= 
-"https://github.com/supercollider/supercollider/wiki/Issue-Labels"
-> Issue labels </a> </li>
+"https://github.com/supercollider/supercollider/wiki/Qt-5.9-info"
+> Qt 5.9 info </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Path-searching"
+> Path searching </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Adding-to-QtCollider-widgets"
+> Adding to QtCollider widgets </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Undocumented-classes-and-methods-list"
+> Undocumented classes and methods list </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Translating-the-IDE"
+> Translating the IDE </a> </li>
 
 </details>
 
@@ -165,8 +177,14 @@
 <ul>
 
 <li> <a href= 
-"https://github.com/supercollider/supercollider/wiki/Issue-Labels"
-> Issue labels </a> </li>
+"https://github.com/supercollider/supercollider/wiki/Dev-Team-Meeting-Minutes"
+> Dev Team Meeting Minutes </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/sc-dev-Meeting-Procedure-&-Templates"
+> Meeting Procedure & Templates </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Oct-27th-Meeting-minutes"
+> Oct 27th Meeting minutes </a> </li>
 
 </details>
 
@@ -176,8 +194,17 @@
 <ul>
 
 <li> <a href= 
-"https://github.com/supercollider/supercollider/wiki/Issue-Labels"
-> Issue labels </a> </li>
+"https://github.com/supercollider/supercollider/wiki/Platform-Support"
+> Platform Support </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Installing-SuperCollider-from-source-on-Ubuntu"
+> Installing SC from source on Ubuntu </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Installing-SuperCollider-on-Fedora"
+> Installing SC on Fedora </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/Installing-SuperCollider-on-Ubuntu-systems"
+> Installing SC on Ubuntu </a> </li>
 
 </details>
 
