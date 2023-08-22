@@ -6,11 +6,9 @@
 ## Contributing to SC
 
 <!-- Root level pages can simply use wiki interlinking syntax -->
-[Contributing to SC]()
-
-[Filing GitHub Issues]()
-
-[Submitting Pull Requests]()
+* [Contributing to SC]()
+* [Filing GitHub Issues]()
+* [Submitting Pull Requests]()
 
 <!-- Less frequently visited pages can be nested one level deep with a toggle -->
 <details>
