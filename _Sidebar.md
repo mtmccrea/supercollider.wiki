@@ -1,28 +1,33 @@
-<!-- with just line breaks -->
-<a href= "https://github.com/mtmccrea/supercollider/wiki/Development-workflow"> Home </a> <br/>
-<a href= "https://github.com/mtmccrea/supercollider/wiki/Development-workflow"> Other important one </a> <br/>
+<!-- HOME, leave this one here! -->
+[Wiki Home](Home)
 
+
+<!-- Categories are level-2 headers -->
+## Contributing to SC
+
+<!-- Root level pages can simply use wiki interlinking syntax -->
+[Contributing to SC]()
+
+[Filing GitHub Issues]()
+
+[Submitting Pull Requests]()
+
+<!-- Less frequently visited pages can be nested one level deep with a toggle -->
 <details>
-<summary> <b> Using Line Breaks </b> </summary>
-<a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Authors"> [WIP] For PR Authors </a> <br/>
-<a href= "https://github.com/mtmccrea/supercollider/wiki/Development-workflow"> Development workflow </a> <br/>
-
- <details>
- <summary> &nbsp; Now with spaces </summary>
-  &nbsp;&nbsp; <a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Reviewers"> [WIP] For PR Reviewers </a>  <br/>
-  &nbsp;&nbsp; <a href= "https://github.com/mtmccrea/supercollider/wiki/Code-style-guidelines"> Code style guidelines </a>  <br/>
- </details>
-
- <details>
- <summary> &nbsp; Or not</summary>
-  <a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Reviewers"> [WIP] For PR Reviewers </a>  <br/>
-  <a href= "https://github.com/mtmccrea/supercollider/wiki/Code-style-guidelines"> Code style guidelines </a>  <br/>
- </details>
+<summary> <b> For Contributors </b> </summary>
+<ul>
+<li> <a href= "https://github.com/supercollider/supercollider/wiki/%5BWIP%5D-Contributing-Help-files,-Tutorials,-and-other-SCDocs"> Contributing SCDocs (Help, Tutorials, etc) </a> </li>
+<li> <a href= "https://github.com/supercollider/supercollider/wiki/%5BWIP%5D-Contributing-FAQ"> Contributing FAQ </a> </li>
 
 </details>
 
+## Developer Resources
 
-<!-- with just Unordered lists -->
+
+## Learning
+
+
+## About and with SC
 
 <details>
 <summary> <b> Using unordered lists </b> </summary>
@@ -47,80 +52,3 @@
 </ul>
 </details>
 
-
-<!-- Unordered lists with category headers-->
-
-# Contributing to SC (H1)
-
-<details>
-<summary> <b> Using unordered lists </b> </summary>
-<ul>
-<li> <a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Authors"> [WIP] For PR Authors </a> </li>
-<li> <a href= "https://github.com/mtmccrea/supercollider/wiki/Development-workflow"> Development workflow </a> </li>
-<details>
-<summary>More Categories</summary>
-  <ul>
-  <li> <a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Reviewers"> [WIP] For PR Reviewers </a> </li>
-  <li> <a href= "https://github.com/mtmccrea/supercollider/wiki/Code-style-guidelines"> Code style guidelines </a> </li>
-  </ul>
-</details>
-<details>
-<summary>Still More Categories</summary>
-  <ul>
-  <li> <a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Reviewers"> [WIP] For PR Reviewers </a> </li>
-  <li> <a href= "https://github.com/mtmccrea/supercollider/wiki/Code-style-guidelines"> Code style guidelines </a> </li>
-  </ul>
-</details>
-<li> <a href= "https://github.com/mtmccrea/supercollider/wiki/Development-workflow"> Development workflow </a> </li>
-</ul>
-</details>
-
-## Developer Resources (H2)
-
-<details>
-<summary> <b> Using unordered lists </b> </summary>
-<ul>
-<li> <a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Authors"> [WIP] For PR Authors </a> </li>
-<li> <a href= "https://github.com/mtmccrea/supercollider/wiki/Development-workflow"> Development workflow </a> </li>
-<details>
-<summary>More Categories</summary>
-  <ul>
-  <li> <a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Reviewers"> [WIP] For PR Reviewers </a> </li>
-  <li> <a href= "https://github.com/mtmccrea/supercollider/wiki/Code-style-guidelines"> Code style guidelines </a> </li>
-  </ul>
-</details>
-<details>
-<summary>Still More Categories</summary>
-  <ul>
-  <li> <a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Reviewers"> [WIP] For PR Reviewers </a> </li>
-  <li> <a href= "https://github.com/mtmccrea/supercollider/wiki/Code-style-guidelines"> Code style guidelines </a> </li>
-  </ul>
-</details>
-<li> <a href= "https://github.com/mtmccrea/supercollider/wiki/Development-workflow"> Development workflow </a> </li>
-</ul>
-</details>
-
-### Platforms (H3)
-
-<details>
-<summary> <b> Using unordered lists </b> </summary>
-<ul>
-<li> <a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Authors"> [WIP] For PR Authors </a> </li>
-<li> <a href= "https://github.com/mtmccrea/supercollider/wiki/Development-workflow"> Development workflow </a> </li>
-<details>
-<summary>More Categories</summary>
-  <ul>
-  <li> <a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Reviewers"> [WIP] For PR Reviewers </a> </li>
-  <li> <a href= "https://github.com/mtmccrea/supercollider/wiki/Code-style-guidelines"> Code style guidelines </a> </li>
-  </ul>
-</details>
-<details>
-<summary>Still More Categories</summary>
-  <ul>
-  <li> <a href= "https://github.com/mtmccrea/supercollider/wiki/%5BWIP%5D-For-PR-Reviewers"> [WIP] For PR Reviewers </a> </li>
-  <li> <a href= "https://github.com/mtmccrea/supercollider/wiki/Code-style-guidelines"> Code style guidelines </a> </li>
-  </ul>
-</details>
-<li> <a href= "https://github.com/mtmccrea/supercollider/wiki/Development-workflow"> Development workflow </a> </li>
-</ul>
-</details>
