@@ -168,6 +168,9 @@
 <li> <a href= 
 "https://github.com/supercollider/supercollider/wiki/Translating-the-IDE"
 > Translating the IDE </a> </li>
+<li> <a href= 
+"https://github.com/supercollider/supercollider/wiki/PlayBuf-2017"
+> PlayBuf 2017 </a> </li>
 
 </details>
 
@@ -259,9 +262,6 @@
 <li> <a href= 
 "https://github.com/supercollider/supercollider/wiki/SuperCollider-Symposium"
 > SuperCollider Symposium </a> </li>
-<li> <a href= 
-"https://github.com/supercollider/supercollider/wiki/PlayBuf-2017"
-> PlayBuf 2017 </a> </li>
 
 </details>
 
