@@ -1,8 +1,6 @@
 # Reviewer instructions
 
-This document is intended primarily for new reviewers on the SuperCollider project. Probably, you
-are reading this because you are interested in reviewing PRs and want more information on how to do
-that. Welcome!
+Here, you'll find information on how to review pull requests (PRs) for the SuperCollider project. Welcome!
 
 ### Table of Contents
 
@@ -19,12 +17,29 @@ that. Welcome!
 
 <!-- Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go) -->
 
+
+## The big picture
+
+Code reviews are essential to the development of quality software, but they can also be frustrating and time-consuming. There are a lot of great resources online on the philosophy, techniques, and best practices for code reviews. To get you started, here are some links worth checking out:
+
+- https://blog.codereview.chat/2019/07/15/the-code-review-bottleneck.html
+- https://github.com/joho/awesome-code-review
+
+
+## Getting into reviewing easily
+
+Some parts of SuperCollider are easier to review than others. If you're looking for an easy way to get involved as a reviewer, focus on PRs labeled `good first issue`, `comp: help`, `comp: examples`, etc. 
+
+Most of these can be reviewed just by reading them. Following and participating in review discussions can also help you get quickly acquainted with the review process.
+
+
 ## Prerequisites for reviewers
 
 - Be familiar with [CONTRIBUTING.md](https://github.com/supercollider/supercollider/blob/develop/CONTRIBUTING.md), [DEVELOPING.md](https://github.com/supercollider/supercollider/blob/develop/DEVELOPING.md), [git workflow](https://github.com/supercollider/supercollider/wiki/git-workflow-and-guidelines), [Code of Conduct](https://github.com/supercollider/supercollider/blob/develop/CODE_OF_CONDUCT.md), and this document
 - Be familiar with or willing to learn about the part of the project related to the PR you're reviewing
 - Have previously participated in PR review discussions, and/or have previous PR review experience
 - Bring lots of patience 
+
 
 ## Overview
 
@@ -35,6 +50,9 @@ The major tasks for a reviewer are:
 2. Communicate clearly about task (1) with PR authors and other collaborators. This includes effectively using labels, milestones, and projects, triaging spin-off discussions that may result from a PR review, and giving PR authors accurate and direct instructions when needed.
 
 3. Make SuperCollider an enjoyable project to contribute to. This includes being friendly and respectful toward PR authors and other collaborators, being transparent about project rules and procedures, and making sure PRs you review are merged or closed in a timely manner.
+
+[^top](#table-of-contents)
+
 
 ## Quick checklist
 
@@ -52,6 +70,7 @@ This is meant as a reference checklist of the bare minimum of things to check be
 
 - Does the PR need tests? Are any new tests thorough enough, and do they follow our guidelines [link]? Unfortunately, tests written in SC don't currently run in CI, so those need to be checked manually by at least one reviewer. Talk to Brian H (@brianlheim) if you want to help fix this!
 
+
 ## How to get started as a reviewer
 
 1. Make sure you meet all the prerequisites listed above. We won't quiz you, but it's important that we're all on the same page to avoid unnecessary misunderstandings or disagreements during reviews.
@@ -65,10 +84,14 @@ This is meant as a reference checklist of the bare minimum of things to check be
 For your first few reviews, a more experienced reviewer will look over your review, leave any
 necessary feedback, and perform the final merge.
 
+[^top](#table-of-contents)
+
+
 ## Various instructions and guidelines
 
 Before beginning to review PRs, make sure you've reviewed the project documentation linked in
 "Prerequisites". Feel free to ask questions if anything seems unclear or incorrect.
+
 
 ### Using reviews
 
