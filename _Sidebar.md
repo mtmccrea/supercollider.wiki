@@ -9,8 +9,8 @@
 <!-- The visible root-level pages can use simple wiki interlinking syntax -->
 
 * [Contributing to SC]()
-* [Filing Issues / Requests](Filing-GitHub-Issues)
-* [Submitting Pull Requests]()
+* [Issues, bugs, feature requests](Filing-GitHub-Issues)
+* [Pull Requests]()
 
 <!-- Less frequently visited pages can be nested one level deep with a categorical toggle -->
 <!-- The list format requires HTML syntax :-/ -->
