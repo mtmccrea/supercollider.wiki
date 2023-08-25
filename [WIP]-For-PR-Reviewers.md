@@ -4,6 +4,21 @@ This document is intended primarily for new reviewers on the SuperCollider proje
 are reading this because you are interested in reviewing PRs and want more information on how to do
 that. Welcome!
 
+### Table of Contents
+
+  * [Contributing to SC](#contributing-to-sc)
+  * [Developer Resources](#developer-resources)
+  * [Learning](#learning)
+  * [About and with SC](#about-and-with-sc)
+* [Reviewer instructions](#reviewer-instructions)
+  * [Prerequisites for reviewers](#prerequisites-for-reviewers)
+  * [Overview](#overview)
+  * [Quick checklist](#quick-checklist)
+  * [How to get started as a reviewer](#how-to-get-started-as-a-reviewer)
+  * [Various instructions and guidelines](#various-instructions-and-guidelines)
+
+<!-- Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go) -->
+
 ## Prerequisites for reviewers
 
 - Be familiar with [CONTRIBUTING.md](https://github.com/supercollider/supercollider/blob/develop/CONTRIBUTING.md), [DEVELOPING.md](https://github.com/supercollider/supercollider/blob/develop/DEVELOPING.md), [git workflow](https://github.com/supercollider/supercollider/wiki/git-workflow-and-guidelines), [Code of Conduct](https://github.com/supercollider/supercollider/blob/develop/CODE_OF_CONDUCT.md), and this document
