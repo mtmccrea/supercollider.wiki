@@ -2,16 +2,21 @@ Here, you'll find information on how to review pull requests (PRs) for the Super
 
 ### Table of Contents
 
-  * [Contributing to SC](#contributing-to-sc)
-  * [Developer Resources](#developer-resources)
-  * [Learning](#learning)
-  * [About and with SC](#about-and-with-sc)
-* [Reviewer instructions](#reviewer-instructions)
-  * [Prerequisites for reviewers](#prerequisites-for-reviewers)
-  * [Overview](#overview)
-  * [Quick checklist](#quick-checklist)
-  * [How to get started as a reviewer](#how-to-get-started-as-a-reviewer)
-  * [Various instructions and guidelines](#various-instructions-and-guidelines)
+* [The big picture](#the-big-picture)
+* [How to get started as a reviewer](#how-to-get-started-as-a-reviewer)
+    * [Getting into reviewing easily](#getting-into-reviewing-easily)
+* [Prerequisites for reviewers](#prerequisites-for-reviewers)
+* [Overview](#overview)
+* [Quick review checklist](#quick-review-checklist)
+* [Instructions and guidelines](#instructions-and-guidelines)
+  * [Using GitHub Reviews](#using-github-reviews)
+    * [Merging](#merging)
+    * [Using assignments](#using-assignments)
+  * [Labels, milestones and projects](#labels-milestones-and-projects)
+    * [Labels](#labels)
+    * [Milestones](#milestones)
+    * [Projects](#projects)
+  * [Guidelines](#guidelines)
 
 <!-- Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go) -->
 
