@@ -96,13 +96,11 @@ Before beginning to review PRs, make sure you've reviewed the project documentat
 
 ## Using GitHub Reviews
 
-When you leave a review, you have three options: "Comment", "Approve", "Request changes". 
-
+When you leave a review, you have three options: "Comment", "Request changes", "Approve". 
+- Use the "**Comment**" review option for questions, concerns, and general commentary.
 - Leave a "**Request changes**" review, if you have any request at all——a request to rebase, a request for more information, or a request for code changes. This makes it clear to other reviewers from the PR list page that the PR has already been addressed by a reviewer.
-
 - Give an "**Approve**" review only when you believe the PR is ready for merging.
 
-- Use the "**Comment**" review option for questions, concerns, and general commentary.
 
 ### Merging
 New reviewers should not merge PRs. In general, each PR should be reviewed by at least one person and merged by a different person. 
