@@ -1,5 +1,3 @@
-# Reviewer instructions
-
 Here, you'll find information on how to review pull requests (PRs) for the SuperCollider project. Welcome!
 
 ### Table of Contents
@@ -18,14 +16,14 @@ Here, you'll find information on how to review pull requests (PRs) for the Super
 <!-- Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go) -->
 
 
-## The big picture
+# The big picture
 
 Code reviews are essential to the development of quality software, but they can also be frustrating and time-consuming. There are a lot of great resources online on the philosophy, techniques, and best practices for code reviews. To get you started, here are some links worth checking out:
 
 - https://blog.codereview.chat/2019/07/15/the-code-review-bottleneck.html
 - https://github.com/joho/awesome-code-review
 
-## How to get started as a reviewer
+# How to get started as a reviewer
 
 1. Make sure you meet all the prerequisites listed above. We won't quiz you, but it's important that we're all on the same page to avoid unnecessary misunderstandings or disagreements during reviews.
 
@@ -45,7 +43,7 @@ Some parts of SuperCollider are easier to review than others. If you're looking 
 Most of these can be reviewed just by reading them. Following and participating in review discussions can also help you get quickly acquainted with the review process.
 
 
-## Prerequisites for reviewers
+# Prerequisites for reviewers
 
 - Be familiar with [CONTRIBUTING.md](https://github.com/supercollider/supercollider/blob/develop/CONTRIBUTING.md), [DEVELOPING.md](https://github.com/supercollider/supercollider/blob/develop/DEVELOPING.md), [git workflow](https://github.com/supercollider/supercollider/wiki/git-workflow-and-guidelines), [Code of Conduct](https://github.com/supercollider/supercollider/blob/develop/CODE_OF_CONDUCT.md), and this document.
 - Be familiar with or willing to learn about the part of the project related to the PR you're reviewing.
@@ -53,7 +51,7 @@ Most of these can be reviewed just by reading them. Following and participating 
 - Bring lots of patience. Reviewing is a very communicative process!
 
 
-## Overview
+# Overview
 
 The major tasks for reviewers are:
 
@@ -66,7 +64,7 @@ The major tasks for reviewers are:
 [^top](#table-of-contents)
 
 
-## Quick checklist
+# Quick review checklist
 
 This is meant as a reference checklist of the bare minimum of things to check before approving or merging a PR.
 
@@ -85,13 +83,13 @@ This is meant as a reference checklist of the bare minimum of things to check be
 [^top](#table-of-contents)
 
 
-## Instructions and guidelines
+# Instructions and guidelines
 
 Before beginning to review PRs, make sure you've reviewed the project documentation linked in
 "Prerequisites". Feel free to ask questions if anything seems unclear or incorrect.
 
 
-### Using reviews
+## Using GitHub Reviews
 
 When you leave a review, you have three options: "Comment", "Approve", "Request changes". 
 
@@ -114,9 +112,9 @@ When you are ready to review a PR, assign yourself as a reviewer. In the interes
 If another maintainer has assigned themselves to a PR, feel free to leave a review or comments; however, if the assigned reviewer is a new reviewer (i.e., part of the [Reviewers team](https://github.com/orgs/supercollider/teams/reviewers), let them review the PR themselves so they can gain experience.
 
 
-### Labels, milestones and projects
+## Labels, milestones and projects
 
-#### Labels
+### Labels
 
 We use an extensive system of labels to categorize Issues and Pull Requests. We consistently use the following labels:
 
@@ -130,7 +128,7 @@ Each **Pull Request** should have at least one `comp:` or `env:` label; and each
 
 We do not yet have specific rules or practices around other labels; feel free to offer suggestions on how we can use existing or new labels more effectively.
 
-#### Milestones
+### Milestones
 
 We use four tags to keep track of issues:
 
@@ -147,24 +145,27 @@ Minor-milestoned issues are things like new features and major changes that are 
 
 When, in the example milestones above, `3.13` is released, we would move all `3.12.x-milestoned` issues to `3.13.x`, then collectively decide which issues ought to move from `3.x` to `3.14` and from `3.13.x` to `3.13.1`.
 
-#### Projects
+### Projects
 
 We use the [cherry-pick](https://github.com/supercollider/supercollider/projects/13) project board to indicate PRs from inexperienced contributors that ought to be cherry-picked from develop to 3.13 after they are merged.
 
 We use the [PR backlog](https://github.com/supercollider/supercollider/projects/7) project board to indicate PRs that have been closed due to inactivity, but would be worthwhile to re-open if there were interest.
 
-### Guideline: Ask questions
+
+## Guidelines
+
+#### Ask questions
 
 If you don't know how to review a PR, or have a question about reviewing, ask a more experienced contributor! These are opportunities to improve our process and identify additional project issues or feature ideas.
 
-### Guideline: It's OK to make mistakes
+#### It's OK to make mistakes
 
 Pressing the dangerously green "Merge" button can be pretty stressful the first times you go it. Fear not. Mistakes can happen. The main branches of the SuperCollider project are heavily protected against truly disastrous errors, and everything else is easily reversible.
 
-### Guideline: Assume good faith 
+#### Assume good faith 
 
 Assume that a PR author is acting out of a genuine interest to improve this project. They may not understand technical language or immediately know to provide all the information we normally like to see in a PR. In addition, English may not be their first language. Always be patient and communicate transparently with PR authors. This applies particularly in cases where it is unlikely the PR will get merged.
 
-### Guideline: Stay on topic
+#### Stay on topic
 
 In the course of a PR, auxiliary discussions may arise about newly discovered issues, desired features, or even procedural (meta-review) topics. It is crucial that such discussions don't get in the way of reviewing the PR at hand. Any discussion not related to the PR should be respectfully relocated to a more appropriate venue; this may be a new PR, an issue ticket, or a discussion thread on some other forum.
