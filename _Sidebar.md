@@ -83,7 +83,7 @@
 ## Developer Resources
 
 * [Developer-info-(DEVELOPING.md)](%5BWIP%5D-Developer-info-(DEVELOPING.md))
-* [Reviewing Issues and PRs](Reviewing-Issues-and-PRs)
+* [Reviewing PRs](https://github.com/mtmccrea/supercollider/wiki/Reviewing-PRs)
 
 <!-- TOGGLE :: Reviewing :: -->
 <details>
