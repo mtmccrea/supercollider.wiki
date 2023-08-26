@@ -8,7 +8,7 @@
 
 <!-- The visible root-level pages can use simple wiki interlinking syntax -->
 
-* [Contributing to SC]()
+* [Contributing to SuperCollider]()
 * [Issues, bugs, feature requests](Filing-GitHub-Issues)
 * [Pull Requests]()
 
