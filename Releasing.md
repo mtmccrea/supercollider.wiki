@@ -1,3 +1,12 @@
+###Table of Contents
+
+* [How a PR moves from develop to release 3\.x\.x](#how-a-pr-moves-from-develop-to-release-3xx)
+* [The release cycle and version numbers](#the-release-cycle-and-version-numbers)
+* [Turnaround time for merging PRs, and incrementing versions](#turnaround-time-for-merging-prs-and-incrementing-versions)
+* [Your PR's Milestone tags](#your-prs-milestone-tags)
+
+<!-- Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go) -->
+
 ## How a PR moves from `develop` to release `3.x.x`
 
 Your PR will be cherry-picked (or, more commonly, rebased) from `develop` onto a release branch, `3.x.x`, according to the nature of the changes introduced and where we are in the release cycle.
