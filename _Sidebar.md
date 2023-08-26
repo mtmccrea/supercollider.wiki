@@ -10,7 +10,7 @@
 
 * [[Contributing to SuperCollider]]
 * [[Issues, Bugs, Feature Requests]]
-* [[Pull Requests]]
+* [[Creating Pull Requests]]
 
 <!-- Less frequently visited pages can be nested one level deep with a categorical toggle -->
 <!-- The list format requires HTML syntax :-/ -->
