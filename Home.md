@@ -10,7 +10,7 @@ SuperCollider language Help files, Tutorials, and Guides are viewable online at 
 
 ## Contributing
 
-Whether you’re new here and want to learn how you can update a Help file, or if you’re sure you’ve tracked down a garbage collector bug and want to go after it, you’ll find development resources in the [Contributing to SuperCollider]() Wiki
+Whether you’re new here and want to learn how you can update a Help file, or if you’re sure you’ve tracked down a garbage collector bug and want to go after it, you’ll find development resources in the [[Contributing to SuperCollider]] Wiki.
 
 
 ## Join the Community
