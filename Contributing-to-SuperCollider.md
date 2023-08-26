@@ -22,3 +22,52 @@ SC grows through contributions large and small. There are many ways to contribut
 If you’re new to contributing to open source projects, the [Guide to Idiomatic Contributing](https://github.com/jonschlinkert/idiomatic-contributing) has a lot of useful information. 
 
 If you're new to this project, check out the issues tagged ["good first issue"](https://github.com/supercollider/supercollider/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) – fixing one of these is a great way to get started as a contributor!
+
+
+<!-- 
+The below sections are meant to be high-level categories that 
+     are a jumping-off points to common developer resources.
+     The logic of excluding some things is that more advanced
+     topics would live in a location where those familiar with
+     the project/process would find them.
+-->
+
+## Issues (bug reports, feature requests)
+
+See our Wiki on filing [[GitHub Issues]]
+
+## Pull Requests (PRs)
+
+Graciously accepted! 🙏 See our [[wiki on Pull Requests]].
+
+## Reviewing Issues and PRs
+
+For Reviewers and PR authors, read all about the review process on the [[Review Process Wiki]].
+
+
+## Developer Reference (Index)
+
+_**TODO:**_ Should this mirror a “Developer reference” section in the sidebar?
+
+Check the sidebar for a full list of reference documents for SuperCollider development. Here are a few that are particularly good for new contributors. You don't need to read and understand all of this before contributing! We are happy to help guide you through your first contributions. If you run into confusion or need help, you are always welcome to ask.
+
+- [[Project Structure]]
+- [[Setting up your development environment]]
+
+### Development Process
+
+- [[Creating pull requests]]
+- [[Reviewer Instructions]]
+- [[git cheat sheet]]
+
+### **Code style guidelines and formatting**
+
+- [[sclang style guide]]
+- [[C++ style guide]]
+  - [[C++ formatting instructions]]
+- [[SCDocs style guide (Help, Guides, Tutorials, etc.)]]
+  - [[SCDoc syntax reference]]
+
+### Unit testing
+
+- [[Unit Testing Guide]]
