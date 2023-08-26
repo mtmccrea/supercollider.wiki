@@ -69,11 +69,15 @@ Description...
 [[rebasing if it has lagged behind 'develop']]
 
 
-## How your PR moves from `develop` to release `3.x.x`
+## How your PR fits into the release cycle
+
+See [[Releasing]] for detailed information on how SC milestones and versions are managed.
+
+...
 
 Your PR will be cherry-picked (or, more commonly, rebased) from `develop` onto a release branch, `3.x.x`, according to the nature of the changes introduced and where we are in the release cycle.
 
-As someone who contributes pull requests, you don't necessarily need to do the cherrypicking. The release manager or other Trusted Reviewers will often step up to do this. 
+As someone who contributes pull requests, you don't necessarily need to do the cherrypicking. The release manager or other Trusted Reviewer will often step up to do this. 
 
 If you think something should be cherrypicked but hasn't, you're free to ping them. If you have familiarized yourself with the process, it's also OK for you to do it yourself.
 
