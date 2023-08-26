@@ -8,11 +8,13 @@ If you’re looking for information on _using_ SuperCollider, the [project READM
 
 SuperCollider language Help files, Tutorials, and Guides are viewable online at [https://doc.sccode.org/](https://doc.sccode.org/).
 
+
 ## Contributing
 
 Whether you’re new here and want to learn how you can update a Help file, or if you’re sure you’ve tracked down a garbage collector bug and want to go after it, you’ll find development resources in the [[Contributing to SuperCollider]] Wiki.
 
 
+<!-- This section is linked to in [[Contributing to SuperCollider]] -->
 ## Join the Community
 
 SuperCollider users and developers communicate on a number of different channels.
