@@ -9,8 +9,8 @@
 <!-- The visible root-level pages can use simple wiki interlinking syntax -->
 
 * [[Contributing to SuperCollider]]
-* [[Issues, Bugs, Feature Requests]]
-* [[Creating Pull Requests]]
+* [[Reporting Bugs, Issues, Feature Requests]]
+* [[Submitting Pull Requests]]
 
 <!-- Less frequently visited pages can be nested one level deep with a categorical toggle -->
 <!-- The list format requires HTML syntax :-/ -->
