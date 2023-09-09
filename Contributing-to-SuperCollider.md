@@ -16,6 +16,9 @@ Have you read our [Code of Conduct](https://github.com/supercollider/supercollid
   - [**Code style guidelines and formatting**](#code-style-guidelines-and-formatting)
   - [Unit testing](#unit-testing)
 
+<!-- ToC made using this online tool: https://luciopaiva.com/markdown-toc/ -->
+
+
 ## How can I contribute?
 
 SC grows through contributions large and small. There are many ways to contribute:
