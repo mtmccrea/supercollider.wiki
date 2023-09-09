@@ -5,6 +5,16 @@ Thanks for your interest in helping make SuperCollider sound even better! 🙏�
 
 Have you read our [Code of Conduct](https://github.com/supercollider/supercollider/blob/develop/CODE_OF_CONDUCT.md)? 🤝
 
+### Table of Contents
+
+- [How can I contribute?](#how-can-i-contribute)
+- [Issues (bug reports, feature requests)](#issues-bug-reports-feature-requests)
+- [Pull Requests (PRs)](#pull-requests-prs)
+- [Reviewing Issues and PRs](#reviewing-issues-and-prs)
+- [Developer Reference (Index)](#developer-reference-index)
+  - [Development Process](#development-process)
+  - [**Code style guidelines and formatting**](#code-style-guidelines-and-formatting)
+  - [Unit testing](#unit-testing)
 
 ## How can I contribute?
 
