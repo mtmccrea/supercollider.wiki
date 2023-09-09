@@ -9,11 +9,6 @@ If you’re looking for information on _using_ SuperCollider, the [project READM
 SuperCollider language Help files, Tutorials, and Guides are viewable online at [https://doc.sccode.org/](https://doc.sccode.org/).
 
 
-## Contributing
-
-Whether you’re new here and want to learn how you can update a Help file, or if you’re sure you’ve tracked down a garbage collector bug and want to go after it, you’ll find development resources in the [[Contributing to SuperCollider]] Wiki.
-
-
 <!-- This section is linked to in [[Contributing to SuperCollider]] -->
 ## Join the Community
 
@@ -27,3 +22,8 @@ SuperCollider users and developers communicate on a number of different channels
 Watch the above channels for announcements of our weekly-ish developer meetings. Everyone is welcome to join them!
 
 We’re a diverse and supportive community. To ensure the health and longevity of the project, we ask that you read and adhere to our [Code of Conduct](https://github.com/supercollider/supercollider/blob/develop/CODE_OF_CONDUCT.md).
+
+
+## Contributing
+
+Whether you’re new here and want to learn how you can update a Help file, or if you’re sure you’ve tracked down a garbage collector bug and want to go after it, you’ll find development resources in the [[Contributing to SuperCollider]] Wiki.
