@@ -110,9 +110,9 @@
 
 </details>
 
-<!-- TOGGLE :: Project Structure Maintenance Planning :: -->
+<!-- TOGGLE :: Project Structure, Maintenance, Planning :: -->
 <details>
-<summary> <b> Project Structure Maintenance Planning </b> </summary>
+<summary> <b> Project Structure, Maintenance, Planning </b> </summary>
 <ul>
 
 <li> <a href= 
