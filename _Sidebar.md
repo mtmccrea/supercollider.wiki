@@ -83,7 +83,7 @@
 ## Developer Resources
 
 * [Developer-info-(DEVELOPING.md)](%5BWIP%5D-Developer-info-(DEVELOPING.md))
-* [[Reviewing Pull Requests]]
+* [[Reviewer Instructions]]
 
 <!-- TOGGLE :: Reviewing :: -->
 <details>
