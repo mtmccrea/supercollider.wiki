@@ -14,7 +14,7 @@ SuperCollider language Help files, Tutorials, and Guides are viewable online at 
 
 SuperCollider users and developers communicate on a number of different channels.
 
-- 🎛️ Join the forums at [scsynth.org](http://scsynth.org/). You can talk with other devs, share your code, and help improve someone’s 303 emulation.
+- 🎛️ Join the forums at [scsynth.org](http://scsynth.org/). You can share code, ask questions, discuss SC development, and help improve someone’s 303 emulation.
 - 👾 Much activity happens on our [Discord server](https://discord.gg/nvUsUNkC), along with our [Slack channel](https://join.slack.com/t/scsynth/shared_invite/zt-ezoyz15j-SVM7JVul94pxtDiUDRnd0w). Come say gm!
 - 🔀 [Sign up for a GitHub account](https://github.com/signup/free) and give us a ⭐️, and fork if you’re feeling adventurous.
 - 📜 You’ll find ancient wisdom from the early years of SC [sc-users and sc-dev mailing list archives](https://www.birmingham.ac.uk/facilities/ea-studios/research/supercollider/mailinglist.aspx), back to 2002, and even further back in [this text archive](http://www.audiosynth.com/files/sc-users-archive/).
