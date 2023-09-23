@@ -21,7 +21,7 @@ SuperCollider users and developers communicate on a number of different channels
 
 Watch the above channels for announcements of our weekly-ish developer meetings. Everyone is welcome to join them!
 
-We’re a diverse and supportive community. To ensure the health and longevity of the project, we ask that you read and adhere to our [Code of Conduct](https://github.com/supercollider/supercollider/blob/develop/CODE_OF_CONDUCT.md).
+We’re a diverse and supportive community. To ensure the health and longevity of the project, we ask that you read and adhere to our 🤝 [Code of Conduct](https://github.com/supercollider/supercollider/blob/develop/CODE_OF_CONDUCT.md).
 
 
 ## Contributing
