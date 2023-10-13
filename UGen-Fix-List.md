@@ -83,11 +83,11 @@ Klank | ✓ | ✓ | [#5817](https://github.com/supercollider/supercollider/pull/
 UGen | Reviewed | Submitted | Reference
 --      | -- | -- | --
 Vibrato | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
-LFPulse | ✓ |   |  
+LFPulse | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
 LFSaw   | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
 LFCub   | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
 LFTri   | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
-LFGauss | ✓ |   |  
+LFGauss | ✓ | na |  
 VarSaw  | ✓ |   |  
 SyncSaw | ✓ |   |  
 T2K     | ✓ |   |  
