@@ -139,8 +139,8 @@ APF | ✓ |   |  
 LPZ1 | ✓ |   |  
 HPZ1 | ✓ |   |  
 Slope | ✓ |   |  
-Delay1 | ✓ |   |  
-Delay2 | ✓ |   |  
+Delay1 | ✓ | ✓ |  [#6110](https://github.com/supercollider/supercollider/pull/6110)
+Delay2 | ✓ | ✓ |  [#6110](https://github.com/supercollider/supercollider/pull/6110)
 LPZ2 | ✓ |   |  
 HPZ2 |   |   |  
 BPZ2 |   |   |  
