@@ -1,6 +1,8 @@
 [*Draft Note: this was taken and modified from the current wiki HOME page*]
 ***
-********
+
+
+
 # Issues
 
 ## Before creating an issue
