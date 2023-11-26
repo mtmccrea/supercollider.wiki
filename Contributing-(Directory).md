@@ -8,7 +8,7 @@ A directory of resources for contributing to the SuperCollider project.
 
 ### General
 
-- [[SC Wiki: Contributing to SC]]
+- [[Contributing to SC]]
 - [[Reporting Bugs, Issues, Feature Requests]]
 - [[Creating Pull Requests]]
 - [[ [WIP] Contributing FAQ]]
@@ -25,7 +25,7 @@ A directory of resources for contributing to the SuperCollider project.
 - [[Setting up your development environment]]
 - [[Setting up the IDE for easy contribution]]
 - [[UGen Quality Standards]]
-- [[SC Wiki: The Wiki Wiki]]
+- [[The Wiki Wiki]]
     
 ### Style Guidelines
     
