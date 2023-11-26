@@ -1,9 +1,3 @@
-*Draft Notes:* 
-
-- *This page incorporates the information from the SC README and the previous wiki Home Page*
-- *TODO: update [[CONTRIBUTING.md](http://contributing.md/)](http://contributing.md/) in the repo base*
-
-***
 Thanks for your interest in helping make SuperCollider sound even better! 🙏 
 
 - If you’re new to this project, you might be wondering, "[How can I contribute?]"
@@ -32,3 +26,10 @@ If you're new to this project, check out the issues tagged [["good first issue"]
 
 Please read our adopted 🤝 [[code of conduct]] 🤝 before contributing, so that you can understand what actions will and will not be tolerated.
 <!--(https://github.com/supercollider/supercollider/blob/develop/CODE_OF_CONDUCT.md)-->
+
+
+***
+*Draft Notes:* 
+
+- *This page incorporates the information from the SC README and the previous wiki Home Page*
+- *TODO: update [[CONTRIBUTING.md](http://contributing.md/)](http://contributing.md/) in the repo base*
