@@ -19,9 +19,8 @@ SC grows through contributions large and small. Many, or even most, contribution
 
 You'll find information on all of these topics and more in the [[Contributing Directory]]. Once you're familiar with these processes, you may have more want more in-depth information about the project structure, conventions, specifications, etc., which you'll find in the [[Developer Resources Directory]].
 
-If you’re new to contributing to open source projects, the [[Guide to Idiomatic Contributing]] 
+If you’re new to contributing to open source projects, the [[Guide to Idiomatic Contributing]] has a lot of useful information.
 <!--(https://github.com/jonschlinkert/idiomatic-contributing)](https://github.com/jonschlinkert/idiomatic-contributing)--> 
-has a lot of useful information. 
 
 If you're new to this project, check out the issues tagged [["good first issue"]] – fixing one of these is a great way to get started as a contributor!
 <!--(https://github.com/supercollider/supercollider/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)-->
