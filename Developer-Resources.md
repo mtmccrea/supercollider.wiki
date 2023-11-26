@@ -1,3 +1,4 @@
+A _directory_ of developer resources.
 
 # Reviewing
 - [[Issue Labels]]
