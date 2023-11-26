@@ -128,13 +128,9 @@ the component being changed. The body describes the behavior without the patch, 
 
 ## Skipping CI
 
-[ALSO ADD THIS TO PR WIKI]
-
-We have continuous integration (CI) provided by AppVeyor (Windows) and Travis (Linux, macOS). If a commit changes *only* non-schelp documentation, *without* renaming, adding, or removing files, [IS THIS ACCURATE?] you may want to consider adding `[skip ci]` to the commit message so it does not waste CI resources. See https://github.com/supercollider/supercollider/wiki/Continuous-Integration---Travis-&-Appveyor#skip-ci.
+We have continuous integration (CI) provided by AppVeyor (Windows) and Travis (Linux, macOS). If a commit changes *only* non-schelp documentation, *without* renaming, adding, or removing files, you may want to consider adding `[skip ci]` to the commit message so it does not waste CI resources. See https://github.com/supercollider/supercollider/wiki/Continuous-Integration---Travis-&-Appveyor#skip-ci.
 
 ## Submitting your Pull Request
-
-[LINK TO PR WIKI]
 
 - Push your changes to a topic branch in your fork of the SuperCollider repository. If you are working locally, do this with `git push -u origin topic/branch-description`. `origin` should be the remote of your fork; check with `git remote -v`.
 - Submit a pull request to the SuperCollider repository.
@@ -143,7 +139,7 @@ We have continuous integration (CI) provided by AppVeyor (Windows) and Travis (L
 
 ## Merge conflicts and rebasing
 
-[This introduction is mirrored from the introductory statement of REBASING A PR page]
+[*Draft Note: This introduction is mirrored from the introductory statement of REBASING A PR page*]
 
 In the SuperCollider project, the accepted way to resolve merge conflicts in a pull request is by first *rebasing* onto the target branch, resolving any merge conflicts that arise during that rebase process, before merging of your PR into the target branch. 
 
