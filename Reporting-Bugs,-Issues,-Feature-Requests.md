@@ -1,9 +1,16 @@
 [*Draft Note: this was taken and modified from the current wiki HOME page*]
 ***
 
+#### Table of contents <!-- Generated with https://luciopaiva.com/markdown-toc/ -->
 
+- [Issues](#issues)
+  - [Before creating an issue](#before-creating-an-issue)
+  - [Feature Requests](#feature-requests)
+  - [Tips for filing GitHub Issues](#tips-for-filing-github-issues)
 
 # Issues
+
+Reporting bugs and other issues, including feature requests, is handled through the GitHub [Issue Tracker](https://github.com/supercollider/supercollider/issues).
 
 ## Before creating an issue
 
