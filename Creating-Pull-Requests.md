@@ -1,4 +1,4 @@
-#### Table of contents <--! Generated with https://luciopaiva.com/markdown-toc/ -->
+#### Table of contents <!-- Generated with https://luciopaiva.com/markdown-toc/ -->
 
 - [At-a-glance PR checklist](#at-a-glance-pr-checklist)
 - [Before making changes](#before-making-changes)
@@ -60,15 +60,14 @@ As time passes, make sure to keep your fork updated - see [updating your fork](
 ## Making changes, managing commits
 
 - Make commits of logical units.
-- Please refer to [Code Style Guide](https://github.com/supercollider/supercollider/wiki/Code-style-guidelines). Note that code style, such as whitespace conventions, depend on the language (`C++` vs `SuperCollider` vs `SCDoc Markup`)
-- [Commit message format](https://github.com/supercollider/supercollider/wiki/Commit-message-format): make sure your commit messages are descriptive and in the proper format, following the schema "component: sub-component: short description of changes", e.g.
+- Please refer to the code Style Guides. Note that code style, such as whitespace conventions, depend on the language.
+- [Commit message format](https://github.com/supercollider/supercollider/wiki/Commit-message-format): make sure your commit messages are descriptive and in the proper format, following the schema <br>
+"component: sub-component: short description of changes", e.g.
     - `class library: ClassBrowser: fix search with empty query string`
     - `docs: RunningSum2: update help file`
     - `plugins: LFSaw: add missing function definition`.
 
-[Look into proper *component: sub-component* categories]
-
-- Make sure you have added the necessary tests for your changes. All changes to code should include a test which checks for correct functionality, including regression tests for bug fixes. Info on best practice for Unit tests is available at https://github.com/supercollider/supercollider/wiki/Unit-Testing-Guide
+- Make sure you have added the necessary _**tests**_ for your changes. All changes to code should include a test which checks for correct functionality, including regression tests for bug fixes. See the [Unit Testing Guide](https://github.com/supercollider/supercollider/wiki/Unit-Testing-Guide) for guidance and best practices.
 - Make sure you have documented your changes, if necessary.
 
 ## Git commit message format
