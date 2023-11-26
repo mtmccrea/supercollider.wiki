@@ -4,7 +4,7 @@
 
 <!-- Top categories use level-2 headers -->
 
-## Contributing to SC
+### Contributing to SC
 
 <!-- The visible root-level pages can use simple wiki interlinking syntax -->
 
@@ -80,7 +80,7 @@
 </details>
 
 
-## Developer Resources
+### Developer Resources
 
 [Developer-info-(DEVELOPING.md)](%5BWIP%5D-Developer-info-(DEVELOPING.md)) <br/>
 [[Reviewer Instructions]] <br/>
@@ -239,7 +239,7 @@ Community (forums, meetings, meetups) <br/>
 </details>
 
 
-## About and with SC
+### About and with SC
 
 [Blogs and Sites]() <br/>
 [awesome-collider](https://github.com/madskjeldgaard/awesome-supercollider) <br/>
