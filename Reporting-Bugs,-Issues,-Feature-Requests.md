@@ -4,7 +4,8 @@
 #### Table of contents <!-- Generated with https://luciopaiva.com/markdown-toc/ -->
 
 - [Issues](#issues)
-  - [Before creating an issue](#before-creating-an-issue)
+  - [Before creating an Issue](#before-creating-an-issue)
+  - [Creating an Issue](#creating-an-issue)
   - [Feature Requests](#feature-requests)
   - [Tips for filing GitHub Issues](#tips-for-filing-github-issues)
 
@@ -12,7 +13,7 @@
 
 Reporting bugs and other issues, including feature requests, is handled through the GitHub [Issue Tracker](https://github.com/supercollider/supercollider/issues).
 
-## Before creating an issue
+## Before creating an Issue
 
 The purpose of the Issue tracker is not just to report that there's a problem with SuperCollider, but to effectively communicate what the problem is so that others can easily help reach a resolution.
 
@@ -21,7 +22,7 @@ The purpose of the Issue tracker is not just to report that there's a problem wi
     - If an issue for your problem already exists, read through the discussion thread to understand the current status, and consider joining the discussion, saying you can reproduce it on your system, plus any additional info that isn't already known in the issue thread.
 3. **Ask the community**: If you feel that you need some help investigating the issue, reach out to the community. There may be discussion around the issue or requested new feature on the [[scsyngh.org](http://scsyngh.org/)](http://scsyngh.org) forum or discord. That can help you add useful context for making your submission comprehensive.
 
-### Creating an Issue
+## Creating an Issue
 
 **File your Issue in the tracker**: When opening an issue you’ll see a template for you to fill out—please fill out as much of the template as possible. It's there so developers can understand your issue fully and efficiently.
 
