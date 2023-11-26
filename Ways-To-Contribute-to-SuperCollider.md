@@ -1,6 +1,6 @@
 Thanks for your interest in helping make SuperCollider sound even better! 🙏 
 
-- If you’re new to this project, you might be wondering, "[How can I contribute?]"
+- If you’re new to this project, you might be wondering, "How can I contribute"? See below!
 - If you're already involved in contributing, our [Developer Reference](Developer-Resources-Directory) section has more reference documents on our project design, workflows, and practices.
 
 
