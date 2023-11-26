@@ -11,16 +11,16 @@ A _directory_ of developer resources.
 - [Platforms](#platforms)
 
 
-## Reviewing
+### Reviewing
 
 - [[Reviewer instructions]]
 - [[Issue Labels]]
 
-## Releasing
+### Releasing
 - [[3.13 Changelog Notes]]
 - [[macOS Signing and Notorization]]
 
-## Project Structure, Maintenance, Planning
+### Project Structure, Maintenance, Planning
 - [[WIP] Developer info (DEVELOPING.md)]]
 - [[Project Structure]]
 - [[Continuous Integration GitHub Actions]]
@@ -33,7 +33,7 @@ A _directory_ of developer resources.
 - [[Project Directions]]
 - [[SC User Survey]]
 
-## Miscellaneous Dev Notes
+### Miscellaneous Dev Notes
 - [[Qt 5.9 info]]
 - [[Path searching]]
 - [[Adding to QtCollider widgets]]
@@ -41,12 +41,12 @@ A _directory_ of developer resources.
 - [[Translating the IDE]]
 - [[PlayBuf 2017]]
 
-## Meetings
+### Meetings
 - [[Dev Team Meeting Minutes]]
 - [[sc dev Meeting Procedure & Templates]]
 - [[Oct 27th Meeting minutes]]
 
-## Platforms
+### Platforms
 - [[Platform Support]]
 - [[Installing SuperCollider from source on Ubuntu]]
 - [[Installing SuperCollider on Fedora]]
