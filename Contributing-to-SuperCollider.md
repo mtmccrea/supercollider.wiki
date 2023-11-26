@@ -1,1 +1,0 @@
-See Notion "SC Wiki: Contributing to SC"
