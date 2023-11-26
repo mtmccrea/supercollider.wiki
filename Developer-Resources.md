@@ -1,6 +1,7 @@
 A _directory_ of developer resources.
 
-### Table of contents
+#### Table of contents
+<!-- ToC generated with https://luciopaiva.com/markdown-toc/ -->
 
 - [Reviewing](#reviewing)
 - [Releasing](#releasing)
@@ -8,7 +9,6 @@ A _directory_ of developer resources.
 - [Miscellaneous Dev Notes](#miscellaneous-dev-notes)
 - [Meetings](#meetings)
 - [Platforms](#platforms)
-<!-- ToC generated with https://luciopaiva.com/markdown-toc/ -->
 
 
 ## Reviewing
