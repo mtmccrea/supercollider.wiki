@@ -1,5 +1,10 @@
 A directory of resources for contributing to the SuperCollider project.
 
+#### Table of contents <!-- Generated with https://luciopaiva.com/markdown-toc/ -->
+
+- [General](#general)
+- [For Contributors](#for-contributors)
+- [Style Guidelines](#style-guidelines)
 
 ### General
 
