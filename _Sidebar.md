@@ -8,11 +8,9 @@
 
 <!-- The visible root-level pages can use simple wiki interlinking syntax -->
 
-[[Contributing to SuperCollider]]
-
-[[Reporting Bugs, Issues, Feature Requests]]
-
-[[Submitting Pull Requests]]
+[[Contributing to SuperCollider]] <br/>
+[[Reporting Bugs, Issues, Feature Requests]] <br/>
+[[Submitting Pull Requests]] <br/>
 
 <!-- Less frequently visited pages can be nested one level deep with a categorical toggle -->
 <!-- The list format requires HTML syntax :-/ -->
@@ -84,9 +82,8 @@
 
 ## Developer Resources
 
-[Developer-info-(DEVELOPING.md)](%5BWIP%5D-Developer-info-(DEVELOPING.md))
-
-[[Reviewer Instructions]]
+[Developer-info-(DEVELOPING.md)](%5BWIP%5D-Developer-info-(DEVELOPING.md)) <br/>
+[[Reviewer Instructions]] <br/>
 
 <!-- TOGGLE :: Reviewing :: -->
 <details>
@@ -217,11 +214,9 @@
 
 ## Learning
 
-[Tutorials]()
-
-[Debugging Tips]()
-
-Community (forums, meetings, meetups)
+[Tutorials]() <br/>
+[Debugging Tips]() <br/>
+Community (forums, meetings, meetups) <br/>
 
 <!-- TOGGLE :: More :: -->
 <details>
@@ -246,11 +241,9 @@ Community (forums, meetings, meetups)
 
 ## About and with SC
 
-[Blogs and Sites]()
-
-[awesome-collider](https://github.com/madskjeldgaard/awesome-supercollider)
-
-[2019 SC User Survey](https://supercollider.github.io/survey/2019/02/24/supercollider-user-survey-2019-results)
+[Blogs and Sites]() <br/>
+[awesome-collider](https://github.com/madskjeldgaard/awesome-supercollider) <br/>
+[2019 SC User Survey](https://supercollider.github.io/survey/2019/02/24/supercollider-user-survey-2019-results) <br/>
 
 <!-- TOGGLE :: More :: -->
 <details>
