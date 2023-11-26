@@ -1,7 +1,6 @@
 A _directory_ of developer resources.
 
-#### Table of contents
-<!-- ToC generated with https://luciopaiva.com/markdown-toc/ -->
+#### Table of contents <!-- Generated with https://luciopaiva.com/markdown-toc/ -->
 
 - [Reviewing](#reviewing)
 - [Releasing](#releasing)
