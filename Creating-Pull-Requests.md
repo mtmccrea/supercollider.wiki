@@ -1,3 +1,19 @@
+#### Table of contents <--! Generated with https://luciopaiva.com/markdown-toc/ -->
+
+- [At-a-glance PR checklist](#at-a-glance-pr-checklist)
+- [Before making changes](#before-making-changes)
+- [Branching model](#branching-model)
+- [Creating a topic branch](#creating-a-topic-branch)
+- [Making changes, managing commits](#making-changes-managing-commits)
+- [Git commit message format](#git-commit-message-format)
+- [Skipping CI](#skipping-ci)
+- [Submitting your Pull Request](#submitting-your-pull-request)
+- [Merge conflicts and rebasing](#merge-conflicts-and-rebasing)
+- [How a PR moves from `develop` to release `3.x.x`](#how-a-pr-moves-from-develop-to-release-3xx)
+- [How your PR fits into the release cycle](#how-your-pr-fits-into-the-release-cycle)
+- [Additional resources](#additional-resources)
+- [A note about `sc3-plugins`](#a-note-about-sc3-plugins)
+
 ## At-a-glance PR checklist
 
 The review of PRs is sped up tremendously by concise and well-structured PRs.
@@ -181,7 +197,7 @@ You can also refer to Github's guide to [forking a repository](https://help.git
 
 Instructions on adding translation files for the IDE can be found in the [Developer Reference](https://github.com/supercollider/supercollider/wiki/Developer-reference) (soon to be moved, please update that link when it does move...).
 
-## A note about `sc3-plugins`[](https://github.com/mtmccrea/supercollider/wiki/Submitting-Pull-Requests#a-note-about-sc3-plugins)
+## A note about `sc3-plugins`
 
 *New additions to the `sc3-plugins` project is currently suspended, pending a revision of third-party plugin distribution.*
 
