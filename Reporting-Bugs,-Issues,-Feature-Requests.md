@@ -17,10 +17,13 @@ Reporting bugs and other issues, including feature requests, is handled through 
 
 The purpose of the Issue tracker is not just to report that there's a problem with SuperCollider, but to effectively communicate what the problem is so that others can easily help reach a resolution.
 
-1. **Investigate the issue**: What is the minimum effort or code required to produce the issue? Does it happen every time? Can you get it to happen on someone else's computer? Someone else's operating system?
-2. **See if an Issue already exists**: Search the [[open issues](https://github.com/supercollider/supercollider/issues)](https://github.com/supercollider/supercollider/issues). 
+1. **Investigate the issue** 
+    - What is the minimum effort or code required to produce the issue? Does it happen every time? Can you get it to happen on someone else's computer? Someone else's operating system?
+2. **See if an Issue already exists**
+    - Search the [[open issues](https://github.com/supercollider/supercollider/issues)](https://github.com/supercollider/supercollider/issues). 
     - If an issue for your problem already exists, read through the discussion thread to understand the current status, and consider joining the discussion, saying you can reproduce it on your system, plus any additional info that isn't already known in the issue thread.
-3. **Ask the community**: If you feel that you need some help investigating the issue, reach out to the community. There may be discussion around the issue or requested new feature on the [[scsyngh.org](http://scsyngh.org/)](http://scsyngh.org) forum or discord. That can help you add useful context for making your submission comprehensive.
+3. **Ask the community** 
+    - If you feel that you need some help investigating the issue, reach out to the community. There may be discussion around the issue or requested new feature on the [[scsyngh.org](http://scsyngh.org/)](http://scsyngh.org) forum or discord. That can help you add useful context for making your submission comprehensive.
 
 ## Creating an Issue
 
