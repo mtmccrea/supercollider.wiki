@@ -14,6 +14,7 @@
 - [Additional resources](#additional-resources)
 - [A note about `sc3-plugins`](#a-note-about-sc3-plugins)
 
+
 ## At-a-glance PR checklist
 
 The review of PRs is sped up tremendously by concise and well-structured PRs.
@@ -145,41 +146,31 @@ In the SuperCollider project, the accepted way to resolve merge conflicts in a p
 
 To avoid merge conflicts between your work branch and any new changes added to the upstream `develop` since you began work on your branch, you should update your local `develop` branch to reflect the new upstream changes, then ******rebase****** your work branch ****onto**** `develop` so that your changes are added (”replayed”) *****after***** the latest upstream changes to `develop`.
 
-Details on rebasing, including reordering, combining, or removing commits, are found in the [SC Wiki: Rebasing a PR](https://www.notion.so/SC-Wiki-Rebasing-a-PR-12b99059c7734858a3341ead066e9a4e?pvs=21) wiki.
+Details on rebasing, including reordering, combining, or removing commits, are found in the [[Rebasing a PR]] wiki.
 
 ## How a PR moves from `develop` to release `3.x.x`
 
 Your PR will be cherry-picked (or, more commonly, rebased) from `develop` onto a release branch, `3.x.x`, according to the nature of the changes introduced and where we are in the release cycle.
 
-As someone who contributes pull requests, you don't necessarily need to do the cherrypicking. The release manager or other Trusted Reviewer will often step up to do this.
-
-If you think something should be cherrypicked but hasn't, you're free to ping them. If you have familiarized yourself with the process, it's also OK for you to do it yourself.
+As someone who contributes pull requests, you don't necessarily need to do the cherrypicking. The release manager or other Trusted Reviewer will often step up to do this. If you think something should be cherrypicked but hasn't, you're free to ping them. If you have familiarized yourself with the process, it's also OK for you to do it yourself.
 
 ## How your PR fits into the release cycle
 
-See Releasing for detailed information on how SC milestones and versions branches are managed.
+See [[Releasing]] for detailed information on how SC milestones and versions branches are managed.
 
-Your PR will be cherry-picked (or, more commonly, rebased) from `develop` onto a release branch, `3.x.x`, according to the nature of the changes introduced and where we are in the release cycle.
-
-As someone who contributes pull requests, you don't necessarily need to do the cherrypicking. The release manager or other Trusted Reviewer will often step up to do this.
-
-If you think something should be cherrypicked but hasn't, you're free to ping them. If you have familiarized yourself with the process, it's also OK for you to do it yourself.
-
-### Your PR's Milestone tags
+#### Milestone tags
 
 The Reviewer will assign a release milestone to your PR, which determines where in the release cycle your changes will be merged into the main distribution.
 
 Milestones help to prioritize your PR as well as identify where it fits most appropriately in the release cycle, given the scope of the change and how it relates other changes already positioned in the release cycle.
 
-### Turnaround time
+#### Turnaround time
 
-The PR process is variable depending on a number of issues: the size and complexity of the proposed change, Reviewer availability, responsiveness of the author, to name a few. Everyone's time is valuable and we make best efforts to move the project forward.
+The PR process varies depending on a number of issues: the size and complexity of the proposed change, Reviewer availability, responsiveness of the Author, to name a few. Everyone's time is valuable and we make best efforts to move the project forward.
 
 **You're an active part of the process!** If you find that your PR has been sitting in waiting for a long time, your PR hasn't been intentionally ignored. Feel free to ping the PR Conversation to draw attention back to your PR.   Reviewers' availability fluctuates. There are also guidelines for Reviewers to assist in keeping review moving forward. For example, if a Reviewer becomes unavailable to follow through with your PR, another may be assigned to it to see it through.
 
 ## Additional resources
-
-[TODO: Update the content in this section]
 
 More information can be found on the [git workflow wiki page](https://github.com/supercollider/supercollider/wiki/git-workflow-and-guidelines).
 
@@ -189,6 +180,9 @@ Instructions on adding translation files for the IDE can be found in the [Devel
 
 ## A note about `sc3-plugins`
 
-*New additions to the `sc3-plugins` project is currently suspended, pending a revision of third-party plugin distribution.*
+*New additions to the `sc3-plugins` project are currently suspended, pending a revision of third-party plugin distribution.*
 
-The **merge process** described above is slightly different for the [sc3-plugins project](https://github.com/supercollider/sc3-plugins). See Releasing: A note about `sc3-plugins` for details.
+The **merge process** described above is slightly different for the [sc3-plugins project](https://github.com/supercollider/sc3-plugins).
+
+[*Draft Note: update link:*] 
+See Releasing: A note about `sc3-plugins` for details.
