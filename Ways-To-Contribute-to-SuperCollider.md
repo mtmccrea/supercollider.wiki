@@ -1,6 +1,6 @@
 Thanks for your interest in helping make SuperCollider sound even better! 🙏 
 
-If you’re new to this project, you might be wondering, "How can I contribute"? See below!
+If you’re new to this project, you might be wondering, "How can I contribute"?
 
 ## How can I contribute?
 
@@ -15,7 +15,7 @@ SC grows through contributions large and small. Many, or even most, contribution
 - 🌐 Translating the IDE into a language you know
 - 💬 Helping and sharing with other users on the various community forums
 
-*Draft Note: put in-line links in the above list or is it sufficient to link the Contributing Directory following*
+[*Draft Note: put in-line links in the above list or is it sufficient to link the Contributing Directory following*]
 
 You'll find information on all of these topics and more in the [[Contributing Directory]]. Once you're familiar with these processes, you may have more want more in-depth information about the project structure, conventions, specifications, etc., which you'll find in the [[Developer Resources Directory]].
 
