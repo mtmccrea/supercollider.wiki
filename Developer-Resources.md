@@ -1,6 +1,7 @@
 A _directory_ of developer resources.
 
 ## Reviewing
+- [[Reviewer instructions]]
 - [[Issue Labels]]
 
 ## Releasing
@@ -8,6 +9,7 @@ A _directory_ of developer resources.
 - [[macOS Signing and Notorization]]
 
 ## Project Structure, Maintenance, Planning
+- [[WIP] Developer info (DEVELOPING.md)]]
 - [[Project Structure]]
 - [[Continuous Integration GitHub Actions]]
 - [[Continuous Integration Travis & Appveyor]]
