@@ -1,6 +1,18 @@
 A _directory_ of developer resources.
 
+### Table of contents
+
+- [Reviewing](#reviewing)
+- [Releasing](#releasing)
+- [Project Structure, Maintenance, Planning](#project-structure-maintenance-planning)
+- [Miscellaneous Dev Notes](#miscellaneous-dev-notes)
+- [Meetings](#meetings)
+- [Platforms](#platforms)
+<!-- ToC generated with https://luciopaiva.com/markdown-toc/ -->
+
+
 ## Reviewing
+
 - [[Reviewer instructions]]
 - [[Issue Labels]]
 
