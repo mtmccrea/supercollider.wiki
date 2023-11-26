@@ -62,18 +62,15 @@ As time passes, make sure to keep your fork updated - see [updating your fork](
 - Make commits of logical units.
 - Please refer to the code Style Guides. Note that code style, such as whitespace conventions, depend on the language.
 - [Commit message format](https://github.com/supercollider/supercollider/wiki/Commit-message-format): make sure your commit messages are descriptive and in the proper format, following the schema <br>
-"component: sub-component: short description of changes", e.g.
-    - `class library: ClassBrowser: fix search with empty query string`
-    - `docs: RunningSum2: update help file`
-    - `plugins: LFSaw: add missing function definition`.
-
+"component: sub-component: short description of changes".
+See the following [subsection](#Git-commit-message-format).
 - Make sure you have added the necessary _**tests**_ for your changes. All changes to code should include a test which checks for correct functionality, including regression tests for bug fixes. See the [Unit Testing Guide](https://github.com/supercollider/supercollider/wiki/Unit-Testing-Guide) for guidance and best practices.
-- Make sure you have documented your changes, if necessary.
+- Make sure you have updated any documentation that is affected by your change, adding documents if necessary.
 
 ## Git commit message format
 
-[Copied from https://github.com/supercollider/supercollider/wiki/Commit-message-format
-refactor this with the above section]
+[*Draft Note: Copied from https://github.com/supercollider/supercollider/wiki/Commit-message-format
+refactor this with the above section*]
 
 Git commit messages should consists of a one-line title, followed by an empty line, followed by the message body:
 
@@ -91,23 +88,21 @@ This makes the message most expressive and comprehensible, and supports many git
 
 Message titles should have the following form:
 
-```
-component: sub-component: short description of changes
-```
+`component: sub-component: short description of changes`
 
 Great titles are short (70 characters or less), so as to fit in one line in most constrained circumstances.
 
-The short description of changes should clearly and concisely state what the commit does, rather than describing the previous state or new functionality.
-
-E.g. “fix bug in X” instead of “there is a bug in X, and add X to settings dialog instead of settings dialog can do X”.
+The short description of changes should clearly and concisely state what the commit does, rather than describing the previous state or new functionality. E.g. “fix bug in X” instead of “there is a bug in X, and add X to settings dialog instead of settings dialog can do X”.
 
 For example:
 
-```
-class library: ClassBrowser: fix search with empty query string
-```
+- `class library: ClassBrowser: fix search with empty query string`
+- `docs: RunningSum2: update help file`
+- `plugins: LFSaw: add missing function definition`
 
 Look at previous commits in the repository for inspiration.
+
+[_**TODO:**_ add a list of component tags]
 
 ### Body
 
