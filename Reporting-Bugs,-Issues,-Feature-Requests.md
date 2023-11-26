@@ -47,7 +47,7 @@ _**TODO**_
 Here are some tips for creating idiomatic issues. Taking just a little bit extra time will make your issue easier to read, easier to resolve, more likely to be found by others who have the same or similar issue in the future.
 
 - Take some time to learn *basic* markdown.
-    - This [markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) is super helpful, as is the GitHub guide to [basic markdown](https://help.github.com/articles/markdown-basics/).
+    - This [markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) is helpful, as is the GitHub guide to [basic markdown](https://help.github.com/articles/markdown-basics/).
 - Learn about [GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown/).
     - And if you want to really go above and beyond, read [mastering markdown](https://guides.github.com/features/mastering-markdown/).
 - Wrap code using single backticks for inline formatting, e.g. \`myVariable\`, and a "code fence" of triple backticks for code blocks.
