@@ -1,4 +1,5 @@
-#### Table of contents <!-- Generated with https://luciopaiva.com/markdown-toc/ -->
+### Table of contents
+<!-- Generated with https://luciopaiva.com/markdown-toc/ -->
 
 - [The big picture](#the-big-picture)
 - [Prerequisites for Reviewers](#prerequisites-for-reviewers)
@@ -46,7 +47,7 @@ The major tasks for reviewers are:
 # How to get started as a Reviewer
 
 1. Make sure you meet all the prerequisites listed above. We won't quiz you, but it's important that we're all on the same page to avoid unnecessary misunderstandings or disagreements during reviews.
-2. Reach out to an active project maintainer either on GitHub or through the general developer community on [[scsynth.org](https://scsynth.org/)](https://scsynth.org/), [[Discord](https://discord.gg/TbBtCXxp5p)](https://discord.gg/TbBtCXxp5p), or Slack.
+2. Reach out to an active project maintainer either on GitHub or through the general developer community on [scsynth.org](https://scsynth.org/), [Discord](https://discord.gg/TbBtCXxp5p), or Slack.
 3. We'll add you to the Reviewers organization team.
 4. Find a PR that interests you and start reviewing! You can also request to be assigned to specific PRs.
 
@@ -70,7 +71,7 @@ Before beginning to review PRs, make sure you've reviewed the project documentat
 
 When you are ready to review a PR, assign yourself as a reviewer. In the interest of moving PRs along, stay mindful of the PRs you're assigned to; you should start reviewing a PR within one week of assigning yourself. If you don't think you will have time to do so, unassign yourself. After one week of inactivity, another reviewer may unassign you and assign themselves if they are ready to start reviewing.
 
-If another maintainer has assigned themselves to a PR, feel free to leave a review or comments; however, if the assigned reviewer is a new reviewer (i.e., part of the [[Reviewers team](https://github.com/orgs/supercollider/teams/reviewers)](https://github.com/orgs/supercollider/teams/reviewers), let them review the PR themselves so they can gain experience.
+If another maintainer has assigned themselves to a PR, feel free to leave a review or comments; however, if the assigned reviewer is a new reviewer (i.e., part of the [Reviewers team](https://github.com/orgs/supercollider/teams/reviewers), let them review the PR themselves so they can gain experience.
 
 ## Review actions: comments, changes, approvals
 
@@ -93,7 +94,7 @@ This is meant as a reference checklist of the bare minimum of things to check be
 - [ ]  Check the branches.
     - Is the PR being made to the right branch? Let the PR author know they shouldn't be submitting PRs from their fork's release or develop branches. Request a rebase or add the PR to the "PRs to Cherry-Pick" project if necessary.
 
-[[^top](notion://www.notion.so/SC-Wiki-Reviewer-instructions-fc1a1fc432f944c78f76e96511a46790#table-of-contents)](notion://www.notion.so/SC-Wiki-Reviewer-instructions-fc1a1fc432f944c78f76e96511a46790#table-of-contents)
+[^Top](#table-of-contents)
 
 ## Merging
 
@@ -103,17 +104,17 @@ If the PR is very trivial, one person can both review and merge. Examples of tri
 
 ## Labels and Milestones
 
-We use a system of [[labels](https://github.com/supercollider/supercollider/labels?page=1&sort=name-asc)](https://github.com/supercollider/supercollider/labels?page=1&sort=name-asc) to categorize Issues and Pull Requests, and [[milestones](https://github.com/supercollider/supercollider/milestones)](https://github.com/supercollider/supercollider/milestones) to set their target release version. 
+We use a system of [[Labels](https://github.com/supercollider/supercollider/labels?page=1&sort=name-asc)](https://github.com/supercollider/supercollider/labels?page=1&sort=name-asc) to categorize Issues and Pull Requests, and [Milestones](https://github.com/supercollider/supercollider/milestones) to set their target release version. 
 
-See the wiki on [Labels, Milestones for PRs and Issues] for details.
+See the wiki on [[Labels, Milestones for PRs and Issues]] for details.
 
 ## Projects: cherry-picking and backlog
 
-We use the [[cherry-pick](https://github.com/supercollider/supercollider/projects/13)](https://github.com/supercollider/supercollider/projects/13) project board to indicate PRs from inexperienced contributors that ought to be cherry-picked from develop to 3.13 after they are merged.
+We use the [cherry-pick](https://github.com/supercollider/supercollider/projects/13) project board to indicate PRs from inexperienced contributors that ought to be cherry-picked from develop to 3.13 after they are merged.
 
-We use the [[PR backlog](https://github.com/supercollider/supercollider/projects/7)](https://github.com/supercollider/supercollider/projects/7) project board to indicate PRs that have been closed due to inactivity, but would be worthwhile to re-open if there were interest.
+We use the [PR backlog](https://github.com/supercollider/supercollider/projects/7) project board to indicate PRs that have been closed due to inactivity, but would be worthwhile to re-open if there were interest.
 
-[[^top](notion://www.notion.so/SC-Wiki-Reviewer-instructions-fc1a1fc432f944c78f76e96511a46790#table-of-contents)](notion://www.notion.so/SC-Wiki-Reviewer-instructions-fc1a1fc432f944c78f76e96511a46790#table-of-contents)
+[^Top](#table-of-contents)
 
 # Guidelines
 
@@ -133,4 +134,4 @@ Assume that a PR author is acting out of a genuine interest to improve this proj
 
 In the course of a PR, auxiliary discussions may arise about newly discovered issues, desired features, or even procedural (meta-review) topics. It is crucial that such discussions don't get in the way of reviewing the PR at hand. Any discussion not related to the PR should be respectfully relocated to a more appropriate venue; this may be a new PR, an issue ticket, or a discussion thread on some other forum.
 
-[[^top](notion://www.notion.so/SC-Wiki-Reviewer-instructions-fc1a1fc432f944c78f76e96511a46790#table-of-contents)](notion://www.notion.so/SC-Wiki-Reviewer-instructions-fc1a1fc432f944c78f76e96511a46790#table-of-contents)
+[^Top](#table-of-contents)
