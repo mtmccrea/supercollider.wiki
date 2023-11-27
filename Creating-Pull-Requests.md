@@ -1,4 +1,5 @@
-#### Table of contents <!-- Generated with https://luciopaiva.com/markdown-toc/ -->
+#### Table of contents
+<!-- Generated with https://luciopaiva.com/markdown-toc/ -->
 
 - [At-a-glance PR checklist](#at-a-glance-pr-checklist)
 - [Before making changes](#before-making-changes)
@@ -30,7 +31,9 @@ The review of PRs is sped up tremendously by concise and well-structured PRs.
 
 **Break a large project into bite-sized chunks.** Several small PRs will get merged much faster than one big one.
 
+
 [*Draft Note: The following is from the CREATING PULL REQUESTS page*]
+
 
 ## Before making changes
 
@@ -38,11 +41,13 @@ The review of PRs is sped up tremendously by concise and well-structured PRs.
 - See [Setting Up Your Development Environment](https://github.com/supercollider/supercollider/wiki/Setting-up-your-development-environment), to make sure you have a working and updated fork of SuperCollider's source code. Then you can create a fresh new branch for your contribution.
 - Familiarize yourself with the Review Process so you know what to expect after submitting your PR.
 
+
 ## Branching model
 
 SuperCollider uses the [git-flow](https://nvie.com/posts/a-successful-git-branching-model/) branching model. We use the `develop` branch for new features, deprecations, and breaking changes, and we use the current version's *\<major\>.\<minor\>* branch (e.g. `3.12`) for bug fixes for the next patch release (e.g. `3.12.x`) that have no chance of breaking anything. 
 
 Documentation changes might go into either branch, depending on the timing in the release cycle and which documents are being changed. If in doubt, use the `develop` branch.
+
 
 ## Creating a topic branch
 
@@ -58,6 +63,9 @@ Documentation changes might go into either branch, depending on the timing in th
 
 As time passes, make sure to keep your fork updated - see [updating your fork](https://github.com/supercollider/supercollider/wiki/Setting-up-your-development-environment#2-Keep-your-fork-updated).
 
+[^Top](#table-of-contents)
+
+
 ## Making changes, managing commits
 
 - Make commits of logical units.
@@ -67,6 +75,7 @@ As time passes, make sure to keep your fork updated - see [updating your fork](
 See the following [subsection](#Git-commit-message-format).
 - Make sure you have added the necessary _**tests**_ for your changes. All changes to code should include a test which checks for correct functionality, including regression tests for bug fixes. See the [Unit Testing Guide](https://github.com/supercollider/supercollider/wiki/Unit-Testing-Guide) for guidance and best practices.
 - Make sure you have updated any documentation that is affected by your change, adding documents if necessary.
+
 
 ## Git commit message format
 
@@ -127,9 +136,13 @@ the component being changed. The body describes the behavior without the patch, 
 
 ```
 
+[^Top](#table-of-contents)
+
+
 ## Skipping CI
 
 We have continuous integration (CI) provided by AppVeyor (Windows) and Travis (Linux, macOS). If a commit changes *only* non-schelp documentation, *without* renaming, adding, or removing files, you may want to consider adding `[skip ci]` to the commit message so it does not waste CI resources. See https://github.com/supercollider/supercollider/wiki/Continuous-Integration---Travis-&-Appveyor#skip-ci.
+
 
 ## Submitting your Pull Request
 
@@ -137,6 +150,7 @@ We have continuous integration (CI) provided by AppVeyor (Windows) and Travis (L
 - Submit a pull request to the SuperCollider repository.
 - The core team looks at pull requests on a regular basis in a public meeting. The meeting times are announced on the [scsynth forum](https://scsynth.org/t/dev-meetings-schedule/250?u=mike) and on Slack.
 - You may receive feedback and requests for changes. We expect changes to be made in a timely manner. We may close pull requests if they aren't showing any activity.
+
 
 ## Merge conflicts and rebasing
 
@@ -148,15 +162,18 @@ To avoid merge conflicts between your work branch and any new changes added to t
 
 Details on rebasing, including reordering, combining, or removing commits, are found in the [[Rebasing a PR]] wiki.
 
+
 ## How a PR moves from `develop` to release `3.x.x`
 
 Your PR will be cherry-picked (or, more commonly, rebased) from `develop` onto a release branch, `3.x.x`, according to the nature of the changes introduced and where we are in the release cycle.
 
 As someone who contributes pull requests, you don't necessarily need to do the cherrypicking. The release manager or other Trusted Reviewer will often step up to do this. If you think something should be cherrypicked but hasn't, you're free to ping them. If you have familiarized yourself with the process, it's also OK for you to do it yourself.
 
+
 ## How your PR fits into the release cycle
 
 See [[Releasing]] for detailed information on how SC milestones and versions branches are managed.
+
 
 #### Milestone tags
 
@@ -164,11 +181,13 @@ The Reviewer will assign a release milestone to your PR, which determines where 
 
 Milestones help to prioritize your PR as well as identify where it fits most appropriately in the release cycle, given the scope of the change and how it relates other changes already positioned in the release cycle.
 
+
 #### Turnaround time
 
 The PR process varies depending on a number of issues: the size and complexity of the proposed change, Reviewer availability, responsiveness of the Author, to name a few. Everyone's time is valuable and we make best efforts to move the project forward.
 
 **You're an active part of the process!** If you find that your PR has been sitting in waiting for a long time, your PR hasn't been intentionally ignored. Feel free to ping the PR Conversation to draw attention back to your PR.   Reviewers' availability fluctuates. There are also guidelines for Reviewers to assist in keeping review moving forward. For example, if a Reviewer becomes unavailable to follow through with your PR, another may be assigned to it to see it through.
+
 
 ## Additional resources
 
@@ -178,6 +197,7 @@ You can also refer to Github's guide to [forking a repository](https://help.git
 
 Instructions on adding translation files for the IDE can be found in the [Developer Reference](https://github.com/supercollider/supercollider/wiki/Developer-reference) (soon to be moved, please update that link when it does move...).
 
+
 ## A note about `sc3-plugins`
 
 *New additions to the `sc3-plugins` project are currently suspended, pending a revision of third-party plugin distribution.*
@@ -186,3 +206,5 @@ The **merge process** described above is slightly different for the [sc3-plug
 
 [*Draft Note: update link:*] 
 See Releasing: A note about `sc3-plugins` for details.
+
+[^Top](#table-of-contents)
