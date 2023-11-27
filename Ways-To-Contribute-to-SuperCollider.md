@@ -2,6 +2,7 @@ Thanks for your interest in helping make SuperCollider sound even better! 🙏�
 
 If you’re new to this project, you might be wondering, "How can I contribute"?
 
+
 ## How can I contribute?
 
 SC grows through contributions large and small. Many, or even most, contributions don’t involve writing code. Here are some of the many ways to contribute:
