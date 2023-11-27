@@ -18,12 +18,14 @@
   - [Assume good faith](#assume-good-faith)
   - [Stay on topic](#stay-on-topic)
 
+
 # The big picture
 
 Code reviews are essential to the development of quality software, but they can also be frustrating and time-consuming. There are a lot of great resources online on the philosophy, techniques, and best practices for code reviews. To get you started, here are some links worth checking out:
 
 - [The Code Review Bottleneck](https://blog.codereview.chat/2019/07/15/the-code-review-bottleneck.html)
 - [Awesome Code Review](https://github.com/joho/awesome-code-review)
+
 
 # Prerequisites for Reviewers
 
@@ -36,6 +38,7 @@ the SC [Code of Conduct](https://github.com/supercollider/supercollider/blob/dev
 - Have previously participated in PR review discussions, and/or have previous PR review experience.
 - Bring lots of patience. Reviewing is a very communicative process!
 
+
 # Role of Reviewers
 
 The major tasks for reviewers are:
@@ -43,6 +46,7 @@ The major tasks for reviewers are:
 1. Determine whether a PR has merit, and if so, determine what steps are needed to merge it. This may require reading code, running tests, and requesting information or action from the PR author.
 2. Communicate clearly about task (1) with PR authors and other collaborators. You should effectively use labels, milestones, and projects; redirect any spin-off discussions that may arise; and give PR authors accurate and direct instructions when needed.
 3. Make SuperCollider an enjoyable project to contribute to. This includes being friendly and respectful toward PR authors and other collaborators, being transparent about project rules and procedures, and making sure PRs you review are merged or closed in a timely manner.
+
 
 # How to get started as a Reviewer
 
@@ -54,6 +58,7 @@ The major tasks for reviewers are:
 For your first few reviews, a more experienced reviewer will look over your review, leave any
 necessary feedback, and perform the final merge.
 
+
 ### Getting into reviewing easily
 
 Some parts of SuperCollider are easier to review than others. If you're looking for an easy way to get involved as a reviewer, focus on PRs labeled `good first issue`, `comp: help`, `comp: examples`, etc.
@@ -62,16 +67,19 @@ Most of these can be reviewed just by reading them. Following and participating 
 
 [^Top](#table-of-contents)
 
+
 # Instructions
 
 Before beginning to review PRs, make sure you've reviewed the project documentation linked in
 "Prerequisites". Feel free to ask questions if anything seems unclear or incorrect.
+
 
 ## Reviewer assignments
 
 When you are ready to review a PR, assign yourself as a reviewer. In the interest of moving PRs along, stay mindful of the PRs you're assigned to; you should start reviewing a PR within one week of assigning yourself. If you don't think you will have time to do so, unassign yourself. After one week of inactivity, another reviewer may unassign you and assign themselves if they are ready to start reviewing.
 
 If another maintainer has assigned themselves to a PR, feel free to leave a review or comments; however, if the assigned reviewer is a new reviewer (i.e., part of the [Reviewers team](https://github.com/orgs/supercollider/teams/reviewers), let them review the PR themselves so they can gain experience.
+
 
 ## Review actions: comments, changes, approvals
 
@@ -80,6 +88,7 @@ When you leave a review, you have three options: "Comment", "Request changes", "
 - Use the "**Comment**" review option for questions, concerns, and general commentary.
 - Leave a "**Request changes**" review if you have any request at all—a request to rebase, a request for more information, or a request for code changes. This makes it clear to other reviewers from the PR list page that the PR has already been addressed by a reviewer.
 - Give an "**Approve**" review only when you believe the PR is ready for merging.
+
 
 ## Review checklist
 
@@ -96,11 +105,13 @@ This is meant as a reference checklist of the bare minimum of things to check be
 
 [^Top](#table-of-contents)
 
+
 ## Merging
 
 New reviewers should not merge PRs. In general, each PR should be reviewed by at least one person and merged by a different person.
 
 If the PR is very trivial, one person can both review and merge. Examples of trivial PRs are typo fixes, formatting fixes, inter-branch merges (for example, `3.10` into `develop`) and cherry-pick branches ("cherry-pick #xyz onto 3.10"), code changes of a few lines that do not change functionality, and documentation improvements of a few lines.
+
 
 ## Labels and Milestones
 
@@ -114,7 +125,6 @@ We use the [cherry-pick](https://github.com/supercollider/supercollider/projects
 
 We use the [PR backlog](https://github.com/supercollider/supercollider/projects/7) project board to indicate PRs that have been closed due to inactivity, but would be worthwhile to re-open if there were interest.
 
-[^Top](#table-of-contents)
 
 # Guidelines
 
@@ -126,9 +136,11 @@ If you don't know how to review a PR, or have a question about reviewing, ask a 
 
 Pressing the dangerously green "Merge" button can be pretty stressful the first times you go it. Fear not. Mistakes can happen. The main branches of the SuperCollider project are heavily protected against truly disastrous errors, and everything else is easily reversible.
 
+
 ## Assume good faith
 
 Assume that a PR author is acting out of a genuine interest to improve this project. They may not understand technical language or immediately know to provide all the information we normally like to see in a PR. In addition, English may not be their first language. Always be patient and communicate transparently with PR authors. This applies particularly in cases where it is unlikely the PR will get merged.
+
 
 ## Stay on topic
 
