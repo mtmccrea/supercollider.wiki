@@ -1,9 +1,10 @@
 A directory of resources for SuperCollider users.
 
-#### Table of contents <!-- Generated with https://luciopaiva.com/markdown-toc/ -->
+#### Table of contents 
+<!-- Generated with https://luciopaiva.com/markdown-toc/, modified to use line breaks instead of bullets (directory pages only) -->
 
-- [Learning](#learning)
-- [Miscellaneous](#miscellaneous)
+[Learning](#learning) <br>
+[Miscellaneous](#miscellaneous) <br>
 
 
 ### Learning
