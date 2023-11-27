@@ -1,9 +1,10 @@
 A directory of resources about SuperCollider community activity.
 
-#### Table of contents <!-- Generated with https://luciopaiva.com/markdown-toc/ -->
+#### Table of contents 
+<!-- Generated with https://luciopaiva.com/markdown-toc/, modified to use line breaks instead of bullets (directory pages only) -->
 
-- [Made with SuperCollider](#made-with-supercollider)
-- [Miscellaneous](#miscellaneous)
+[Made with SuperCollider](#made-with-supercollider) <br>
+[Miscellaneous](#miscellaneous) <br>
 
 ### Made with SuperCollider
 - [[awesome-collider]]
