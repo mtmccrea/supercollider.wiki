@@ -1,3 +1,22 @@
+#### Table of contents <!-- Generated with https://luciopaiva.com/markdown-toc/ -->
+
+- [The big picture](#the-big-picture)
+- [Prerequisites for Reviewers](#prerequisites-for-reviewers)
+- [Role of Reviewers](#role-of-reviewers)
+- [How to get started as a Reviewer](#how-to-get-started-as-a-reviewer)
+- [Instructions](#instructions)
+  - [Reviewer assignments](#reviewer-assignments)
+  - [Review actions: comments, changes, approvals](#review-actions-comments-changes-approvals)
+  - [Review checklist](#review-checklist)
+  - [Merging](#merging)
+  - [Labels and Milestones](#labels-and-milestones)
+  - [Projects: cherry-picking and backlog](#projects-cherry-picking-and-backlog)
+- [Guidelines](#guidelines)
+  - [Ask questions](#ask-questions)
+  - [It's OK to make mistakes](#its-ok-to-make-mistakes)
+  - [Assume good faith](#assume-good-faith)
+  - [Stay on topic](#stay-on-topic)
+
 # The big picture
 
 Code reviews are essential to the development of quality software, but they can also be frustrating and time-consuming. There are a lot of great resources online on the philosophy, techniques, and best practices for code reviews. To get you started, here are some links worth checking out:
@@ -40,7 +59,7 @@ Some parts of SuperCollider are easier to review than others. If you're looking 
 
 Most of these can be reviewed just by reading them. Following and participating in review discussions can also help you get quickly acquainted with the review process.
 
-[[^top](notion://www.notion.so/SC-Wiki-Reviewer-instructions-fc1a1fc432f944c78f76e96511a46790#table-of-contents)](notion://www.notion.so/SC-Wiki-Reviewer-instructions-fc1a1fc432f944c78f76e96511a46790#table-of-contents)
+[^Top](#table-of-contents)
 
 # Instructions
 
