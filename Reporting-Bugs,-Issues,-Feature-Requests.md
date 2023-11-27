@@ -1,7 +1,8 @@
 [*Draft Note: this was taken and modified from the current wiki HOME page*]
 ***
 
-#### Table of contents <!-- Generated with https://luciopaiva.com/markdown-toc/ -->
+#### Table of contents
+<!-- Generated with https://luciopaiva.com/markdown-toc/ -->
 
 - [Issues](#issues)
   - [Before creating an Issue](#before-creating-an-issue)
@@ -9,9 +10,11 @@
   - [Feature Requests](#feature-requests)
   - [Tips for filing GitHub Issues](#tips-for-filing-github-issues)
 
+
 # Issues
 
 Reporting bugs and other issues, including feature requests, is handled through the GitHub [Issue Tracker](https://github.com/supercollider/supercollider/issues).
+
 
 ## Before creating an Issue
 
@@ -25,6 +28,7 @@ The purpose of the Issue tracker is not just to report that there's a problem wi
 3. **Ask the community** 
     - If you feel that you need some help investigating the issue, reach out to the community. There may be discussion around the issue or requested new feature on the [[scsyngh.org](http://scsyngh.org/)](http://scsyngh.org) forum or discord. That can help you add useful context for making your submission comprehensive.
 
+
 ## Creating an Issue
 
 **File your Issue in the tracker**: When opening an issue you’ll see a template for you to fill out—please fill out as much of the template as possible. It's there so developers can understand your issue fully and efficiently.
@@ -36,9 +40,11 @@ The purpose of the Issue tracker is not just to report that there's a problem wi
 
 Note: Be sure to create your issue in the appropriate repository. For example, [[sc3-plugins](https://github.com/supercollider/sc3-plugins)](https://github.com/supercollider/sc3-plugins) are maintained in their own repository separate from SuperCollider.
 
+
 ## Feature Requests
 
 _**TODO**_
+
 
 ## Tips for filing GitHub Issues
 
@@ -53,3 +59,5 @@ Here are some tips for creating idiomatic issues. Taking just a little bit extra
 - Wrap code using single backticks for inline formatting, e.g. \`myVariable\`, and a "code fence" of triple backticks for code blocks.
     - This ensures that code will retain its format, making it much more readable to others.
     - Use syntax highlighting for code in your submission (and in the discussion threads) by adding `supercollider` (or the appropriate language name) after the first code fence, e.g. ` ```supercollider `.
+
+[^Top](#table-of-contents)
