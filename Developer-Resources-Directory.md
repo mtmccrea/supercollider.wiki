@@ -1,13 +1,14 @@
 A _directory_ of developer resources.
 
-#### Table of contents <!-- Generated with https://luciopaiva.com/markdown-toc/ -->
+#### Table of contents 
+<!-- Generated with https://luciopaiva.com/markdown-toc/, modified to use line breaks instead of bullets (directory pages only) -->
 
-- [Reviewing](#reviewing)
-- [Releasing](#releasing)
-- [Project Structure, Maintenance, Planning](#project-structure-maintenance-planning)
-- [Miscellaneous Dev Notes](#miscellaneous-dev-notes)
-- [Meetings](#meetings)
-- [Platforms](#platforms)
+[Reviewing](#reviewing) <br>
+[Releasing](#releasing) <br>
+[Project Structure, Maintenance, Planning](#project-structure-maintenance-planning) <br>
+[Miscellaneous Dev Notes](#miscellaneous-dev-notes) <br>
+[Meetings](#meetings) <br>
+[Platforms](#platforms) <br>
 
 
 ### Reviewing
