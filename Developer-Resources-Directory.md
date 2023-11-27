@@ -16,7 +16,9 @@ A _directory_ of developer resources.
 - [[Reviewer instructions]]
 - [[Issue Labels]]
 
+
 ### Releasing
+- [[Releasing Cycle and Process]]
 - [[3.13 Changelog Notes]]
 - [[macOS Signing and Notorization]]
 
