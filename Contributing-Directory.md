@@ -31,7 +31,7 @@ A directory of resources for contributing to the SuperCollider project.
 ### Style Guidelines
     
 - [[Style Guidelines: SuperCollider]]
-- [[Style Guidelines: C++]]
+- [[Style Guidelines: Cpp]]
   + [[Cpp formatting instructions]]
 - [[Style Guidelines: SCDocs]]
 - [[The Wiki Wiki]]
