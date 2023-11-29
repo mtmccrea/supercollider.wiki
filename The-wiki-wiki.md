@@ -12,7 +12,7 @@ All the guidance here is considered a _recommendation_ unless stated otherwise.
    * [Anchoring back to the top](#anchoring-back-to-the-top)
 - [Directory pages](#directory-pages)
 - [The sidebar](#the-sidebar)
-- [Works in Progress (WIP)](#works-in-progress-wip)
+- [Works in progress (WIP)](#works-in-progress-wip)
 
 <!-- TOC end -->
 
@@ -30,9 +30,11 @@ Try to be *complete* and *concise* with the information you present. Provide ful
 There’s a _lot_ of information in the wiki. Your readers are likely here for a specific reason and are in the middle of a mind-consuming task. The occasional joke is nice, but how will it land on the fifth read-through when you really just want to remind yourself of how to interactively rebase your commits? This section has already gone on too long.
 
 
-# Capitalization in titles and section headers
+# Titles and section headings
 
 In wiki titles and section headings, use sentence case — capitalize only the first word in the title, but don't punctuate the end of a title or heading.
+
+Avoid the use of special characters or symbols (+, /, -, &, etc.). They're sometimes stripped and can cause problems when cross-linking.
 
 
 # Section breaks
@@ -44,13 +46,13 @@ Put two newlines between sections (and subsections) for readability:
 So ends this section.
     
 
-# Next Section
+# Next section
 
 So begins the next section.
 ...
 ```
     
-- _Recommend:_ If there is a one- or two-sentence overview at the start of the wiki, this goes ******before****** the table of contents.
+- _Recommend:_ If there is a one- or two-sentence overview at the start of the wiki, this goes _before_ the table of contents.
 
 # Tables of contents
 
@@ -62,10 +64,10 @@ Use your judgement about the `depth` of the ToC, but a depth of `2` generally st
 
 Tables of contents can be automatically generated with onlin tools like [bitdowntoc](https://derlin.github.io/bitdowntoc/) or command line tools like [gh-md-toc](https://github.com/ekalinin/github-markdown-toc.go) (broken as of 11-2023). The specific tool doesn’t matter, and editing manual is of course ok (but error prone).
 
-Make sure the “Table of Contents” line is a level-4 header:
+Make sure the “Table of contents” line is a level-4 header:
 
 ```markdown
-#### Table of Contents
+#### Table of contents
 ```
 
 This saves space while still making it easy to anchor to with the `^Top` backlink.
@@ -84,7 +86,7 @@ So ends this section.
 [^Top](#table-of-contents)
 
 
-# Next Section
+# Next section
 ...
 ```
 
