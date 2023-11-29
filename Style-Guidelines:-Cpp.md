@@ -11,21 +11,21 @@ Guidelines are also available for other parts of the project:
 
 #### Table of Contents
 
-- [About the C++ Code Style Guidelines](#about-the-c-code-style-guidelines)
+- [Style guidelines and `clang-format`](#style-guidelines-and-clang-format)
   - [Naming](#naming)
   - [Notes for UGen writers](#notes-for-ugen-writers)
   - [Lambdas](#lambdas)
   - [Indentation](#indentation)
-  - [Line Breaking](#line-breaking)
+  - [Line breaking](#line-breaking)
   - [Whitespace](#whitespace)
-  - [Disabling Automatic Formatting](#disabling-automatic-formatting)
+  - [Disabling automatic formatting](#disabling-automatic-formatting)
 
 <!-- TOC end -->
 
 
-# About the C++ Code Style Guidelines
+# Style guidelines and `clang-format`
 
-SuperCollider uses [clang-format](https://clang.llvm.org/docs/ClangFormat.html), an open source C and C++ source code formatting tool, to ensure consistent code style across our code base. So while the following discussion describes the style used in the code, along with some things that can't be easily automated such as variable naming, for issues of code formatting the output of the clang-format tool should be considered canonical style. For more information about using clang-format on SuperCollider C++ code see [here](https://github.com/supercollider/supercollider/wiki/Cpp-formatting-instructions).
+SuperCollider uses [clang-format](https://clang.llvm.org/docs/ClangFormat.html), an open source C and C++ source code formatting tool, to ensure consistent code style across our code base. So while the following discussion describes the style used in the code, along with some things that can't be easily automated such as variable naming, for issues of code formatting the output of the `clang-format` tool should be considered canonical style. For more information about using `clang-format` on SuperCollider C++ code see [these instructions](https://github.com/supercollider/supercollider/wiki/Cpp-formatting-instructions).
 
 In general SuperCollider follows the [WebKit Code Style Guidelines](https://webkit.org/code-style-guidelines/), with a few notable exceptions and additions.
 
@@ -73,7 +73,7 @@ When writing lambdas, use explicit captures as much as possible. Avoid using `[=
 We use 4-space indentation, same as [WebKit](https://webkit.org/code-style-guidelines/#indentation-no-tabs).
 
 
-## Line Breaking
+## Line breaking
 
 The formatting tool will automatically wrap lines at 120 characters.
 
@@ -175,7 +175,7 @@ if (foo) {
 ```
 
 
-## Disabling Automatic Formatting
+## Disabling automatic formatting
 
 There may be some situations when the automatic formatting applied to all C++ code will substantially break readability or utility of a certain piece of code. Subject to approval by the code reviewer, it is possible to [disable automatic formatting on code](https://clang.llvm.org/docs/ClangFormatStyleOptions.html#disabling-formatting-on-a-piece-of-code) by using special comments.
 
