@@ -1,8 +1,11 @@
-[Draft Note: this is identical to the current SC style guide, with SCDocs section moved to its own wiki. Just update the ToC and other minor changes in-place]
+[Draft Note: this was formerly on “Code Style Guidelines” (SuperCollider style guide), and is identical aside from initial sectionis, ToC and Top links, with SCDocs section moved to its own wiki.]
 
-The following guidelines apply to all _SuperCollider_ code in the repository, including the SuperCollider class library and examples in documentation. There are separate guidelines for (C++)[[Style Guidelines: C++]] and (SCDocs)[[Style Guidelines: SCDocs]].
+The following guidelines apply to all _SuperCollider_ code in the repository, including the SuperCollider class library and examples in documentation. This is a living document reflecting the conventional style used in this project. Each guideline here is presented with a brief discussion including examples, rationale, and importance.
 
-This is a living document reflecting the conventional style used for SuperCollider and C++ source code in this project. Each guideline here is presented with a brief discussion including examples, rationale, and importance.
+Guidelines are also available for other parts of the project:
+
+[[Style Guidelines: C++]], [[Style Guidelines: SCDocs]], [[The Wiki Wiki]], [[GitHub issue/PR formatting tips]]
+
 
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
 
