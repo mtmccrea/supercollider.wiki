@@ -7,7 +7,7 @@
 - [Issues](#issues)
   - [Before creating an Issue](#before-creating-an-issue)
   - [Creating an Issue](#creating-an-issue)
-  - [Feature Requests](#feature-requests)
+  - [Feature requests](#feature-requests)
   - [Tips for filing GitHub Issues](#tips-for-filing-github-issues)
 
 
@@ -41,7 +41,7 @@ The purpose of the Issue tracker is not just to report that there's a problem wi
 Note: Be sure to create your issue in the appropriate repository. For example, [sc3-plugins](https://github.com/supercollider/sc3-plugins) are maintained in their own repository separate from SuperCollider.
 
 
-## Feature Requests
+## Feature requests
 
 _**TODO**_
 
