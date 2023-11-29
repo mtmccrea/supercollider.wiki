@@ -1,4 +1,4 @@
-A _directory_ of developer resources.
+A directory of developer resources.
 
 #### Table of contents 
 <!-- Generated with https://luciopaiva.com/markdown-toc/, modified to use line breaks instead of bullets (directory pages only) -->
@@ -9,6 +9,7 @@ A _directory_ of developer resources.
 [Miscellaneous Dev Notes](#miscellaneous-dev-notes) <br>
 [Meetings](#meetings) <br>
 [Platforms](#platforms) <br>
+[Style Guidelines](#style-guidelines) <br>
 
 
 ### Reviewing
@@ -53,3 +54,12 @@ A _directory_ of developer resources.
 - [[Installing SuperCollider from source on Ubuntu]]
 - [[Installing SuperCollider on Fedora]]
 - [[Installing SuperCollider on Ubuntu systems]]
+
+### Style Guidelines
+    
+- [[Style Guidelines: SuperCollider]]
+- [[Style Guidelines: Cpp]]
+  + [[Cpp formatting instructions]]
+- [[Style Guidelines: SCDocs]]
+- [[The Wiki Wiki]]
+- [[GitHub Formatting Tips]]
