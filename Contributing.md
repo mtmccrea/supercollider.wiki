@@ -22,11 +22,11 @@ A directory of resources for contributing to the SuperCollider project.
 - [[git workflow and guidelines]]  
 - [[git cheat sheet]]
 - [[Generating crash reports]]
-- [[Unit Testing Guide]]  
+- [[Unit testing guide]]  
 - [[Setting up your development environment]]
 - [[Setting up the IDE for easy contribution]]
-- [[UGen Quality Standards]]
-- [[The Wiki Wiki]]
+- [[UGen quality standards]]
+- [[The wiki wiki]]
     
 ### Style guidelines
     
