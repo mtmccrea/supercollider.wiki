@@ -2,7 +2,7 @@ This page contains information for the SuperCollider project Wiki: structure, or
 
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
 
-- [Duplicate Content](#duplicate-content)
+- [Duplicate content](#duplicate-content)
 - [Tone and brevity](#tone-and-brevity)
 - [Section breaks](#section-breaks)
 - [Tables of contents](#tables-of-contents)
@@ -116,16 +116,10 @@ Each Directory page linik is followed by a brief description of the kinds of wik
 
 *Historical note:* Previously, the sidebar contained a long but incomplete list of pages that became unwieldy over time and the categorization didn’t clearly communicate content or priority. This categorical directory is a more sparse approach which (hopefully) improves clarity and maintainability, at the expense of place your favorite wiki two clicks away instead of one.
 
-Note that ***all*** pages in the SuperCollider wiki system are still viewable at once in the “Pages” toggle menu above the sidebar.
-
-~~The sidebar should make all content accessible, but categorized well enough to make navigating convenient. The model for this is a level-1 header for broadest categories, with level-2 sub-categories nested within, constructed with a dropdown list.~~
-
-~~Common pages should be under the level-1 header, while less common pages can be grouped in categorized drop-downs. We should strive to have no more than about 3 pages visible under a level-1 header (the rest are hidden in level-2 drop-downs).~~
-
-- ~~If headers are used in the sidebar show up in the Table of Contents when using `gh-markdown-toc`, remove those headers from the ToC!~~
+Note that _all_ pages in the SuperCollider wiki system are still viewable at once in the “Pages” toggle menu above the sidebar.
 
 
-# Works in Progress (WIP)
+# Works in progress (WIP)
 
 When publishing a wiki, it should be minimally viable. Avoid the [WIP] tag in the title, or a one-liner at the top saying “this is a work in progress”. 
 
