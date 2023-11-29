@@ -5,25 +5,25 @@ A directory of developer resources.
 
 [Reviewing](#reviewing) <br>
 [Releasing](#releasing) <br>
-[Project Structure, Maintenance, Planning](#project-structure-maintenance-planning) <br>
-[Miscellaneous Dev Notes](#miscellaneous-dev-notes) <br>
+[Project structure, maintenance, planning](#project-structure-maintenance-planning) <br>
+[Miscellaneous dev notes](#miscellaneous-dev-notes) <br>
 [Meetings](#meetings) <br>
 [Platforms](#platforms) <br>
-[Style Guidelines](#style-guidelines) <br>
+[Style guidelines](#style-guidelines) <br>
 
 
 ### Reviewing
 
 - [[Reviewer instructions]]
-- [[Issue Labels]]
+- [[Issue labels]]
 
 
 ### Releasing
-- [[Releasing Cycle and Process]]
+- [[Releasing cycle and process]]
 - [[3.13 Changelog Notes]]
 - [[macOS Signing and Notorization]]
 
-### Project Structure, Maintenance, Planning
+### Project structure, maintenance, planning
 - [[WIP] Developer info (DEVELOPING.md)]]
 - [[Project Structure]]
 - [[Continuous Integration GitHub Actions]]
@@ -36,7 +36,7 @@ A directory of developer resources.
 - [[Project Directions]]
 - [[SC User Survey]]
 
-### Miscellaneous Dev Notes
+### Miscellaneous dev notes
 - [[Qt 5.9 info]]
 - [[Path searching]]
 - [[Adding to QtCollider widgets]]
@@ -55,11 +55,11 @@ A directory of developer resources.
 - [[Installing SuperCollider on Fedora]]
 - [[Installing SuperCollider on Ubuntu systems]]
 
-### Style Guidelines
+### Style guidelines
     
-- [[Style Guidelines: SuperCollider]]
-- [[Style Guidelines: Cpp]]
+- [[Style guidelines: SuperCollider]]
+- [[Style guidelines: Cpp]]
   + [[Cpp formatting instructions]]
-- [[Style Guidelines: SCDocs]]
-- [[The Wiki Wiki]]
-- [[GitHub Formatting Tips]]
+- [[Style guidelines: SCDocs]]
+- [[The wiki wiki]]
+- [[GitHub formatting tips]]
