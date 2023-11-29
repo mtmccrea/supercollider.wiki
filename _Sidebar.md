@@ -3,14 +3,14 @@
 
 ## Wiki directories
 
-[Contributing](Contributing-Directory) <br>
+[Contributing](Contributing) <br>
 Contributing to the project, filing bugs, creating pull requests, style guidelines.
 
-[Developer Resources](Developer-Resources-Directory) <br>
+[Developer resources](Developer-resources) <br>
 Project documentation, structure, reviewing, releasing, and other processes.
 
-[User Resources](User-Resources-Directory) <br>
+[User resources](User-resources) <br>
 FAQ, resources for learning, tutorial lists.
 
-[Community](Community-Resources-Directory) <br>
+[Community](Community-resources) <br>
 Forums and communication, community projects, artworks and initiatives, info about the SuperCollider project. 
