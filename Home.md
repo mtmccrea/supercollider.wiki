@@ -10,7 +10,7 @@ SuperCollider language Help files, Tutorials, and Guides are viewable online at 
 
 
 <!-- This section is linked to in [[Contributing to SuperCollider]] -->
-## Join the Community
+## Join the community
 
 SuperCollider users and developers communicate on a number of different channels.
 
