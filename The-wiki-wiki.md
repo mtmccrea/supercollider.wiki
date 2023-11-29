@@ -1,9 +1,12 @@
 This page contains information for the SuperCollider project Wiki: structure, organization, formatting and style guidelines, etc.
 
+All the guidance here is considered a _recommendation_ unless stated otherwise.
+
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
 
 - [Duplicate content](#duplicate-content)
 - [Tone and brevity](#tone-and-brevity)
+- [Capitalization in titles and section headers](#Capitalization-in-titles-and-section-headers)
 - [Section breaks](#section-breaks)
 - [Tables of contents](#tables-of-contents)
    * [Anchoring back to the top](#anchoring-back-to-the-top)
@@ -24,12 +27,17 @@ For example, instead of listing all the places where you might get in touch with
 
 Try to be *complete* and *concise* with the information you present. Provide full context, without assuming your readers’ prior knowledge of the context. 
 
-There’s a *lot* of information in the wiki. Your readers are likely here for a specific reason and are in the middle of a mind-consuming task. The occasional joke is nice, but how will it land on the fifth read-through when you really just want to remind yourself of how to interactively rebase your commits?? This section has already gone on too long.
+There’s a _lot_ of information in the wiki. Your readers are likely here for a specific reason and are in the middle of a mind-consuming task. The occasional joke is nice, but how will it land on the fifth read-through when you really just want to remind yourself of how to interactively rebase your commits? This section has already gone on too long.
+
+
+# Capitalization in titles and section headers
+
+In wiki titles and section headings, use sentence case — capitalize only the first word in the title, but don't punctuate the end of a title or heading.
 
 
 # Section breaks
 
-- _Recommend:_ Put two newlines between sections (and subsections) for readability:
+Put two newlines between sections (and subsections) for readability:
     
 ```markdown
 ...
