@@ -5,6 +5,7 @@ The following guidelines apply to all _SuperCollider_ code in the repository, in
 This is a living document reflecting the conventional style used for SuperCollider and C++ source code in this project. Each guideline here is presented with a brief discussion including examples, rationale, and importance.
 
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
+
 #### Table of Contents
 
    * [How to read this document](#how-to-read-this-document)
