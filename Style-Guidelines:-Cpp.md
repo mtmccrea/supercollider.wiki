@@ -1,10 +1,10 @@
-Below the guidelines applying to _C++_ code throughout the SuperCollider project are explained. If you’re familiar with guidelines, you may want to jump straight to the [[C++ formatting instructions]].
+Below the guidelines applying to _C++_ code throughout the SuperCollider project are explained. If you’re familiar with guidelines, you may want to jump straight to the [[Cpp formatting instructions]].
 
 This is a living document reflecting the conventional style used in this project. Each guideline here is presented with a brief discussion including examples, rationale, and importance.
 
 Guidelines are also available for other parts of the project:
 
-[[Style Guidelines: SuperCollider]], [[Style Guidelines: SCDocs]], [[The Wiki Wiki]], [[GitHub issue/PR formatting tips]]
+[[Style guidelines: SuperCollider]], [[Style guidelines: SCDocs]], [[The wiki wiki]], [[GitHub issue and PR formatting tips]]
 
 
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
