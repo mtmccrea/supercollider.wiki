@@ -95,7 +95,7 @@ Note two newlines are still kept after the previous section.
 
 Directory pages allow a multiplicity of wikis to be organized into a few broad categories. This also helps keep the sidebar slim and useable.
 
-There are currently four categories: [[Contributing]], [[Developer Resources]], [[User Resources]], and [[Community]]. This may change in the future but the goal is to keep the number of directory pages low.
+There are currently four categories: [[Contributing to SuperCollider]], [[Developer resources]], [[User resources]], and [[Community]]. This may change in the future but the goal is to keep the number of directory pages low.
 
 It’s OK to link to the same wiki from multiple Directory pages. For example “Reviewer Instructions” may be useful under both the “Developer Resources” Directory (devs are typically the Reviewers) and the “Contributing” Directory (Contributors may want to know how the review process for their PR).
 
@@ -118,7 +118,7 @@ An example:
 
 # The sidebar
 
-The side bar links to the categorical Directory pages. *All* wiki pages should be linked to from at least one of these wiki [[Directory pages](https://www.notion.so/SC-Wiki-The-Wiki-Wiki-31245ffaebbf48a0bc1d5d4a34be0345?pvs=21)](https://www.notion.so/SC-Wiki-The-Wiki-Wiki-31245ffaebbf48a0bc1d5d4a34be0345?pvs=21).
+The side bar links to the categorical Directory pages. *All* wiki pages should be linked to from at least one of these wiki [Directory pages](#Directory-pages).
 
 Each Directory page linik is followed by a brief description of the kinds of wikis found therein.
 
