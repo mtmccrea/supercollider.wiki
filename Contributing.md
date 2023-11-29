@@ -4,19 +4,19 @@ A directory of resources for contributing to the SuperCollider project.
 <!-- Generated with https://luciopaiva.com/markdown-toc/, modified to use line breaks instead of bullets (directory pages only) -->
 
 [General](#general) <br>
-[For Contributors](#for-contributors) <br>
-[Style Guidelines](#style-guidelines) <br>
+[For contributors](#for-contributors) <br>
+[Style guidelines](#style-guidelines) <br>
 
 ### General
 
-- [[Ways To Contribute to SuperCollider]]
-- [[Reporting Bugs, Issues, Feature Requests]]
-- [[Creating Pull Requests]]
-- [[ [WIP] Contributing FAQ]]
+- [[Ways to contribute to SuperCollider]]
+- [[Reporting bugs, issues, feature requests]]
+- [[Creating pull requests]]
+- [[[WIP] Contributing FAQ]]
 
-### For Contributors
+### For contributors
     
-- [[ [WIP] Contributing Help files, Tutorials, and other SCDocs]]
+- [[[WIP] Contributing Help files, Tutorials, and other SCDocs]]
 - [[Creating pull requests]]
 - [[Commit message format]]  
 - [[git workflow and guidelines]]  
@@ -28,11 +28,11 @@ A directory of resources for contributing to the SuperCollider project.
 - [[UGen Quality Standards]]
 - [[The Wiki Wiki]]
     
-### Style Guidelines
+### Style guidelines
     
-- [[Style Guidelines: SuperCollider]]
-- [[Style Guidelines: Cpp]]
+- [[Style guidelines: SuperCollider]]
+- [[Style guidelines: Cpp]]
   + [[Cpp formatting instructions]]
-- [[Style Guidelines: SCDocs]]
-- [[The Wiki Wiki]]
-- [[GitHub Formatting Tips ]]
+- [[Style guidelines: SCDocs]]
+- [[The wiki wiki]]
+- [[GitHub formatting tips]]
