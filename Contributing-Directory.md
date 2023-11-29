@@ -30,9 +30,9 @@ A directory of resources for contributing to the SuperCollider project.
     
 ### Style Guidelines
     
-- [[SuperCollider style guidelines]]
-- [[Cpp code style guidelines]]
-- [[Cpp formatting instructions]]
-- [[SCDoc example Tutorial/Style Guide]]
-- [[GitHub Formatting Tips ]]
+- [[Style Guidelines: SuperCollider]]
+- [[Style Guidelines: C++]]
+  + [[Cpp formatting instructions]]
+- [[Style Guidelines: SCDocs]]
 - [[The Wiki Wiki]]
+- [[GitHub Formatting Tips ]]
