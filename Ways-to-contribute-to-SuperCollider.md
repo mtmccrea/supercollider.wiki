@@ -31,4 +31,4 @@ Please read our adopted 🤝 [Code of conduct](https://github.com/supercollide
 *Draft notes:* 
 
 - *This page incorporates the information from the SC README and the previous wiki Home Page*
-- *TODO: update [[CONTRIBUTING.md](http://contributing.md/)](http://contributing.md/) in the repo base*
+- *TODO: update [CONTRIBUTING.md](http://contributing.md/) in the repo base*
