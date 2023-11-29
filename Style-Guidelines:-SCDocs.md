@@ -4,7 +4,7 @@ The following guidelines apply to `.schelp` files in _/HelpSource_.
 
 Guidelines are also available for other parts of the project:
 
-[[Style Guidelines: SuperCollider]], [[Style Guidelines: C++]], [[The Wiki Wiki]], [[GitHub issue/PR formatting tips]]
+[[Style Guidelines: SuperCollider]], [[Style Guidelines: Cpp]], [[The Wiki Wiki]], [[GitHub issue/PR formatting tips]]
 
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
 
