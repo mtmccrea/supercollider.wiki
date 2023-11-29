@@ -1,10 +1,10 @@
-[Draft Note: this was formerly on “Code Style Guidelines” (SuperCollider style guide), and is identical aside from initial sectionis, ToC and Top links, with SCDocs section moved to its own wiki.]
+[_Draft Note:_ this was formerly on “Code Style Guidelines” (SuperCollider style guide), and is identical aside from initial sectionis, ToC and Top links, with SCDocs section moved to its own wiki.]
 
 The following guidelines apply to all _SuperCollider_ code in the repository, including the SuperCollider class library and examples in documentation. This is a living document reflecting the conventional style used in this project. Each guideline here is presented with a brief discussion including examples, rationale, and importance.
 
 Guidelines are also available for other parts of the project:
 
-[[Style Guidelines: C++]], [[Style Guidelines: SCDocs]], [[The Wiki Wiki]], [[GitHub issue/PR formatting tips]]
+[[Style Guidelines: Cpp]], [[Style Guidelines: SCDocs]], [[The Wiki Wiki]], [[GitHub issue/PR formatting tips]]
 
 
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
@@ -107,7 +107,7 @@ c = b.collect({| x | x + 3});
 
 ```
 
-This was discussed in [[#2931](https://github.com/supercollider/supercollider/issues/2931)](https://github.com/supercollider/supercollider/issues/2931).
+This was discussed in [#2931](https://github.com/supercollider/supercollider/issues/2931).
 
 [^Top](#table-of-contents)
 
@@ -121,7 +121,7 @@ The SuperCollider class library uses tabs for indentation.
 
 ### *Rule:* Use K&R style for multi-line blocks
 
-For all three bracket types, use [[K&R indent style](https://en.wikipedia.org/wiki/Indent_style#K.26R)](https://en.wikipedia.org/wiki/Indent_style#K.26R). The open brace comes at the end of the first line, rather than on a separate line.
+For all three bracket types, use [K&R indent style](https://en.wikipedia.org/wiki/Indent_style#K.26R). The open brace comes at the end of the first line, rather than on a separate line.
 
 ```
 // correct
@@ -190,7 +190,7 @@ x = { arg foo = 3, bar = 4.dbamp; /* ... */ };
 
 Note that with pipe notation, an initializer expression that is not a single literal must be enclosed in parentheses.
 
-This rule was discussed [[here](https://github.com/supercollider/supercollider/issues/2913)](https://github.com/supercollider/supercollider/issues/2913).
+This rule was discussed [here](https://github.com/supercollider/supercollider/issues/2913).
 
 
 ### *Rule:* Place the parameter list on the same line as the opening curly bracket of a function or method.
@@ -211,7 +211,7 @@ x = {
 
 ```
 
-This rule was discussed [[here](https://github.com/supercollider/supercollider/issues/2913)](https://github.com/supercollider/supercollider/issues/2913).
+This rule was discussed [here](https://github.com/supercollider/supercollider/issues/2913).
 
 [^Top](#table-of-contents)
 
@@ -242,7 +242,7 @@ f = { |a, b|
 
 ```
 
-This rule was discussed [[here](https://github.com/supercollider/supercollider/issues/2914)](https://github.com/supercollider/supercollider/issues/2914).
+This rule was discussed [here](https://github.com/supercollider/supercollider/issues/2914).
 
 
 ## Arrays and Collections
