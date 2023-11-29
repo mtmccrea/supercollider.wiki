@@ -4,7 +4,7 @@ The following guidelines apply to all _SuperCollider_ code in the repository, in
 
 Guidelines are also available for other parts of the project:
 
-[[Style Guidelines: Cpp]], [[Style Guidelines: SCDocs]], [[The Wiki Wiki]], [[GitHub issue/PR formatting tips]]
+[[Style guidelines: Cpp]], [[Style guidelines: SCDocs]], [[The wiki wiki]], [[GitHub issue and PR formatting tips]]
 
 
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
