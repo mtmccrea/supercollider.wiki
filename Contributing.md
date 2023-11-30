@@ -1,8 +1,5 @@
 A directory of resources for contributing to the SuperCollider project.
 
-
-<!-- Generated with https://luciopaiva.com/markdown-toc/, modified to use line breaks instead of bullets (directory pages only) -->
-
 <!-- TOC start 
 Generated with https://github.com/derlin/bitdowntoc
 Modified to use line breaks <br> instead of bullets (Directory pages only)
