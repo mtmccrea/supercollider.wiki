@@ -16,9 +16,12 @@ All the guidance here is considered a _recommendation_ unless stated otherwise.
 
 <!-- TOC end -->
 
+
 # Making changes
 
-Become familiar with wiki conventions, through this document before making changes. We try to avoid wiki sprawl by avoiding duplicate content, putting information in a logical place within the wiki structure, and linking to that information if it is relevant in other parts of the project wiki.
+Become familiar with wiki conventions described in this document before making changes. 
+
+We try to avoid wiki sprawl by avoiding duplicate content, putting information in a logical place within the wiki structure, and linking to that information if it is relevant in other parts of the project wiki.
 
 It's helpful to consult others in the community ahead of making substantial changes. If the modification resulted from conversion in the Disussion or scsynth forums, etc., linking to the thread can be useful. In particular, consider communicating with a previous author (visible in the revision history) if you're substantially revising their changes.
 
@@ -26,9 +29,10 @@ Just as you would for git commits, try to make your changes in logical batches a
 
 _Use the Preview function_ before saving to avoid multiple minor follow-on changes that would clutter the history. 
 
+
 # Duplicate content
 
-- Avoid duplicate content! Link to other pages/sections whenever possible to reduce maintenance effort avoid information going stale. 
+Avoid duplicate content! Link to other pages/sections whenever possible to reduce maintenance effort avoid information going stale. 
 For example, instead of listing all the places where you might get in touch with developers, link to a Community page, #Developers section.
 
 
@@ -101,6 +105,8 @@ So ends this section.
 
 Note two newlines are still kept after the previous section.
 
+[^Top](#table-of-contents)
+
 
 # Directory pages
 
@@ -149,3 +155,5 @@ If you’re drafting a wiki and want to make it public for feedback, you can hos
 If you’d like to collaboratively bring it to a minimally viable state on the main SC wiki (so others have write access), describe at the top what active process is underway to bring it out of the WIP state ASAP. The sooner its out of the WIP, the sooner it can be trusted, encourage discussion, and grow with help from others.
 
 Don’t let the perfect be the enemy of the useful—it’s better to mark specific ********sections******** as works in progress, rather than an entire wiki. Even if the wiki is incomplete (within reason), there’s probably still some useful information there!
+
+[^Top](#table-of-contents)
