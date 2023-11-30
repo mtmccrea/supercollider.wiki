@@ -115,9 +115,9 @@ If the PR is very trivial, one person can both review and merge. Examples of tri
 
 ## Labels and Milestones
 
-We use a system of [[Labels](https://github.com/supercollider/supercollider/labels?page=1&sort=name-asc)](https://github.com/supercollider/supercollider/labels?page=1&sort=name-asc) to categorize Issues and Pull Requests, and [Milestones](https://github.com/supercollider/supercollider/milestones) to set their target release version. 
+We use a system of [labels](https://github.com/supercollider/supercollider/labels?page=1&sort=name-asc) to categorize Issues and Pull Requests, and [milestones](https://github.com/supercollider/supercollider/milestones) to set their target release version. 
 
-See the wiki on [[Labels, Milestones for PRs and Issues]] for details.
+See the wiki on [[Labels and milestones for PRs and Issues]] for details.
 
 ## Projects: cherry-picking and backlog
 
