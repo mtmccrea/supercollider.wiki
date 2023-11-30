@@ -1,10 +1,17 @@
 A directory of resources about SuperCollider community activity.
 
+<!-- TOC start 
+Generated with https://github.com/derlin/bitdowntoc
+Modified to use line breaks <br> instead of bullets (Directory pages only)
+-->
+
 #### Table of contents 
-<!-- Generated with https://luciopaiva.com/markdown-toc/, modified to use line breaks instead of bullets (directory pages only) -->
 
 [Made with SuperCollider](#made-with-supercollider) <br>
 [Miscellaneous](#miscellaneous) <br>
+
+<!-- TOC end --> 
+
 
 ### Made with SuperCollider
 - [[awesome-collider]]
