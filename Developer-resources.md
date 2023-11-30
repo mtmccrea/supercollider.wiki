@@ -15,7 +15,7 @@ A directory of developer resources.
 ### Reviewing
 
 - [[Reviewer instructions]]
-- [[Issue labels]]
+- [[Labels and milestones for PRs and Issues]]
 
 
 ### Releasing
