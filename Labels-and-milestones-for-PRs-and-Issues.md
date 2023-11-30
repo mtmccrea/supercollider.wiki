@@ -52,3 +52,5 @@ Minor-milestoned Issues are things like new features and major changes that are 
 An example: 
 
 When `3.13` is released, we would move all `3.12.x`-milestoned Issues to `3.13.x`, then collectively decide which issues ought to move from `3.x` to `3.14` and from `3.13.x` to `3.13.1`.
+
+[^Top](#table-of-contents)
