@@ -16,6 +16,15 @@ All the guidance here is considered a _recommendation_ unless stated otherwise.
 
 <!-- TOC end -->
 
+# Making changes
+
+Become familiar with wiki conventions, through this document before making changes. We try to avoid wiki sprawl by avoiding duplicate content, putting information in a logical place within the wiki structure, and linking to that information if it is relevant in other parts of the project wiki.
+
+It's helpful to consult others in the community ahead of making substantial changes. If the modification resulted from conversion in the Disussion or scsynth forums, etc., linking to the thread can be useful. In particular, consider communicating with a previous author (visible in the revision history) if you're substantially revising their changes.
+
+Just as you would for git commits, try to make your changes in logical batches and make a note of the change in the "Edit message" field before saving.
+
+_Use the Preview function_ before saving to avoid multiple minor follow-on changes that would clutter the history. 
 
 # Duplicate content
 
