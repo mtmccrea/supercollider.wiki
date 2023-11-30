@@ -12,6 +12,7 @@ A directory of resources for contributing to the SuperCollider project.
 - [[Ways to contribute to SuperCollider]]
 - [[Reporting bugs, issues, feature requests]]
 - [[Creating pull requests]]
+  - [[Rebasing a PR]]
 - [[[WIP] Contributing FAQ]]
 
 ### For contributors
