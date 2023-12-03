@@ -6,7 +6,7 @@
 [Contributing](Contributing) <br>
 Contributing to the project, filing bugs, creating pull requests, style guidelines.
 
-[Developer resources](Developer-resources) <br>
+[Development resources](Developer-resources) <br>
 Project documentation, structure, reviewing, releasing, and other processes.
 
 [User resources](User-resources) <br>
