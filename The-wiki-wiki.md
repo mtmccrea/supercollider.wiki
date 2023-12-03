@@ -112,9 +112,9 @@ Note two newlines are still kept after the previous section.
 
 Directory pages allow a multiplicity of wikis to be organized into a few broad categories. This also helps keep the sidebar slim and useable.
 
-There are currently four categories: [[Contributing to SuperCollider]], [[Developer resources]], [[User resources]], and [[Community]]. This may change in the future but the goal is to keep the number of directory pages low.
+There are currently four categories: [[Contributing]], [[Development resources]], [[User resources]], and [[Community]]. This may change in the future but the goal is to keep the number of directory pages low.
 
-It’s OK to link to the same wiki from multiple Directory pages. For example “Reviewer Instructions” may be useful under both the “Developer Resources” Directory (devs are typically the Reviewers) and the “Contributing” Directory (Contributors may want to know how the review process for their PR).
+It’s OK to link to the same wiki from multiple Directory pages. For example “Reviewer Instructions” may be useful under both the “Development Resources” Directory (devs are typically the Reviewers) and the “Contributing” Directory (Contributors may want to know how the review process for their PR).
 
 The table of contents in the directory pages are exceptionally modified to use line breaks `<br>` instead of a bulleted list like on other wiki pages. This is stylized to visually differentiate it’s contents from the lists of pages in the subsections, which use the bulleted lists. Line breaks could alternatively be used on the list of linked pages, but html tags are prone to errors and aren’t part of the standard markdown syntax, and the ToC will be edited less frequently.
 
