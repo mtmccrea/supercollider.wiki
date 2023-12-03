@@ -1,4 +1,4 @@
-A directory of developer resources.
+A directory of development resources.
 
 <!-- TOC start 
 (generated with https://github.com/derlin/bitdowntoc) 
