@@ -32,9 +32,11 @@ Much activity happens on our [Discord server](https://discord.gg/nvUsUNkC), alon
 
 ### Developer meetings
 
-Everyone with an interest in improving SuperCollider is welcome to attend our developer meetings! No prior experience is necessary. They happen weekly-ish. Keep an eye on the above channels for related announcements, in particular on Slack or [scheduling polls](https://scsynth.org/t/development-meetings-scheduling-polls/234) and the [confirmed schedule](https://scsynth.org/t/development-meetings-schedule/250/114) threads (threads can be subscribed to by clicking the notification bell icon).
+Everyone with an interest in improving SuperCollider is welcome to attend our developer meetings! No prior experience is necessary. They happen weekly-ish. 
 
-There are currently two development focus groups, ["scsynth"](https://scsynth.org/t/development-group-server-scsynth-supernova-plugins/7978/22) and ["sclang"](https://scsynth.org/t/development-group-class-library-sclang/7974), corresponding to the server/plugin/C++ backend, and the SuperCollider language and class library, respectively. The weekly-ish development meetings alternate between these focus groups and a third category that is "everything". This promotes more focussed discussion, and some contriibutors prefer to focus their efforts in one group or another, but anyone can participate any group!
+Keep an eye on the above channels for related announcements, in particular on Slack or the [scheduling polls](https://scsynth.org/t/development-meetings-scheduling-polls/234) and the [confirmed schedule](https://scsynth.org/t/development-meetings-schedule/250/114) threads (threads can be subscribed to by clicking the notification bell icon).
+
+There are currently two development focus groups, ["scsynth"](https://scsynth.org/t/development-group-server-scsynth-supernova-plugins/7978/22) and ["sclang"](https://scsynth.org/t/development-group-class-library-sclang/7974), corresponding to the server/plugin/C++ backend, and the SuperCollider language/class library, respectively. The weekly-ish development meetings alternate between these focus groups and a third category that is "everything". This promotes more focussed discussion, and some contributors prefer to focus their efforts in one group or another, but anyone can participate any/all group(s)!
 
 ### Mailing list archives
 
