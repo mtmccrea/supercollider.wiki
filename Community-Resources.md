@@ -7,16 +7,23 @@ Modified to use line breaks <br> instead of bullets (Directory pages only)
 
 #### Table of contents 
 
+[Where to find us](#where-to-find-us) <br>
 [Made with SuperCollider](#made-with-supercollider) <br>
 [Miscellaneous](#miscellaneous) <br>
 
 <!-- TOC end --> 
 
 
+### Where to find us
+
+- [[Community channels]]
+
 ### Made with SuperCollider
+
 - [[awesome-collider]]
 - [[sc140]]
 - [[Pieces with live instruments or voice]]
+
 
 ### Miscellaneous
 
