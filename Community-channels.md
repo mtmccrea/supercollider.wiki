@@ -38,9 +38,10 @@ Keep an eye on the above channels for related announcements, in particular on Sl
 
 There are currently two development focus groups, ["scsynth"](https://scsynth.org/t/development-group-server-scsynth-supernova-plugins/7978/22) and ["sclang"](https://scsynth.org/t/development-group-class-library-sclang/7974), corresponding to the server/plugin/C++ backend, and the SuperCollider language/class library, respectively. The weekly-ish development meetings alternate between these focus groups and a third category that is "everything". This promotes more focussed discussion, and some contributors prefer to focus their efforts in one group or another, but anyone can participate any/all group(s)!
 
+
 ### Mailing list archives
 
-For many years, users and developers communicated on the `sc-users` and `sc-dev` mailing lists, which have since been retired. You can still search those [mailing list archives](https://www.birmingham.ac.uk/facilities/ea-studios/research/supercollider/mailinglist.aspx), back to 2002. Prior to 2002 [text archive](http://www.audiosynth.com/files/sc-users-archive/).
+For many years, users and developers communicated on the `sc-users` and `sc-dev` mailing lists, which have since been retired. You can still search those [mailing list archives](https://www.birmingham.ac.uk/facilities/ea-studios/research/supercollider/mailinglist.aspx), back to 2002. A separate [text archive](http://www.audiosynth.com/files/sc-users-archive/) holds discussion prior to 2002.
 
 
 ### Meetups and Events
