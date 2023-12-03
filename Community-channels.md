@@ -1,2 +1,28 @@
 Here you'll find various ways of getting in touch with the rest of the community.
 
+### GitHub
+
+Sign up for a [GitHub account](https://github.com/signup/free) and give us a ⭐️, and fork if you’re feeling adventurous.
+
+### scsynth.org
+
+Join the forums at [scsynth.org](http://scsynth.org/). You can share code, ask questions, discuss SC development, and help improve someone’s 303 emulation.
+
+
+### Discord, Slack
+
+Much activity happens on our [Discord server](https://discord.gg/nvUsUNkC), along with our [Slack channel](https://join.slack.com/t/scsynth/shared_invite/zt-ezoyz15j-SVM7JVul94pxtDiUDRnd0w).
+
+### Mailing list archives
+
+For many years, users and developers communicated on the `sc-users` and `sc-dev` mailing lists, which have since been retired. You can still search those [mailing list archives](https://www.birmingham.ac.uk/facilities/ea-studios/research/supercollider/mailinglist.aspx), back to 2002. Prior to 2002 [text archive](http://www.audiosynth.com/files/sc-users-archive/).
+
+### Developer meetings
+
+Everyone with an interest in improving SuperCollider is welcome to attend our developer meetings! No prior experience is necessary. They happen weekly-ish. Keep an eye on the above channels for related announcements, in particular on Slack or [scheduling polls](https://scsynth.org/t/development-meetings-scheduling-polls/234) and the [confirmed schedule](https://scsynth.org/t/development-meetings-schedule/250/114) threads (threads can be subscribed to by clicking the notification bell icon).
+
+There are currently two development focus groups, ["scsynth"](https://scsynth.org/t/development-group-server-scsynth-supernova-plugins/7978/22) and ["sclang"](https://scsynth.org/t/development-group-class-library-sclang/7974), corresponding to the server/plugin/C++ backend, and the SuperCollider language and class library, respectively. The weekly-ish development meetings alternate between these focus groups and a third category that is "everything". This promotes more focussed discussion, and some contriibutors prefer to focus their efforts in one group or another, but anyone can participate any group!
+
+### Code of conduct
+
+We’re a diverse and supportive community. To ensure the health and longevity of the project, we ask that you read and adhere to our 🤝 [Code of conduct](https://github.com/supercollider/supercollider/blob/develop/CODE_OF_CONDUCT.md) 🤝.
