@@ -11,8 +11,8 @@ Modified to use  <br> instead of bulleted list (for Directory pages only)
 [Releasing](#releasing)  <br>
 [Project structure, maintenance, planning](#project-structure-maintenance-planning)  <br>
 [Style guidelines](#style-guidelines)  <br>
-[Miscellaneous dev notes](#miscellaneous-dev-notes)  <br>
 [Meetings](#meetings)  <br>
+[Miscellaneous dev notes](#miscellaneous-dev-notes)  <br>
 [Platforms](#platforms)  <br>
 
 <!-- TOC end -->
@@ -56,6 +56,14 @@ Modified to use  <br> instead of bulleted list (for Directory pages only)
 - [[GitHub formatting tips]]
 
 
+### Meetings
+
+- [Development meeting info](https://github.com/supercollider/supercollider/wiki/Community-channels#developer-meetings) (groups, scheduling)
+- [[Dev Team Meeting Minutes]]
+- [[sc dev Meeting Procedure & Templates]]
+- [[Oct 27th Meeting minutes]]
+
+
 ### Miscellaneous dev notes
 
 - [[Qt 5.9 info]]
@@ -65,12 +73,6 @@ Modified to use  <br> instead of bulleted list (for Directory pages only)
 - [[Translating the IDE]]
 - [[PlayBuf 2017]]
 
-
-### Meetings
-
-- [[Dev Team Meeting Minutes]]
-- [[sc dev Meeting Procedure & Templates]]
-- [[Oct 27th Meeting minutes]]
 
 ### Platforms
 
