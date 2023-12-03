@@ -22,7 +22,7 @@ Sign up for a [GitHub account](https://github.com/signup/free) and give us a ⭐
 
 ### scsynth.org
 
-Join the forums at [scsynth.org](http://scsynth.org/). You can share code or music, ask questions, discuss SC development. There are lots of "Topics", to subscribe to.
+Join the forums at [scsynth.org](http://scsynth.org/). You can share code or music, ask questions, discuss SC development. There are lots of "Topics" to subscribe to from compositional strategies and esoteric synthesis techniques, to IDE language integration and building for microprocessors.
 
 
 ### Discord, Slack
