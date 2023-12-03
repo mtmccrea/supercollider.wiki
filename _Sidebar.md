@@ -12,5 +12,5 @@ Project documentation, structure, reviewing, releasing, and other processes.
 [User resources](User-resources) <br>
 FAQ, resources for learning, tutorial lists.
 
-[Community]Community) <br>
+[Community](Community) <br>
 Forums and communication, community projects, artworks and initiatives, info about the SuperCollider project. 
