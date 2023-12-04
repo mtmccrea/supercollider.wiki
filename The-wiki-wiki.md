@@ -4,6 +4,8 @@ All the guidance here is considered a _recommendation_ unless stated otherwise.
 
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
 
+#### Table of contents
+
 - [Duplicate content](#duplicate-content)
 - [Tone and brevity](#tone-and-brevity)
 - [Capitalization in titles and section headers](#Capitalization-in-titles-and-section-headers)
@@ -96,7 +98,7 @@ Once the wiki grows longer than two or three screen heights, it is useful to lin
 ...
 So ends this section.
 
-[^Top](#table-of-contents)
+[^Top](#this-page-contains)
 
 
 # Next section
