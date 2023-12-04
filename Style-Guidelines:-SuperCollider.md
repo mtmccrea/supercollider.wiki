@@ -60,27 +60,27 @@ When a bug or feature is critical or hard to solve, it's OK to sometimes fix the
 
 ### End-of-file newline
 
-### *Rule:* Use exactly one newline at the end of a file.
+#### *Rule:* Use exactly one newline at the end of a file.
 
 Git considers a file without a terminating newline to be malformed, and will complain when you commit a change without one! You can set your editor to fix this behavior.
 
 ### Trailing whitespace
 
-### *Rule:* Don't end lines with whitespace characters.
+#### *Rule:* Don't end lines with whitespace characters.
 
 This keeps diffs clean as it prevents accidental whitespace from being committed. Other users whose editors automatically strip trailing whitespace will be forced to either redo your mistake or commit unnecessary changes. If your editor supports automatically removing trailing whitespace, consider turning that behavior on.
 
 ### Spaces in expressions and statements
 
-### *Rule:* Use spaces around binary operators
+#### *Rule:* Use spaces around binary operators
 
 Binary operators, including key binary operators, should have one space before and after.
 
-### *Rule:* Add spaces after commas.
+#### *Rule:* Add spaces after commas.
 
 Commas should have one space after, but not before.
 
-### *Rule:* Don't use spaces before semicolons.
+#### *Rule:* Don't use spaces before semicolons.
 
 Semicolons should immediately follow the end of the statement, with no additional space.
 
@@ -90,7 +90,7 @@ x = 3 + 5;  // correct
 
 ```
 
-### *Rule:* Add spaces within curly brackets `{}`, but not parentheses `()`, square brackets `[]`, or argument lists `||`.
+#### *Rule:* Add spaces within curly brackets `{}`, but not parentheses `()`, square brackets `[]`, or argument lists `||`.
 
 When written on a single line, there should be no spaces inside parentheses `()`, square brackets `[]`, or argument list pipes `||`. Curly braces `{}` delimit functions, and should have exactly one space after the opening brace and one space before the closing brace. This includes having a space between `{` and the `|` that begins an argument list.
 
@@ -114,12 +114,12 @@ This was discussed in [#2931](https://github.com/supercollider/supercollider/iss
 
 ### Indentation
 
-### *Rule:* use tabs for indentation.
+#### *Rule:* use tabs for indentation.
 
 The SuperCollider class library uses tabs for indentation.
 
 
-### *Rule:* Use K&R style for multi-line blocks
+#### *Rule:* Use K&R style for multi-line blocks
 
 For all three bracket types, use [K&R indent style](https://en.wikipedia.org/wiki/Indent_style#K.26R). The open brace comes at the end of the first line, rather than on a separate line.
 
@@ -142,7 +142,7 @@ x =
 
 ### Method calls
 
-### *Rule:* don't space around `.`
+#### *Rule:* don't space around `.`
 
 `.` may be used either inline or multiline. Inline, don't put any space around it.
 
@@ -171,7 +171,7 @@ Button()
 
 ### Parameter lists
 
-### *Rule:* Use pipes instead of the `arg` keyword to express parameter lists.
+#### *Rule:* Use pipes instead of the `arg` keyword to express parameter lists.
 
 The pipe-enclosed parameter list is used in most modern code, and mimics parameter lists in Smalltalk. Programmers coming from languages other than Smalltalk may also find that it appears closer to C-family function signature notation.
 
@@ -193,7 +193,7 @@ Note that with pipe notation, an initializer expression that is not a single lit
 This rule was discussed [here](https://github.com/supercollider/supercollider/issues/2913).
 
 
-### *Rule:* Place the parameter list on the same line as the opening curly bracket of a function or method.
+#### *Rule:* Place the parameter list on the same line as the opening curly bracket of a function or method.
 
 As explained in the previous rule, this is closer to conventional Smalltalk style and reads like a parameter list in C-family languages.
 
@@ -218,7 +218,7 @@ This rule was discussed [here](https://github.com/supercollider/supercollider/is
 
 ### Return statements
 
-### *Recommendation:* don't place a semicolon after the final statement of a method or function.
+#### *Recommendation:* don't place a semicolon after the final statement of a method or function.
 
 Expressions that are followed by a semicolon suggest that another expression follows. A function return value isn't followed by any other statement. In this way, omitting the optional semicolon after the final statement of a method or function can serve to indicate an intentional return value.
 
@@ -249,7 +249,7 @@ This rule was discussed [here](https://github.com/supercollider/supercollider/is
 
 ### Multi-line arrays
 
-### *Rule:* Place each element of a multi-line array on its own line.
+#### *Rule:* Place each element of a multi-line array on its own line.
 
 Each element should be on a separate line:
 
@@ -267,7 +267,7 @@ x = [
 
 ### Trailing closure syntax
 
-### *Recommendation:* Use trailing closure syntax whenever possible.
+#### *Recommendation:* Use trailing closure syntax whenever possible.
 
 Especially in control-flow methods like `do`, `if`, `for`, `case`, `switch`, and `while`:
 
@@ -280,11 +280,10 @@ if(c) { "true".postln } { "false".postln };
 
 ```
 
+# Other files
+
+These rules apply to source files in all other formats (CMake, Python, Bash, Batch, etc.), unless otherwise specified.
 
 ### Indentation
 
 Prefer 4-space indentation for new code.
-
-# Other files
-
-These rules apply to source files in all other formats (CMake, Python, Bash, Batch, etc.), unless otherwise specified.
