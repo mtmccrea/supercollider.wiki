@@ -6,6 +6,7 @@ All the guidance here is considered a _recommendation_ unless stated otherwise.
 
 #### Table of contents
 
+- [Making changes](#making-changes)
 - [Duplicate content](#duplicate-content)
 - [Tone and brevity](#tone-and-brevity)
 - [Capitalization in titles and section headers](#Capitalization-in-titles-and-section-headers)
