@@ -36,5 +36,3 @@ A directory of resources for contributing to the SuperCollider project.
 
 - [[UGen quality standards]]
 - [[The wiki wiki]]
-
-[^Top](table-of-contents)
