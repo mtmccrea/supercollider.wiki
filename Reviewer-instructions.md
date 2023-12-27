@@ -1,22 +1,24 @@
+<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
 ### Table of contents
-<!-- Generated with https://luciopaiva.com/markdown-toc/ -->
 
 - [The big picture](#the-big-picture)
 - [Prerequisites for Reviewers](#prerequisites-for-reviewers)
 - [Role of Reviewers](#role-of-reviewers)
 - [How to get started as a Reviewer](#how-to-get-started-as-a-reviewer)
 - [Instructions](#instructions)
-  - [Reviewer assignments](#reviewer-assignments)
-  - [Review actions: comments, changes, approvals](#review-actions-comments-changes-approvals)
-  - [Review checklist](#review-checklist)
-  - [Merging](#merging)
-  - [Labels and Milestones](#labels-and-milestones)
-  - [Projects: cherry-picking and backlog](#projects-cherry-picking-and-backlog)
+   * [Reviewer assignments](#reviewer-assignments)
+   * [Review actions: comments, changes, approvals](#review-actions-comments-changes-approvals)
+   * [Review checklist](#review-checklist)
+   * [Merging](#merging)
+   * [Labels and Milestones](#labels-and-milestones)
+   * [Projects: cherry-picking and backlog](#projects-cherry-picking-and-backlog)
 - [Guidelines](#guidelines)
-  - [Ask questions](#ask-questions)
-  - [It's OK to make mistakes](#its-ok-to-make-mistakes)
-  - [Assume good faith](#assume-good-faith)
-  - [Stay on topic](#stay-on-topic)
+   * [Ask questions](#ask-questions)
+   * [It's OK to make mistakes](#its-ok-to-make-mistakes)
+   * [Assume good faith](#assume-good-faith)
+   * [Stay on topic](#stay-on-topic)
+
+<!-- TOC end -->
 
 
 # The big picture
