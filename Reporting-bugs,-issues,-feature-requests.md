@@ -1,14 +1,13 @@
-[*Draft Note: this was taken and modified from the current wiki HOME page*]
-***
-
+<!-- TOC start (generated with https://derlin.github.io/bitdowntoc/) -->
 #### Table of contents
-<!-- Generated with https://luciopaiva.com/markdown-toc/ -->
 
 - [Issues](#issues)
-  - [Before creating an Issue](#before-creating-an-issue)
-  - [Creating an Issue](#creating-an-issue)
-  - [Feature requests](#feature-requests)
-  - [Tips for filing GitHub Issues](#tips-for-filing-github-issues)
+   * [Before creating an Issue](#before-creating-an-issue)
+   * [Creating an Issue](#creating-an-issue)
+- [Feature requests](#feature-requests)
+- [Tips for filing GitHub Issues](#tips-for-filing-github-issues)
+
+<!-- TOC end -->
 
 
 # Issues
@@ -35,18 +34,18 @@ The purpose of the Issue tracker is not just to report that there's a problem wi
 
 - If appropriate, provide a [Minimal reproducible code example](https://en.wikipedia.org/wiki/Minimal_reproducible_example), along with the resulting erroneous output.
 - When an issue involves crashing or the app is unresponsive, providing a crash report can give a helpful lead on the problem. See [Generating a crash report](https://github.com/supercollider/supercollider/wiki/Generating-crash-reports) for instructions for your platform.
-    - _**TODO:**_ add the syntax for a markdown dropdown element to use for embedding the crash report
+    - _TODO:_ add the syntax for a markdown dropdown element to use for embedding the crash report
 - One ticket, one Issue: if you have multiple issues to report, open separate tickets for each one.
 
 Note: Be sure to create your issue in the appropriate repository. For example, [sc3-plugins](https://github.com/supercollider/sc3-plugins) are maintained in their own repository separate from SuperCollider.
 
 
-## Feature requests
+# Feature requests
 
-_**TODO**_
+_TODO_
 
 
-## Tips for filing GitHub Issues
+# Tips for filing GitHub Issues
 
 [*Draft Note: was formerly “Above and beyond”, could be used for a more generic “GitHub tips” wiki*]
 
