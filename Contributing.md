@@ -3,7 +3,7 @@ A directory of resources for contributing to the SuperCollider project.
 
 ### Common references
 
-- [[Ways to contribute to SuperCollider]]
+- [[How to contribute to SuperCollider]]
 - [[Reporting bugs, issues, feature requests]]
 - [[Creating pull requests]]
   - [[Rebasing a PR]]
