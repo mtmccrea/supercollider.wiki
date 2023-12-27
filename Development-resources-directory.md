@@ -1,22 +1,5 @@
 A directory of development resources.
 
-<!-- TOC start 
-(generated with https://github.com/derlin/bitdowntoc) 
-Modified to use  <br> instead of bulleted list (for Directory pages only)
--->
-
-#### Table of contents 
-
-[Reviewing](#reviewing)  <br>
-[Releasing](#releasing)  <br>
-[Project structure, maintenance, planning](#project-structure-maintenance-planning)  <br>
-[Style guidelines](#style-guidelines)  <br>
-[Meetings](#meetings)  <br>
-[Miscellaneous dev notes](#miscellaneous-dev-notes)  <br>
-[Platforms](#platforms)  <br>
-
-<!-- TOC end -->
-
 
 ### Reviewing
 
