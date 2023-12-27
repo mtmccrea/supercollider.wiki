@@ -13,7 +13,7 @@ A directory of resources for contributing to the SuperCollider project.
 ### Workflow
     
 - [[[WIP] Contributing Help files, Tutorials, and other SCDocs]]
-- [[[WIP] Contributing FAQ]]
+- [[FAQ: Changes to SC]]
 - [[git workflow and guidelines]]  
 - [[git cheat sheet]]
 - [[Generating crash reports]]
