@@ -1,13 +1,19 @@
+<!-- TOC start (generated with https://derlin.github.io/bitdowntoc/) -->
 #### Table of contents
-<!-- Generated with https://luciopaiva.com/markdown-toc/ -->
 
 - [Release Cycle](#release-cycle)
-  - [Version branches](#version-branches)
-  - [Turnaround time](#turnaround-time)
+   * [Version branches](#version-branches)
+      + [`beta` release](#beta-release)
+      + [`main` Release](#main-release)
+      + [`patch` Releases](#patch-releases)
+   * [Turnaround time](#turnaround-time)
+      + [Merging PRs](#merging-prs)
+      + [Incrementing versions](#incrementing-versions)
 - [Release checklist](#release-checklist)
-  - [Writing changelogs](#writing-changelogs)
-  - [A note about `sc3-plugins`](#a-note-about-sc3-plugins)
+   * [Writing changelogs](#writing-changelogs)
+   * [A note about `sc3-plugins`](#a-note-about-sc3-plugins)
 
+<!-- TOC end -->
 
 # Release Cycle
 
