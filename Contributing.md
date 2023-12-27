@@ -1,20 +1,5 @@
 A directory of resources for contributing to the SuperCollider project.
 
-<!-- TOC start 
-Generated with https://github.com/derlin/bitdowntoc
-Modified to use line breaks <br> instead of bullets (Directory pages only)
--->
-
-#### Table of contents 
-
-[Common references](#common-references) <br>
-[Workflow](#workflow) <br>
-[Style guidelines](#style-guidelines) <br>
-[More](#more) <br>
-
-<!-- TOC end -->
-
-
 
 ### Common references
 
