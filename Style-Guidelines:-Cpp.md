@@ -8,17 +8,16 @@ Guidelines are also available for other parts of the project:
 
 
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
-
-#### Table of Contents
+#### Table of contents
 
 - [Style guidelines and `clang-format`](#style-guidelines-and-clang-format)
-  - [Naming](#naming)
-  - [Notes for UGen writers](#notes-for-ugen-writers)
-  - [Lambdas](#lambdas)
-  - [Indentation](#indentation)
-  - [Line breaking](#line-breaking)
-  - [Whitespace](#whitespace)
-  - [Disabling automatic formatting](#disabling-automatic-formatting)
+   * [Naming](#naming)
+   * [Notes for UGen writers](#notes-for-ugen-writers)
+   * [Lambdas](#lambdas)
+   * [Indentation](#indentation)
+   * [Line breaking](#line-breaking)
+   * [Whitespace](#whitespace)
+   * [Disabling automatic formatting](#disabling-automatic-formatting)
 
 <!-- TOC end -->
 
