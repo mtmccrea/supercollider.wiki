@@ -7,7 +7,7 @@ Guidelines are also available for other parts of the project:
 [[Style guidelines: Cpp]], [[Style guidelines: SCDocs]], [[The wiki wiki]], [[GitHub issue and PR formatting tips]]
 
 
-<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
+<!-- TOC start (generated with https://derlin.github.io/bitdowntoc/) -->
 
 #### Table of Contents
 
