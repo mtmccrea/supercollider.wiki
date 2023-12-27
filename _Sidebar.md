@@ -3,7 +3,7 @@
 
 ## Wiki directories
 
-[Contributing](Contributing (Directory)) <br>
+[Contributing](Contributing-(Directory)) <br>
 Contributing to the project, filing bugs, creating pull requests, style guidelines.
 
 [Development resources](Development-resources) <br>
