@@ -1,5 +1,5 @@
 #### Table of contents
-<!-- Generated with https://luciopaiva.com/markdown-toc/ -->
+<!-- TOC start (generated with https://derlin.github.io/bitdowntoc/) -->
 
 - [At-a-glance PR checklist](#at-a-glance-pr-checklist)
 - [Before making changes](#before-making-changes)
@@ -12,9 +12,12 @@
 - [Merge conflicts and rebasing](#merge-conflicts-and-rebasing)
 - [How a PR moves from `develop` to release `3.x.x`](#how-a-pr-moves-from-develop-to-release-3xx)
 - [How your PR fits into the release cycle](#how-your-pr-fits-into-the-release-cycle)
+  - [Milestone tags](#milestone-tags)
+  - [Turnaround time](#turnaround-time)
 - [Additional resources](#additional-resources)
 - [A note about `sc3-plugins`](#a-note-about-sc3-plugins)
 
+<!-- TOC end -->
 
 ## At-a-glance PR checklist
 
