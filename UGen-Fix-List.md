@@ -88,29 +88,29 @@ LFSaw   | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pu
 LFCub   | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
 LFTri   | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
 LFGauss | ✓ | na |  
-VarSaw  | ✓ |   |  
-SyncSaw | ✓ |   |  
-T2K     | ✓ |   |  
-T2A     | ✓ |   |  
+VarSaw  | ✓ | ✓ | [#6172](https://github.com/supercollider/supercollider/pull/6172)
+SyncSaw | ✓ | docs | [#6172](https://github.com/supercollider/supercollider/pull/6172)
+T2K     | ✓ | docs | [#6172](https://github.com/supercollider/supercollider/pull/6172)
+T2A     | ✓ | ✓ | [#6172](https://github.com/supercollider/supercollider/pull/6172)
 Impulse | ✓ | ✓ | [#4150](https://github.com/supercollider/supercollider/pull/4150)
 Line    | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
 XLine   | ✓ | ✓ | [#6035](https://github.com/supercollider/supercollider/pull/6035)
 Cutoff  | ✓ |   |  
-LinExp  | ✓ |   |  
-Clip    | ✓ |   |  
-Wrap    | ✓ |   |  
-Fold    | ✓ |   |  
-Unwrap  | ✓ |   |  
-ModDif  | ✓ |   |  
+LinExp  | ✓ | cleanup | [#6172](https://github.com/supercollider/supercollider/pull/6172)
+Clip    | ✓ | na |  
+Wrap    | ✓ | cleanup | [#6172](https://github.com/supercollider/supercollider/pull/6172)
+Fold    | ✓ | na |  
+Unwrap  | ✓ | cleanup | [#6172](https://github.com/supercollider/supercollider/pull/6172)
+ModDif  | ✓ | na |  
 AmpComp | ✓ |   |  
 AmpCompA | ✓ |   |  
-InRect  | ✓ |   |  
-InRange | ✓ |   |  
-Trapezoid | ✓ |   |  
-A2K     | ✓ |   |  
+InRect  | ✓ | ✓ | [#6172](https://github.com/supercollider/supercollider/pull/6172)
+InRange | ✓ | docs | [#6172](https://github.com/supercollider/supercollider/pull/6172)
+Trapezoid | ✓ | cleanup | [#6172](https://github.com/supercollider/supercollider/pull/6172)
+A2K     | ✓ | na |  
 EnvGen  | ✓ |   |  
 IEnvGen | ✓ |   |  
-DC      | ✓ |   |  
+DC      | ✓ | na |  
 
 [^ back to the top](#table-of-contents)
 
