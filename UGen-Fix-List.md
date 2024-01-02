@@ -106,11 +106,11 @@ InRange | ✓ | docs | [#6172](https://github.com/supercollider/supercollider/pu
 Trapezoid | ✓ | cleanup | [#6172](https://github.com/supercollider/supercollider/pull/6172)
 A2K     | ✓ | na | na
 DC      | ✓ | na | na
-EnvGen  | ✓ |   | 
-IEnvGen | ✓ |   | 
-AmpComp | ✓ |   | 
-AmpCompA | ✓ |   | 
-Cutoff  | ✓ |   | 
+EnvGen  | ✓ | ✓ | [#6175](https://github.com/supercollider/supercollider/pull/6175) 
+IEnvGen | ✓ | ✓ | [#6175](https://github.com/supercollider/supercollider/pull/6175)
+AmpComp | ✓ | ✓ | [#6172](https://github.com/supercollider/supercollider/pull/6172)
+AmpCompA | ✓ | docs | [#6172](https://github.com/supercollider/supercollider/pull/6172)
+Cutoff  | ✓ | cleanup | [#6172](https://github.com/supercollider/supercollider/pull/6172)
 
 [^ back to the top](#table-of-contents)
 
