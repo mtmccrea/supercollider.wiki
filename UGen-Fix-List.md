@@ -132,15 +132,15 @@ OneZero | ✓ |   |  
 TwoPole | ✓ |   |  
 TwoZero | ✓ |   |  
 Integrator | ✓ | ✓ | [#5352](https://github.com/supercollider/supercollider/pull/5352)
-Decay | ✓ |   |  
-Decay2 | ✓ |   |  
+Decay | ✓ | ✓ | [#6194](https://github.com/supercollider/supercollider/pull/6194)
+Decay2 | ✓ | ✓ | [#6194](https://github.com/supercollider/supercollider/pull/6194)
 LeakDC | ✓ |   |  
 APF | ✓ |   |  
 LPZ1 | ✓ |   |  
 HPZ1 | ✓ |   |  
 Slope | ✓ |   |  
-Delay1 | ✓ | ✓ |  [#6110](https://github.com/supercollider/supercollider/pull/6110)
-Delay2 | ✓ | ✓ |  [#6110](https://github.com/supercollider/supercollider/pull/6110)
+Delay1 | ✓ | ✓ | [#6110](https://github.com/supercollider/supercollider/pull/6110)
+Delay2 | ✓ | ✓ | [#6110](https://github.com/supercollider/supercollider/pull/6110)
 LPZ2 | ✓ |   |  
 HPZ2 |   |   |  
 BPZ2 |   |   |  
