@@ -34,28 +34,36 @@ Here’s an overview of what’s going to happen in this tutorial. You’re goin
 
         <img width="800" alt="Screenshot 2024-04-16 at 21 29 10" src="https://github.com/mtmccrea/supercollider/assets/923342/3f1f4677-cb9d-4b4e-bc62-bcb6bb9eb540">
 
-        When prompted to create a fork, choose an owner (in case you have multiple options), and feel free to just leave all the rest of the defaults, click **Create Fork**, and move to the next step.
+        When prompted to create a fork, choose an owner (in case you have multiple options), and feel free to just leave all the rest of the defaults.
+
+<p align="center">
+<img align="center" width="800" alt="Screenshot 2024-04-16 at 21 36 55" src="https://github.com/mtmccrea/supercollider/assets/923342/afd7bb57-3fc7-4c57-955f-9f0508dfd4ee">
+</p>
 
 <details>
-<summary> &emsp; More details and options</summary>
-<br>
+<summary> &emsp; &emsp; More options and details</summary>
+<br><br>
 &emsp; &emsp; You could give your fork of SC a unique name, which can be helpful to easily spot *your* version at-a-glance in the future. For example, if Aphex Twin were forking SC, they may call their copy <i>supercollider-at</i>.
-<p> &emsp; &emsp; Another option, indicated by the bottom check box, is to copy only the `develop` branch. Deselecting this will copy *all* branches from the upstream repository (there are many).</p>
-<p></p>
-<p> &emsp; &emsp; How do I know if I need more than the `develop` branch? </p>
-<p></p>
-<p> &emsp; &emsp; Any future changes you make will be on a new branch that you create in your fork (copy) of SC. That new branch will (nearly) always stem from, and be submitted back to, the `develop` branch. So it’s ok to just copy  the `develop` branch for now. You can always get the other branches later. </p>
-<p></p>
-<p>&emsp; &emsp; But if you expect to get more involved with SC than making just a couple of changes from time to time, it will make sense to deselect this checkbox and get all the branches. E.g. for longer-term projects it can be useful to compare your changes to other branches, namely `main`, which reflects the current SuperCollider release in circulation. </p>
+<br><br>
+&emsp; &emsp; Another option, indicated by the bottom check box, is to copy only the `develop` branch. Deselecting this will copy *all* branches from the upstream repository (there are many).
+<br><br>
+&emsp; &emsp; How do I know if I need more than the `develop` branch?
+<br><br>
+&emsp; &emsp; Any future changes you make will be on a new branch that you create in your fork (copy) of SC. That new branch will (nearly) always stem from, and be submitted back to, the `develop` branch. So it’s ok to just copy  the `develop` branch for now. You can always get the other branches later.
+<br><br>
+&emsp; &emsp; But if you expect to get more involved with SC than making just a couple of changes from time to time, it will make sense to deselect this checkbox and get all the branches. E.g. for longer-term projects it can be useful to compare your changes to other branches, namely `main`, which reflects the current SuperCollider release in circulation.
+<br><br>
 </details>
 
-<img width="800" alt="Screenshot 2024-04-16 at 21 36 55" src="https://github.com/mtmccrea/supercollider/assets/923342/088d1eac-7e00-47cb-b821-22522700125a">
+Click **Create Fork**.
 
-After creating your fork of supercollider, you’ll be taken to your origin repository on your GitHub account. Note the url: https://github.com/yourGitHubUsername/supercollider.
+After creating your fork of supercollider, you’ll be taken to your origin repository on your GitHub account. Note the url: github.com/`yourGitHubUsername`/supercollider.
 
-    <img width="800" alt="Screenshot 2024-04-16 at 22 02 49" src="https://github.com/mtmccrea/supercollider/assets/923342/b65321e4-b041-43b2-b475-721d0bd14788">
+<p align="center">
+<img align="center" width="800" alt="Screenshot 2024-04-16 at 22 02 49" src="https://github.com/mtmccrea/supercollider/assets/923342/b65321e4-b041-43b2-b475-721d0bd14788">
+</p>
 
-    Congratulations, you have your very own SuperCollider 😊
+Congratulations, you have your very own SuperCollider 😊
 
 
 ## Get your *local* copy of SC to edit
