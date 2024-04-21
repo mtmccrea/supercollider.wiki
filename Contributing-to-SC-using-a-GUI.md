@@ -264,7 +264,7 @@ This is useful, for example, if you want to abandon new work that went in the wr
 
 For these reasons, you’ll want to make commits in small “work units” which are fully functional, so that if you return to any point in the history everything still works (i.e. don’t commit non-working changes). 
 
-Give each commit a descriptive title and a description if necessary. We use a specific [[commit message format](https://github.com/supercollider/supercollider/wiki/Creating-pull-requests#git-commit-message-format)](https://github.com/supercollider/supercollider/wiki/Creating-pull-requests#git-commit-message-format) to help reviewers quickly assess the changes you’ve made. Namely: `component: sub-component: short description of changes`. 
+Give each commit a descriptive title and a description if necessary. We use a specific [commit message format](https://github.com/supercollider/supercollider/wiki/Creating-pull-requests#git-commit-message-format) to help reviewers quickly assess the changes you’ve made. Namely: `component: sub-component: short description of changes`. 
 
 The commit message should be very concise. If you want to elaborate, provide rationale, references other Issues, Discussions, or Pull Requests, you can add that to the Description field.
 
