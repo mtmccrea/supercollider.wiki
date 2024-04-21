@@ -1,6 +1,4 @@
-Have an idea of something you’d like to contribute to SC, but don’t know how to use git? Have you been looking at the same typo in a Help file for years and want to fix it once and for all?
-
-This tutorial will walk you through the steps of cloning the SC source code, making a change to it, and submitting that change as a Pull Request for review for inclusion in your favorite music making application, SuperCollider.
+Have an idea of something you’d like to contribute to SC, but don’t know how to use git? This tutorial will walk you through the steps of cloning the SC source code, making a change to it, and submitting that change as a Pull Request for review for inclusion in your favorite music making application, SuperCollider.
 
 We’ll use GitHub Desktop so you won’t need to use git directly, or the command line, at all. But you’ll learn the basic git workflow which might be helpful for learning git later.
 
