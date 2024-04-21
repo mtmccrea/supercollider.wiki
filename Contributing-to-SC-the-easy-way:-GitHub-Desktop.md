@@ -177,7 +177,7 @@ In this example, we’ll update the `Buffer:*sendCollection` method example to u
 
 A couple things stand out: 
 
-- the `action` arguments to both `sendCollection` and `get` methods are mixing styles—one uses the `arg` keyword to specify the function argument `buf`, while the argument `msg` is specified uses pipes. We want to use the 
+- the `action` function arguments to both `*sendCollection` and `-get` methods are mixing styles—one uses the `arg` keyword to specify the function argument `buf`, while the argument `msg` is specified using pipes. We want to use the 
 [correct style](https://github.com/supercollider/supercollider/wiki/Style-Guidelines%3A-SuperCollider#rule-use-pipes-instead-of-the-arg-keyword-to-express-parameter-lists) of pipes.
 - We’ll also want to add 
 [spaces inside any curly brackets](https://github.com/supercollider/supercollider/wiki/Style-Guidelines%3A-SuperCollider#rule-add-spaces-within-curly-brackets--but-not-parentheses--square-brackets--or-argument-lists-), 
@@ -225,7 +225,7 @@ Soooooo much better! 🤩
 
 Note: you can view the original help file that you’re replacing by resetting the `SCDoc` source directory back to the one bundled with the SuperCollider app:
 
-```jsx
+```supercollider
 SCDoc.helpSourceDir_(~defaultHelpDir)
 SCDoc.indexAllDocuments(clearCache: true) 
 ```
@@ -237,3 +237,194 @@ SCDoc.indexAllDocuments(clearCache: true)
     This is a good time to look closely at the diff to make sure all of your changes are there, and that you didn’t change anything you didn’t intend to.
     
     If you need to make any further changes, return to SC, make those changes, and *importantly*: test the changes again. Once your satisfied with your work, you’re ready to save them in your repo’s history by “committing” them.
+
+
+# Saving your changes locally and remotely
+
+You can see that this change is listed in the **Changes** tab (upper left), meaning the change is “staged” locally (saved on your local machine), but is not yet *in your repo’s history*. The changes need to be “committed” (saved) to the repo’s history.
+
+### Commit your changes
+
+Committing creates a kind of milestone in the history of your work (and in fact the history of the whole SuperCollider project), and serves two purposes:
+
+1. You can roll back to this milestone in the future, either temporarily or permanently. 
+This is useful, for example, if you want to abandon new work that went in the wrong direction, or you want to retrace your work to find out where an unexpected bug was introduced.
+2. It allows yourself and others to look back over the history of the changes to comprehend at a glance what has been changed. (Especially useful if you return to this work far into the future.)
+
+For these reasons, you’ll want to make commits in small “work units” which are fully functional, so that if you return to any point in the history everything still works (i.e. don’t commit non-working changes). 
+
+Give each commit a descriptive title and a description if necessary. We use a specific [[commit message format](https://github.com/supercollider/supercollider/wiki/Creating-pull-requests#git-commit-message-format)](https://github.com/supercollider/supercollider/wiki/Creating-pull-requests#git-commit-message-format) to help reviewers quickly assess the changes you’ve made. Namely: `component: sub-component: short description of changes`. 
+
+The commit message should be very concise. If you want to elaborate, provide rationale, references other Issues, Discussions, or Pull Requests, you can add that to the Description field.
+
+Here’s what it looks like in this example: `docs: Buffer: update style in sendCollection example`:
+
+<img width="1156" alt="Screenshot 2024-04-17 at 20 42 49" src="https://github.com/mtmccrea/supercollider/assets/923342/cd24d69b-7a40-4097-9732-511e4d70a8cf">
+
+Now click the **Commit to topic/…** button.
+
+The diff disappears and you see the status “No local changes”. This means your code has all been saved into the repo’s history!
+
+### Push your changes
+
+Click on the **History** tab in the upper left and you’ll now see the change you made at the top of the long list of all other changes in SuperCollider’s history (from the `develop` branch, from which you created your feature branch). 
+
+Notice there’s an arrow next to your commit, meaning that it doesn’t yet exist in your remote *origin* repo on GitHub.
+
+<img width="1156" alt="Screenshot 2024-04-17 at 20 51 46" src="https://github.com/mtmccrea/supercollider/assets/923342/b07427f9-c410-4cd4-bcfd-43330e160553">
+
+To “push” (upload) it there, click **Publish Branch** in the top right.
+
+This pushes your local feature branch, with the commit stored on it, to the *origin* repo on GitHub. ☁️
+
+You can confirm this by going to you forked repo on GitHub. You’ll see a banner there indicating that you’ve updated the repo, and you’ll notice your commit message listed as the most recent commit:
+
+<img width="1276" alt="Screenshot 2024-04-17 at 21 06 37" src="https://github.com/mtmccrea/supercollider/assets/923342/157d10e8-19f9-4bcf-805d-65f9bc48fe1f">
+
+
+## Making more changes
+
+Not done yet? 
+
+Let’s say that while you were making your changes to the help file, you noticed a couple other changes you’d like to make, which are related to the change you just made (this is important: all Pull Requests should have commits representing changes related *only the the feature / topic being proposed*).
+In this case, say you noticed the example in the `Buffer:*loadCollection` method documentation also needed some style updates. Let’s fix those too…
+
+1. Make the changes to *Buffer.schelp.*
+2. Reload the Help Browser window (button on the top right).
+3. Test the example code that you changed to make sure it still works.
+
+Head back over to GitHub Desktop. Your changes will show up again in the **Changes** tab.
+
+Review the diff to confirm your changes are all intended and complete.
+
+Add your commit message.
+
+<img width="1178" alt="Screenshot 2024-04-17 at 21 20 15" src="https://github.com/mtmccrea/supercollider/assets/923342/416e333b-e11c-46d4-8f73-151155b7b325">
+
+Click **Commit.**
+
+In the **History** tab, you’ll now see your *two* commits listed. The most recent commit again has an arrow next to it indicating it needs to be pushed to your remote *origin* repo, which you can do by clicking **Push origin** at the top right (where it previously said **Publish Branch**).
+
+Great! You can call your changes done and skip to [[Submitting your changes in a Pull Request](https://www.notion.so/Submitting-your-changes-in-a-Pull-Request-cc8474eb1e5b4e93afc8b398474b9e48?pvs=21)](https://www.notion.so/Submitting-your-changes-in-a-Pull-Request-cc8474eb1e5b4e93afc8b398474b9e48?pvs=21).
+
+Or … you can consider a couple more tips. Before you push your changes, perhaps you’re thinking that these changes are very similar and may not need to be considered *separate* changes, they could just be one change…
+
+### A more advanced tip: squashing commits
+
+You can compress multiple changes into one, by *squashing* the commits (merging them into one). To do this, shift-click to select both commits in the **History** list, then right-click to select **Squash 2 Commits…**
+
+<img width="915" alt="Screenshot 2024-04-17 at 21 26 05" src="https://github.com/mtmccrea/supercollider/assets/923342/7a3bcfc0-4a18-4878-86cf-c949419b180c">
+
+You’ll then be presented with a dialog to update the new *single* commit message and description that will replace the previous two. It auto-populates with the most recent commit message by default, and any other messages from commits being squashed into the **Description** field. In our case, a single message without a **Description** will be enough:
+
+<img width="482" alt="Screenshot 2024-04-17 at 21 31 13" src="https://github.com/mtmccrea/supercollider/assets/923342/a3d519a1-5022-4a53-8be3-859d1df95c78">
+
+You’ll be asked whether your sure you want to squash… it’s worth considering because you can’t undo this!
+
+### Force-pushing after changing branch history
+
+You’ll now this this single squashed commit in the history, with the arrow next to it indicating it hasn’t yet been pushed to your remote *origin* repo. Note that the **Push origin** button now says **Force push origin.** This is because your first commit was pushed to the remote repo, but now you’ve overwritten that commit in your *local* repo by squashing it with your second commit. This created a new commit that replaces both previous commits. As the name implies, *force pushing* it will force your remote repo to be in sync with your local repo by overwriting your first commit there with this new one (which contains both of your changes).
+
+You can also *Force push* from the menu bar: **Repository → Force push…**
+
+- A note of caution about force pushing
+    
+    *CAUTION*: In general, you only want to *force* push to your remote repo *if you’re the only one making changes to your branch*. If you were collaborating with someone else to make changes on a shared branch, they would be making updates to the remote repo as well. You would both periodically pull each others changes into your local copy to build on top of. This requires that you have an *exact* shared history. Because *force* pushing overwrites that shared history, your collaborator may have pulled your previous commits to build on, but you then overwrote them so you both have divergent histories!
+    
+
+Note: Because *force push* performs a rewriting operation to your changed files under the hood, you may be prompted by your IDE that the file you were editing has been changed externally. That’s ok. In the case of the SC IDE, just click “Reload” when prompted.
+
+### More advanced tips: amending, undoing, reordering, or returning to previous commits
+
+Just as you can select commits in the **History** list to squash them, GitHub Desktop lets you make other changes to your commit history. For example:
+
+- **Undo the most recent commit.** You can right-click the most recent commit to *undo* it. This reverses the operation of pushing the **Commit** button, effectively removing the change from the history list, but your changes and commit message will still be there, staged and ready to commit again after you make your update to it.
+- **Amend the most recent commit.** You can right-click the most recent commit to *amend* it. This leaves the code changes in the history, but allows you to modify the Message and Description attached to it.
+- **Reorder commits.** Drag commits around in your **History** list to *reorder* them. Be careful… if changes in a commit rely on previous commits, reordering them require you to manually resolve the differences between them which can get messy (you’ll learn this eventually 😉)
+- **Checkout a previous commit.** You can right-click any commit to *check it out*. Doing this rewinds the state of your repo to that point in history, removing all changes, any new files, etc. that were added after that commit. This change is actually happening to the files on your computer. But don’t worry, the history that follows that commit is still intact and can be replayed you bring you back up to the most recent commit.
+    - Note: After checking out a past commit, the GitHub interface may look confusing—it appears commits after the one you checked out have *disappeared*. But notice that the **Branch** dropdown menu indicates that you’re in a *Detached HEAD* state. This just means you’re floating in the history of your repo, and reminds you not to be making any changes to files while your in this state (the proper way to make changes at some point in the history is to create a new branch for that).
+    
+    To *return* to the state of the most up-to-date commit on your branch, just select your branch from the **Branch** dropdown menu (the one that currently says *Detached HEAD*).
+
+
+# Submitting your changes in a Pull Request
+
+## Make sure your branch is up to date
+
+You’ll be submitting your feature branch changes to be added to the *upstream* `develop` branch. This means they need to have a shared history in order for your changes to be added onto the “tail end” of the *upstream* repo’s history. If some time has passed while making your changes (it’s not uncommon for changes to take days, weeks, months…), you’ll want to update your *local* repo and feature branch to be sure it includes any changes that have been made *upstream* to the `develop` branch while you’ve been working on your feature branch.
+
+GitHub Desktop makes this easy with one step:
+
+1. Menu → **Branch** → **Update from upstream/develop**
+
+<img width="361" alt="Screenshot 2024-04-20 at 14 10 48" src="https://github.com/mtmccrea/supercollider/assets/923342/a82988ec-ae8d-4782-8749-220bcaeb7a5c">    
+    
+    - More background
+        
+        This is performing an operation under the hood called *rebasing,* in which any new upstream commits are *pulled* from *upstream/develop*, and your branch changes are “replayed” again from the up-to-date `develop` branch (the new “base” to your branch is the updated last commit in the `develop` branch). GitHub Desktop can do this in one step because it knows your branch is based on the `develop` branch.
+        
+        Note: this doesn’t affect your *local* `develop` branch, so if you wanted to update that branch with the latest upstream changes, you would just switch to (checkout) that branch and pull from *upstream* `develop`. 
+        
+    
+    As long as there have been no *upstream* changes to the same parts of files you’ve changed, this should resolve without issues. Otherwise, you may encounter a “merge conflict”, in which case you’ll need to resolve how these differences will be merged together in a code editor. (We won’t cover that here.)
+    
+Now you’re ready to submit your Pull Request.
+
+
+## Submit your pull request
+
+### Create the Pull Request
+
+You’ll be submitting your feature branch changes to be added to the public *upstream* `develop` branch. GitHub Desktop knows this so it will automatically take you to GitHub to do this when you select **Branch** → **Create Pull Request**
+
+<img width="401" alt="Screenshot 2024-04-20 at 14 26 31" src="https://github.com/mtmccrea/supercollider/assets/923342/e1a449f1-0898-4971-a585-fab2778a5c45">
+
+You can also create a Pull Request from the GitHub page of your `supercollider` fork by viewing your feature branch, and a banner will show at the top of the page giving you the option to create a Pull Request.
+
+<img width="944" alt="Screenshot 2024-04-21 at 13 32 30" src="https://github.com/mtmccrea/supercollider/assets/923342/9b789630-0164-4ca4-b367-01a583fddf40">
+
+
+### The Pull Request template
+
+On GitHub, the Pull Request is initiated with the PR template:
+
+<img width="1182" alt="Screenshot 2024-04-20 at 14 28 01" src="https://github.com/mtmccrea/supercollider/assets/923342/fa933a9c-8f77-413a-80ef-fb6fac377659">
+
+First, confirm some details:
+
+- [ ]  The branches being merged are: 
+your feature branch `topic/docs-buffer-example-style-update` from your origin repo `yourname/supercollider` 
+into the  `base:develop` branch of the *upstream* repo `supercollider/supercollider`.
+- [ ]  The status reads: ✓ **Able to merge.**
+
+Continue filling in the information about the changes introduced by your feature branch:
+
+- [ ]  **Add a title**. It defaults to your most recent commit message, but update it to be a complete, concise phrase of what your change is.
+- [ ]  Fill out *all of* the **description template**.
+    - Provide as much detail as possible as to why your changes were needed and why you chose this particular solution/implementation. It’s important not to skip any fields.
+    - If the work is ready to be reviewed by others, all check boxes should be filled with an ‘x’ To-do list**.** In particular, if you check the **Ready for review** box, it’s important that the work is ready to be discussed towards a merge.
+        - Don’t check this box if you still plan on pushing new work to this branch (this updates the PR automatically)—you may just be pushing your work here for discussion with a working group, with curious onlookers, or if you have specific implementation questions you’d like to discuss with others.
+
+From here, the Review process may begin. You can read more about that process here.
+
+## The Review process
+
+Reviewers look at Pull Requests on a regular basis, and sometimes in a public meeting in the case of larger PRs. The meeting times are announced on the [[scsynth forum](https://scsynth.org/t/dev-meetings-schedule/250?u=mike)](https://scsynth.org/t/dev-meetings-schedule/250?u=mike) and on Slack.
+
+You can expect feedback and requests for changes, even for seemingly minor changes. There are community members with years of experience across the SC code base and user experience, they may offer perspective you hadn’t considered while making changes in the context of your situation. 
+
+Even documentation changes may receive requests for grammar, punctuation, rewording, or content and structural revisions. This due diligence really helps the overall quality and consistency of the project. Please remain open and responsive, the goal of everyone involved is to have your changes introduced to SC.
+
+Changes should to be made in a timely manner—momentum is important for seeing the process through, and it’s important to respect everyone’s time, effort and attention. Pull requests may be closed if they aren't showing any activity.
+
+Be aware that reviews can be backlogged for long periods of time, activity can increase and diminish throughout the year. This doesn’t reflect the perceived importance of your contribution, just the constrained resources of this volunteer-based project.
+
+# Other types of changes, workflows, and resources
+
+How your changes [[move through develop to an eventual release](https://github.com/supercollider/supercollider/wiki/Creating-pull-requests#how-a-pr-moves-from-develop-to-release-3xx)](https://github.com/supercollider/supercollider/wiki/Creating-pull-requests#how-a-pr-moves-from-develop-to-release-3xx).
+
+You may find it useful to know what [[Reviewer Instructions](https://github.com/supercollider/supercollider/wiki/Reviewer-instructions)](https://github.com/supercollider/supercollider/wiki/Reviewer-instructions) are advised for reviewers.
+
+It’s appreciated if you consider making reviews yourself to give back to contribute to the forward movement of the project! It’s ok to start small by first just contributing to discussions about open PRs and Issues, and eventually start reviewing “easier” changes, like documentation fixes.
+
+More info here *TBD…*
