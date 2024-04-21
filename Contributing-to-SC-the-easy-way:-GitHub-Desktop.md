@@ -32,25 +32,31 @@ Here’s an overview of what’s going to happen in this tutorial. You’re goin
     1. You’ll create a *fork*, or copy, of the repository to store in your own GitHub account. The public SC repo is the *upstream* repo. Your fork will be your *origin* repo.
     Click the **Fork** button at the top right…
 
-<img width="800" alt="Screenshot 2024-04-16 at 21 29 10" src="https://github.com/mtmccrea/supercollider/assets/923342/3f1f4677-cb9d-4b4e-bc62-bcb6bb9eb540">
+        <img width="800" alt="Screenshot 2024-04-16 at 21 29 10" src="https://github.com/mtmccrea/supercollider/assets/923342/3f1f4677-cb9d-4b4e-bc62-bcb6bb9eb540">
 
-When prompted to create a fork, choose an owner (in case you have multiple options), and feel free to just leave all the rest of the defaults, click **Create Fork**, and move to the next step.
+        When prompted to create a fork, choose an owner (in case you have multiple options), and feel free to just leave all the rest of the defaults, click **Create Fork**, and move to the next step.
 
-- More details and options
-    - You could give your fork of SC a unique name, which can be helpful to easily spot *your* version at-a-glance in the future. For example, if Aphex Twin were forking SC, they may call their copy *supercollider-at.*
-    - Another option, indicated by the bottom check box, is to copy only the `develop` branch. Deselecting this will copy *all* branches from the upstream repository (there are many).
-        
-        How do I know if I need more than the `develop` branch? 
-        
-        Any future changes you make will be on a new branch that you create in your fork (copy) of SC. That new branch will (nearly) always stem from, and be submitted back to, the `develop` branch. So it’s ok to just copy  the `develop` branch for now. You can always get the other branches later. 
-        But if you expect to get more involved with SC than making just a couple of changes from time to time, it will make sense to deselect this checkbox and get all the branches. E.g. for longer-term projects it can be useful to compare your changes to other branches, namely `main`, which reflects the current SuperCollider release in circulation.
+<details>
+<summary> &emsp; More details and options</summary>
+<br>
+&emsp; &emsp; You could give your fork of SC a unique name, which can be helpful to easily spot *your* version at-a-glance in the future. For example, if Aphex Twin were forking SC, they may call their copy <i>supercollider-at</i>.
+<p> &emsp; &emsp; Another option, indicated by the bottom check box, is to copy only the `develop` branch. Deselecting this will copy *all* branches from the upstream repository (there are many).</p>
+<p></p>
+<p> &emsp; &emsp; How do I know if I need more than the `develop` branch? </p>
+<p></p>
+<p> &emsp; &emsp; Any future changes you make will be on a new branch that you create in your fork (copy) of SC. That new branch will (nearly) always stem from, and be submitted back to, the `develop` branch. So it’s ok to just copy  the `develop` branch for now. You can always get the other branches later. </p>
+<p></p>
+<p>&emsp; &emsp; But if you expect to get more involved with SC than making just a couple of changes from time to time, it will make sense to deselect this checkbox and get all the branches. E.g. for longer-term projects it can be useful to compare your changes to other branches, namely `main`, which reflects the current SuperCollider release in circulation. </p>
+</details>
 
 <img width="800" alt="Screenshot 2024-04-16 at 21 36 55" src="https://github.com/mtmccrea/supercollider/assets/923342/088d1eac-7e00-47cb-b821-22522700125a">
 
 After creating your fork of supercollider, you’ll be taken to your origin repository on your GitHub account. Note the url: https://github.com/yourGitHubUsername/supercollider.
-Congratulations, you have your very own SuperCollider 😊
 
-<img width="800" alt="Screenshot 2024-04-16 at 22 02 49" src="https://github.com/mtmccrea/supercollider/assets/923342/b65321e4-b041-43b2-b475-721d0bd14788">
+    <img width="800" alt="Screenshot 2024-04-16 at 22 02 49" src="https://github.com/mtmccrea/supercollider/assets/923342/b65321e4-b041-43b2-b475-721d0bd14788">
+
+    Congratulations, you have your very own SuperCollider 😊
+
 
 ## Get your *local* copy of SC to edit
 
@@ -65,7 +71,7 @@ Your fork of SC is stored in your GitHub account. To make changes to the code yo
         
         This will take you to GitHub Desktop and prompt you to clone the repository. 
         
-2. Clode (download) it from within the GitHub Desktop app. 
+2. Clone (download) it from within the GitHub Desktop app. 
 In the app, click **File → Clone Repository…** You’ll be prompted with the dialogue to choose a repository to clone…
 
 Finally, choose a **Local Path** **where you’d like to store the *local* copy of the repository. 
@@ -128,7 +134,7 @@ Open SuperCollider…
 1. Let’s set the `helpSourceDir` to point to our repo’s *HelpSource* directory:
 Enter the path to the /*HelpSource* directory in your local repo and run the following lines:
     
-    ```jsx
+    ```supercollider
     ~defaultHelpDir = SCDoc.helpSourceDir; // store the current (default) help dir
     SCDoc.helpSourceDir_("/Path/to/my/supercollider/HelpSource");
     SCDoc.indexAllDocuments(clearCache: true); // force update from source file
@@ -141,8 +147,7 @@ Enter the path to the /*HelpSource* directory in your local repo and run the fol
 2. Open the Help Browser. At the bottom of any SC documentation page, you will see a footer indicating the source file used to render that page. It should show a path to a file in your repository.
     
     If not, it may be the case that if you already had the Help Browser open when running the above code, the page hasn’t actually been re-rendered. To do this, click the **Reload** (circular blue arrows) at the top right of the Help Browser, next to the text search field.
-    
-    
+
 <img width="625" alt="Screenshot 2024-04-17 at 0 39 48" src="https://github.com/mtmccrea/supercollider/assets/923342/5a4d76c1-2788-4461-bcce-2103207e74bb">
     
     This should refresh the page to reflect the correct new source file in the footer.
@@ -150,10 +155,10 @@ Enter the path to the /*HelpSource* directory in your local repo and run the fol
     
     Note: if there were any problems opening the Help system after running the above code, it may be the path to the *HelpSource* directory was not correct. You can try resetting the source directory back to the default with
     
-    ```jsx
-    SCDoc.helpSourceDir_(~defaultHelpDir);
-    SCDoc.indexAllDocuments(clearCache: true);
-    ```
+```supercollider
+SCDoc.helpSourceDir_(~defaultHelpDir);
+SCDoc.indexAllDocuments(clearCache: true);
+```
     
     and Reload. If it’s still broken/stuck you can hard-reset back to the default Help system from the Menu with **Language → Reboot Interpreter** and try again.
 
@@ -305,7 +310,7 @@ Click **Commit.**
 
 In the **History** tab, you’ll now see your *two* commits listed. The most recent commit again has an arrow next to it indicating it needs to be pushed to your remote *origin* repo, which you can do by clicking **Push origin** at the top right (where it previously said **Publish Branch**).
 
-Great! You can call your changes done and skip to [[Submitting your changes in a Pull Request](https://www.notion.so/Submitting-your-changes-in-a-Pull-Request-cc8474eb1e5b4e93afc8b398474b9e48?pvs=21)](https://www.notion.so/Submitting-your-changes-in-a-Pull-Request-cc8474eb1e5b4e93afc8b398474b9e48?pvs=21).
+Great! You can call your changes done and skip to [Submitting your changes in a Pull Request](https://www.notion.so/Submitting-your-changes-in-a-Pull-Request-cc8474eb1e5b4e93afc8b398474b9e48?pvs=21).
 
 Or … you can consider a couple more tips. Before you push your changes, perhaps you’re thinking that these changes are very similar and may not need to be considered *separate* changes, they could just be one change…
 
@@ -409,7 +414,7 @@ From here, the Review process may begin. You can read more about that process he
 
 ## The Review process
 
-Reviewers look at Pull Requests on a regular basis, and sometimes in a public meeting in the case of larger PRs. The meeting times are announced on the [[scsynth forum](https://scsynth.org/t/dev-meetings-schedule/250?u=mike)](https://scsynth.org/t/dev-meetings-schedule/250?u=mike) and on Slack.
+Reviewers look at Pull Requests on a regular basis, and sometimes in a public meeting in the case of larger PRs. The meeting times are announced on the [scsynth forum](https://scsynth.org/t/dev-meetings-schedule/250?u=mike) and on Slack.
 
 You can expect feedback and requests for changes, even for seemingly minor changes. There are community members with years of experience across the SC code base and user experience, they may offer perspective you hadn’t considered while making changes in the context of your situation. 
 
@@ -421,9 +426,9 @@ Be aware that reviews can be backlogged for long periods of time, activity can i
 
 # Other types of changes, workflows, and resources
 
-How your changes [[move through develop to an eventual release](https://github.com/supercollider/supercollider/wiki/Creating-pull-requests#how-a-pr-moves-from-develop-to-release-3xx)](https://github.com/supercollider/supercollider/wiki/Creating-pull-requests#how-a-pr-moves-from-develop-to-release-3xx).
+How your changes [move through develop to an eventual release](https://github.com/supercollider/supercollider/wiki/Creating-pull-requests#how-a-pr-moves-from-develop-to-release-3xx).
 
-You may find it useful to know what [[Reviewer Instructions](https://github.com/supercollider/supercollider/wiki/Reviewer-instructions)](https://github.com/supercollider/supercollider/wiki/Reviewer-instructions) are advised for reviewers.
+You may find it useful to know what [Reviewer Instructions](https://github.com/supercollider/supercollider/wiki/Reviewer-instructions) are advised for reviewers.
 
 It’s appreciated if you consider making reviews yourself to give back to contribute to the forward movement of the project! It’s ok to start small by first just contributing to discussions about open PRs and Issues, and eventually start reviewing “easier” changes, like documentation fixes.
 
