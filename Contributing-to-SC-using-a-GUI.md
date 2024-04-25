@@ -455,6 +455,7 @@ Just as you can select commits in the **History** list to squash them, GitHub De
 <!----------------- SUBMITTING YOUR PULL REQUEST ------------------>
 # Submitting your changes in a Pull Request
 
+<!---------------- MAKE SURE YOUR BRANCH IS UP TO DATE ---------------------->
 ## Make sure your branch is up to date
 
 You’ll be submitting your feature branch changes to be added to the *upstream* `develop` branch. This means they need to have a shared history in order for your changes to be added onto the “tail end” of the *upstream* repo’s history. If some time has passed while making your changes (it’s not uncommon for changes to take days, weeks, months…), you’ll want to update your *local* repo and feature branch to be sure it includes any changes that have been made *upstream* to the `develop` branch while you’ve been working on your feature branch.
@@ -480,9 +481,8 @@ src="https://github.com/mtmccrea/supercollider/assets/923342/a82988ec-ae8d-4782-
 Now you’re ready to submit your Pull Request.
 
 
-## Submit your pull request
-
-### Create the Pull Request
+<!---------------- CREATE THE PULL REQUEST ---------------------->
+## Create the Pull Request
 
 You’ll be submitting your feature branch changes to be added to the public *upstream* `develop` branch. GitHub Desktop knows this so it will automatically take you to GitHub to do this when you select **Branch → Create Pull Request**
 
@@ -498,6 +498,7 @@ You can also create a Pull Request from the GitHub page of your `supercollider` 
 src="https://github.com/mtmccrea/supercollider/assets/923342/9b789630-0164-4ca4-b367-01a583fddf40">
 </p>
 
+<!---------------- THE PULL REQUEST TEMPLATE ---------------------->
 ### The Pull Request template
 
 On GitHub, the Pull Request is initiated with the PR template:
