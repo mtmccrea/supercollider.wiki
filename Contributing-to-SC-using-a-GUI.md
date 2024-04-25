@@ -2,12 +2,16 @@ Have an idea of something you’d like to contribute to SC, but don’t know how
 
 We’ll use GitHub Desktop so you won’t need to use git directly, or the command line, at all. But you’ll learn the basic git workflow which might be helpful for learning git later.
 
+
+<!----------------- PRELIMINARY STEPS ------------------>
 # Preliminary steps
 
 1. The SuperCollider source code lives on GitHub, so in order to author a change [you’ll need a GitHub account](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github).
 2. You’ll need the [GitHub Desktop](https://desktop.github.com/) application. This is your graphical interface to source code control with git.
     1. Open GitHub Desktop and sign into your GitHub account within the app—you’ll either be prompted to log into GitHub when first opening the app, or you can log in from the menu **GitHub Desktop → Settings**.
 
+
+<!----------------- WHAT'S GOING TO HAPPEN ------------------>
 # What is going to happen
 
 Here’s an overview of what’s going to happen in this tutorial. You’re going to:
@@ -24,18 +28,23 @@ Here’s an overview of what’s going to happen in this tutorial. You’re goin
 7. Open a "Pull Request" (PR) asking for the new work in your feature branch to be reviewed and possibly “merged” from your *origin* repo into the public *upstream* repo.
 
 
-# Get your own copy of SC
+<!----------------- GET YOUR fork OF SC ------------------>
+# FORK: Get your own copy of SC
 
-1. Once you have your GitHub account set up, head over to the [Supercollider repository](https://github.com/supercollider/supercollider).
-    1. You’ll create a *fork*, or copy, of the repository to store in your own GitHub account. The public SC repo is the *upstream* repo. Your fork will be your *origin* repo.
-    Click the **Fork** button at the top right…
+Once you have your GitHub account set up, head over to the [Supercollider repository](https://github.com/supercollider/supercollider).
 
-        <img width="800" alt="Screenshot 2024-04-16 at 21 29 10" src="https://github.com/mtmccrea/supercollider/assets/923342/3f1f4677-cb9d-4b4e-bc62-bcb6bb9eb540">
-
-        When prompted to create a fork, choose an owner (in case you have multiple options), and feel free to just leave all the rest of the defaults.
+- You’ll create a *fork*, or copy, of the repository to store in your own GitHub account. The public SC repo is the *upstream* repo. Your fork will be your *origin* repo.  
+- Click the **Fork** button at the top right.
 
 <p align="center">
-<img align="center" width="800" alt="Screenshot 2024-04-16 at 21 36 55" src="https://github.com/mtmccrea/supercollider/assets/923342/afd7bb57-3fc7-4c57-955f-9f0508dfd4ee">
+<img width="800" alt="Fork from the SuperCollider GitHub repository page" src="https://github.com/mtmccrea/supercollider/assets/923342/3f1f4677-cb9d-4b4e-bc62-bcb6bb9eb540">
+</p>
+
+- When prompted to create a fork, choose an owner (in case you have multiple options), and feel free to just leave all the rest of the defaults.
+
+<p align="center">
+<img width="800" alt="Create a new fork" 
+src="https://github.com/mtmccrea/supercollider/assets/923342/9b03bc03-6dae-4158-a803-e8ddf24e5753">
 </p>
 
 <details>
@@ -53,7 +62,7 @@ Here’s an overview of what’s going to happen in this tutorial. You’re goin
 <br><br>
 </details>
 
-Click **Create Fork**.
+- Click **Create Fork**.
 
 After creating your fork of supercollider, you’ll be taken to your origin repository on your GitHub account. Note the url: github.com/`yourGitHubUsername`/supercollider.
 
@@ -64,7 +73,8 @@ After creating your fork of supercollider, you’ll be taken to your origin repo
 Congratulations, you have your very own SuperCollider 😊
 
 
-## Get your *local* copy of SC to edit
+<!----------------- GET YOUR LOCAL COPY ------------------>
+## CLONE: Get your local copy of SC to edit
 
 Your fork of SC is stored in your GitHub account. To make changes to the code you’ll need a *local* copy on your computer. There are two ways to do this:
 
@@ -88,7 +98,7 @@ Finally, choose a **Local Path** **where you’d like to store the *local* copy 
     
     - **Note:** if you’ll be building the supercollider application (we won’t in this tutorial and it’s not needed for just making changes to Help files), lots of build files will be generated which may refer to this location, so if you move this folder later, you may have to re-initialize the build process. Better to choose a place you want to keep it for a while 🏖️
 
-Click **Clone.**
+Click **Clone**.
 
 **Note:** you may be prompted whether you want your local repository to be configured to contribute to the *upstream* project. Agreeing to this will make your future pull requests a bit more streamlined.
 
@@ -96,11 +106,12 @@ With SuperCollider freshly cloned, you’ll see something like this:
 
 <img width="640" alt="Screenshot 2024-04-16 at 22 26 54" src="https://github.com/mtmccrea/supercollider/assets/923342/ec2e7545-1432-446c-a2c7-ff43c3209662">
 
-Everything went ok?
+Everything went ok? 🤞
 
 SuperCollider’s DNA is now _in your computer_.
 
 
+<!----------------- GET READY TO MAKE CHANGES ------------------>
 # Get ready to make changes
 
 Getting close!
@@ -111,6 +122,8 @@ Let’s review. You have interacted with three copies of the same repository:
 - The *origin* (remote) repository: the forked **copy of the *upstream* repo that you have in **your GitHub account.
 - The *local* repository: the local copy of your *origin* repo, cloned onto your computer. This is where the work happens.
 
+
+<!----------------- CREATE YOUR FEATURE BRANCH ------------------>
 ## Create your feature branch
 
 1. Note the **Current Branch** dropdown menu—it should say `develop.` If it says anything else (e.g. `main`) use the dropdown menu to select and switch to the `develop` branch.
@@ -129,6 +142,7 @@ Use the naming [[convention](https://github.com/supercollider/supercollider/wiki
 You now have your first feature branch and you’re ready to start making changes!
 
 
+<!----------------- LET'S GO ------------------>
 # Let’s go
 
 ## Setting up the Help system for testing
@@ -169,6 +183,7 @@ SCDoc.indexAllDocuments(clearCache: true);
     and Reload. If it’s still broken/stuck you can hard-reset back to the default Help system from the Menu with **Language → Reboot Interpreter** and try again.
 
 
+<!----------------- MAKING CHANGES ------------------>
 ## Making changes
 
 Let’s edit a help file!
@@ -250,7 +265,8 @@ SCDoc.indexAllDocuments(clearCache: true)
     If you need to make any further changes, return to SC, make those changes, and *importantly*: test the changes again. Once your satisfied with your work, you’re ready to save them in your repo’s history by “committing” them.
 
 
-# Saving your changes locally and remotely
+<!----------------- COMMIT and PUSH: SAVING YOUR CHANGES LOCALLY AND REMOTELY ------------------>
+# COMMIT and PUSH: Saving your changes locally and remotely
 
 You can see that this change is listed in the **Changes** tab (upper left), meaning the change is “staged” locally (saved on your local machine), but is not yet *in your repo’s history*. The changes need to be “committed” (saved) to the repo’s history.
 
@@ -293,6 +309,7 @@ You can confirm this by going to you forked repo on GitHub. You’ll see a banne
 <img width="1276" alt="Screenshot 2024-04-17 at 21 06 37" src="https://github.com/mtmccrea/supercollider/assets/923342/157d10e8-19f9-4bcf-805d-65f9bc48fe1f">
 
 
+<!----------------- MAKING MORE CHANGES ------------------>
 ## Making more changes
 
 Not done yet? 
@@ -358,6 +375,7 @@ Just as you can select commits in the **History** list to squash them, GitHub De
     To *return* to the state of the most up-to-date commit on your branch, just select your branch from the **Branch** dropdown menu (the one that currently says *Detached HEAD*).
 
 
+<!----------------- SUBMITTING YOUR PULL REQUEST ------------------>
 # Submitting your changes in a Pull Request
 
 ## Make sure your branch is up to date
@@ -418,6 +436,8 @@ Continue filling in the information about the changes introduced by your feature
 
 From here, the Review process may begin. You can read more about that process here.
 
+
+<!----------------- THE REVIEW PROCESS ------------------>
 ## The Review process
 
 Reviewers look at Pull Requests on a regular basis, and sometimes in a public meeting in the case of larger PRs. The meeting times are announced on the [scsynth forum](https://scsynth.org/t/dev-meetings-schedule/250?u=mike) and on Slack.
@@ -430,6 +450,8 @@ Changes should to be made in a timely manner—momentum is important for seeing 
 
 Be aware that reviews can be backlogged for long periods of time, activity can increase and diminish throughout the year. This doesn’t reflect the perceived importance of your contribution, just the constrained resources of this volunteer-based project.
 
+
+<!----------------- OTHER RESOURCES ------------------>
 # Other types of changes, workflows, and resources
 
 How your changes [move through develop to an eventual release](https://github.com/supercollider/supercollider/wiki/Creating-pull-requests#how-a-pr-moves-from-develop-to-release-3xx).
