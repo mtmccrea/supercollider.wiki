@@ -2,6 +2,34 @@ Have an idea of something you’d like to contribute to SC, but don’t know how
 
 We’ll use GitHub Desktop so you won’t need to use git directly, or the command line, at all. But you’ll learn the basic git workflow which might be helpful for learning git later.
 
+<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
+
+- [Preliminary steps](#preliminary-steps)
+- [What is going to happen](#what-is-going-to-happen)
+- [Fork: Get your own copy of SC](#fork-get-your-own-copy-of-sc)
+   * [Clone: Get your local copy of SC to edit](#clone-get-your-local-copy-of-sc-to-edit)
+- [Get ready to make changes](#get-ready-to-make-changes)
+   * [Create your feature branch](#create-your-feature-branch)
+- [Let’s go](#lets-go)
+   * [Setting up the Help system for testing](#setting-up-the-help-system-for-testing)
+   * [Making changes](#making-changes)
+- [COMMIT and PUSH: Saving your changes locally and remotely](#commit-and-push-saving-your-changes-locally-and-remotely)
+      + [Commit your changes](#commit-your-changes)
+      + [Push your changes](#push-your-changes)
+   * [Making more changes](#making-more-changes)
+      + [A more advanced tip: squashing commits](#a-more-advanced-tip-squashing-commits)
+      + [Force-pushing after changing branch history](#force-pushing-after-changing-branch-history)
+      + [More advanced tips: amending, undoing, reordering, or returning to previous commits](#more-advanced-tips-amending-undoing-reordering-or-returning-to-previous-commits)
+- [Submitting your changes in a Pull Request](#submitting-your-changes-in-a-pull-request)
+   * [Make sure your branch is up to date](#make-sure-your-branch-is-up-to-date)
+   * [Submit your pull request](#submit-your-pull-request)
+      + [Create the Pull Request](#create-the-pull-request)
+      + [The Pull Request template](#the-pull-request-template)
+   * [The Review process](#the-review-process)
+- [Other types of changes, workflows, and resources](#other-types-of-changes-workflows-and-resources)
+
+<!-- TOC end -->
+
 
 <!----------------- PRELIMINARY STEPS ------------------>
 # Preliminary steps
@@ -29,9 +57,13 @@ Here’s an overview of what’s going to happen in this tutorial. You’re goin
 
 
 <!----------------- GET YOUR fork OF SC ------------------>
-# Fork: Get your own copy of SC
+# Get your own copy of SC
 
 Once you have your GitHub account set up, head over to the [Supercollider repository](https://github.com/supercollider/supercollider).
+
+
+<!----------------- FORK: COPYT THE PUBLIC REPO TO YOUR ACCOUNT ------------------>
+## Fork: copying the public repo to your GitHub account
 
 - You’ll create a *fork*, or copy, of the repository to store in your own GitHub account. The public SC repo is the *upstream* repo. Your fork will be your *origin* repo.  
 - Click the **Fork** button at the top right.
@@ -73,7 +105,7 @@ After creating your fork of supercollider, you’ll be taken to the _origin_ rep
 Congratulations, you have your very own SuperCollider 😊
 
 
-<!----------------- GET YOUR LOCAL COPY ------------------>
+<!----------------- CLONE: GET YOUR LOCAL COPY ------------------>
 ## Clone: Get your local copy of SC to edit
 
 Your fork of SC is stored in your GitHub account. To make changes to the code you’ll need a *local* copy on your computer. There are two ways to do this:
@@ -92,7 +124,7 @@ Your fork of SC is stored in your GitHub account. To make changes to the code yo
     - Enter the URL of your origin repo. (This is already filled in if you cloned directly from GitHub.)
       - You can type it in, or copy from your GitHub repository webpage by clicking the **Code** button and copying the URL to the clipboard.
       - Alternatively, in the Clone a Repository dialogue, you can select the GitHub.com tab to have it automagically scan for repositories in your GitHub account.
-    - Finally, choose a **Local Path** **where you’d like to store the *local* copy of the repository. 
+    - Finally, choose a **Local Path** where you’d like to store the *local* copy of the repository. 
 
 <p align="center">
 <img width="583" alt="Screenshot 2024-04-16 at 22 26 54" src="https://github.com/mtmccrea/supercollider/assets/923342/3c32fbaa-c16d-4af1-932b-3f6cbe953ef1">
@@ -113,23 +145,23 @@ Your fork of SC is stored in your GitHub account. To make changes to the code yo
 
 With SuperCollider freshly cloned, you’ll see something like this:
 
-<img width="640" alt="Screenshot 2024-04-16 at 22 26 54" src="https://github.com/mtmccrea/supercollider/assets/923342/ec2e7545-1432-446c-a2c7-ff43c3209662">
+<p align="center">
+<img width="800" alt="GitHub Desktop shows your cloned repository with no local changes" src="https://github.com/mtmccrea/supercollider/assets/923342/c4baf9cd-7524-46e0-9769-6f892412e03d">
+</p>
 
 Everything went ok? 🤞
 
 SuperCollider’s DNA is now _in your computer_.
 
 
-<!----------------- GET READY TO MAKE CHANGES ------------------>
-# Get ready to make changes
+<!----------------- MAKING CHANGES ------------------>
+# Making Changes
 
-Getting close!
+Getting close! A quick review of all these repo copies you've interacted with:
 
-Let’s review. You have interacted with three copies of the same repository:
-
-- The *upstream* (remote) repository: the public version of SC on GitHub, which is where you eventually want your changes to be merged.
-- The *origin* (remote) repository: the forked **copy of the *upstream* repo that you have in **your GitHub account.
-- The *local* repository: the local copy of your *origin* repo, cloned onto your computer. This is where the work happens.
+- A remote *upstream* repository: the public version of SC on GitHub, which is where you eventually want your changes to be merged.
+- A remote *origin* repository: the forked **copy of the *upstream* repo that you have in **your GitHub account.
+- A *local* repository: the local copy of your *origin* repo, cloned onto your computer. This is where the work happens.
 
 
 <!----------------- CREATE YOUR FEATURE BRANCH ------------------>
@@ -144,7 +176,7 @@ Let’s review. You have interacted with three copies of the same repository:
 <img width="700" alt="Screenshot 2024-04-17 at 20 22 45" src="https://github.com/mtmccrea/supercollider/assets/923342/0faec20e-ca5e-4d54-af16-225f1d11b192">
 
 3. Give your branch a descriptive name. 
-Use the naming [[convention](https://github.com/supercollider/supercollider/wiki/Creating-pull-requests#creating-a-topic-branch)](https://github.com/supercollider/supercollider/wiki/Creating-pull-requests#creating-a-topic-branch) of `topic/brief-description-of-change` . Using the `topic/` prefix helps distinguish it from other types of branches created for other development work.
+Use the naming [convention](https://github.com/supercollider/supercollider/wiki/Creating-pull-requests#creating-a-topic-branch) of `topic/brief-description-of-change` . Using the `topic/` prefix helps distinguish it from other types of branches created for other development work.
 4. Click **Create Branch**.
 **Note:** Creating your feature branch from `develop` means any new changes you make are built on top of all previous changes contained in the `develop` branch, but your changes are unique to your new feature branch until they are later merged into, and become part of, the `develop` branch.
 
