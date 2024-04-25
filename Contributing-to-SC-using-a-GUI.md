@@ -36,7 +36,7 @@ We’ll use GitHub Desktop so you won’t need to use git directly, or the comma
 
 1. The SuperCollider source code lives on GitHub, so in order to author a change [you’ll need a GitHub account](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github).
 2. You’ll need the [GitHub Desktop](https://desktop.github.com/) application. This is your graphical interface to source code control with git.
-    1. Open GitHub Desktop and sign into your GitHub account within the app—you’ll either be prompted to log into GitHub when first opening the app, or you can log in from the menu **GitHub Desktop → Settings**.
+    1. Open GitHub Desktop and sign into your GitHub account within the app—you’ll either be prompted to log into GitHub when first opening the app, or you can log in from the menu bar **GitHub Desktop → Settings**.
 
 
 <!----------------- WHAT'S GOING TO HAPPEN ------------------>
@@ -171,9 +171,11 @@ Getting close! A quick review of all these repo copies you've interacted with:
     
     Remember: any time you want to make a new change to the SC source code, you’ll want to *start from the `develop` branch*. Any changes you request to be merged into SuperCollider are submitted to the *upstream* `develop` branch for review. If accepted they get merged there, where they stay until a release manager merges all new changes from `develop` to `main` for the next SC version release. 
     
-2. You can now create your own new *feature branch*, to begin your work. From the menu, select **Branch → New Branch…**
+2. You can now create your own new *feature branch*, to begin your work. From the menu bar, select **Branch → New Branch…**
 
+<p align="center">
 <img width="700" alt="Screenshot 2024-04-17 at 20 22 45" src="https://github.com/mtmccrea/supercollider/assets/923342/0faec20e-ca5e-4d54-af16-225f1d11b192">
+</p>
 
 3. Give your branch a descriptive name. 
 Use the naming [convention](https://github.com/supercollider/supercollider/wiki/Creating-pull-requests#creating-a-topic-branch) of `topic/brief-description-of-change` . Using the `topic/` prefix helps distinguish it from other types of branches created for other development work.
@@ -182,18 +184,18 @@ Use the naming [convention](https://github.com/supercollider/supercollider/wiki/
 
 You now have your first feature branch and you’re ready to start making changes!
 
+_Let’s go._
 
-<!----------------- LET'S GO ------------------>
-# Let’s go
-
+<!----------------- SETTING UP THE HELP SYSTEM FOR TESTING ------------------>
 ## Setting up the Help system for testing
 
-In this tutorial, we’re only making documentation changes which don’t require the SuperCollider application to be built from scratch for testing the changes. But we will need to tell our local SuperCollider app to look at our new repo for its Help system source files so that we can test the changes we’ll be making, instead of its usual internal help source directory.
+In this tutorial, we’re going to make changes to a documentation page. We won't alter the actual page we see in the Help system. Rather, we'll edit the source file that is used to _generate_ the (HTML) page we see int he Help system. 
 
-Open SuperCollider…
+To test the changes we won't need to build a new SuperCollider application. Instead, we just tell SuperCollider to look for the source files for its Help system in our new repo, instead of its usual internal help source directory.
 
-1. Let’s set the `helpSourceDir` to point to our repo’s *HelpSource* directory:
-Enter the path to the /*HelpSource* directory in your local repo and run the following lines:
+1. Open SuperCollider…
+
+2. Set the `helpSourceDir` to point to the *HelpSource* directory in your new repo by running the following lines:
     
     ```supercollider
     ~defaultHelpDir = SCDoc.helpSourceDir; // store the current (default) help dir
@@ -201,25 +203,28 @@ Enter the path to the /*HelpSource* directory in your local repo and run the fol
     SCDoc.indexAllDocuments(clearCache: true); // force update from source file
     ```
     
-    Note the first line stores the default help source directory path to `~defaultHelpDir`, in case we want to switch back to it later.
+    - The first line stores the default help source directory path to `~defaultHelpDir`, in case we want to switch back to it later.
     
-    Calling `SCDoc.indexAllDocuments(clearCache: true)` updates the file path of the source files used to generate the HTML Help files. So that when we tell the Help files to reload, they’ll be rebuilt using the source files in the specified *HelpSource* directory (the ones we’ll be changing).
+    - Calling `SCDoc.indexAllDocuments(clearCache: true)` updates the file path of the source files used to generate the HTML Help files. So that when we tell the Help files to reload, they’ll be rebuilt using the source files in the specified *HelpSource* directory (the ones we’ll be changing).
     
-2. Open the Help Browser. At the bottom of any SC documentation page, you will see a footer indicating the source file used to render that page. It should show a path to a file in your repository.
-    
-    If not, it may be the case that if you already had the Help Browser open when running the above code, the page hasn’t actually been re-rendered. To do this, click the **Reload** (circular blue arrows) at the top right of the Help Browser, next to the text search field.
+3. Open the Help Browser. 
 
+    At the bottom of any SC documentation page, you will see a footer indicating the source file used to render that page. It should show a path to a file in your repository.
+    
+    - If not, it may be the case that you already had the Help Browser open when running the above code, so the page hasn’t actually been re-rendered. To do this, click the **Reload** (circular blue arrows) at the top right of the Help Browser, next to the text search field.
+
+<p align="center">
 <img width="625" alt="Screenshot 2024-04-17 at 0 39 48" src="https://github.com/mtmccrea/supercollider/assets/923342/5a4d76c1-2788-4461-bcce-2103207e74bb">
+</p>
+
+This should refresh the page, with the proper source file shown in the footer. You’ll click this Reload button every time you save new changes to the document’s source file and want to render the results.
     
-    This should refresh the page to reflect the correct new source file in the footer.
-    You’ll click this Reload button every time you save new changes to the document’s source file and want to render the results.
+  - Note: if there were any problems opening the Help system after running the above code, it may be the path to the *HelpSource* directory was not correct. You can try resetting the source directory back to the default with
     
-    Note: if there were any problems opening the Help system after running the above code, it may be the path to the *HelpSource* directory was not correct. You can try resetting the source directory back to the default with
-    
-```supercollider
-SCDoc.helpSourceDir_(~defaultHelpDir);
-SCDoc.indexAllDocuments(clearCache: true);
-```
+    ```supercollider
+    SCDoc.helpSourceDir_(~defaultHelpDir);
+    SCDoc.indexAllDocuments(clearCache: true);
+    ```
     
     and Reload. If it’s still broken/stuck you can hard-reset back to the default Help system from the Menu with **Language → Reboot Interpreter** and try again.
 
@@ -227,7 +232,7 @@ SCDoc.indexAllDocuments(clearCache: true);
 <!----------------- MAKING CHANGES ------------------>
 ## Making changes
 
-Let’s edit a help file!
+Let’s edit a Help file!
 
 1. Navigate to your new local *supercollider/HelpSource/Classes* subdirectory, and locate the file *Buffer.schelp*.
     
@@ -240,7 +245,9 @@ Let’s edit a help file!
 3. Make some changes!
 In this example, we’ll update the `Buffer:*sendCollection` method example to use the [recommended style](https://github.com/supercollider/supercollider/wiki/Style-Guidelines%3A-SuperCollider) for SuperCollider code.
 
+<p align="center">
 <img width="678" alt="Screenshot 2024-04-17 at 20 23 59" src="https://github.com/mtmccrea/supercollider/assets/923342/ebcc13ef-80bb-46ad-b760-177769b8725e">
+</p>
 
 A couple things stand out: 
 
@@ -250,7 +257,7 @@ A couple things stand out:
 [spaces inside any curly brackets](https://github.com/supercollider/supercollider/wiki/Style-Guidelines%3A-SuperCollider#rule-add-spaces-within-curly-brackets--but-not-parentheses--square-brackets--or-argument-lists-), 
 space after commas, and [no need for semicolons](https://github.com/supercollider/supercollider/wiki/Style-Guidelines%3A-SuperCollider#recommendation-dont-place-a-semicolon-after-the-final-statement-of-a-method-or-function) if the statement is at the end of the function.
 
-Search down the file to find where the style needs updating:
+Search down the *Buffer.schelp* file to find where the changes need to be made:
 
 ```supercollider
 method:: sendCollection
@@ -284,34 +291,44 @@ b.free;
 ::
 ```
 
-After saving the change click the **Reload** icon in the top right of the Help browser and see the change take effect. 💫
+After saving the change click the **Reload** icon in the top right of the Help Browser and see the change take effect. 💫
 
+<p align="center">
 <img width="671" alt="Screenshot 2024-04-17 at 20 24 29" src="https://github.com/mtmccrea/supercollider/assets/923342/81c40aaa-2b62-423e-ad17-f1b434e9fe3c">
+</p>
 
 Soooooo much better! 🤩
 
-Note: you can view the original help file that you’re replacing by resetting the `SCDoc` source directory back to the one bundled with the SuperCollider app:
+    - Note: you can view the original help file that you’re replacing by resetting the `SCDoc` source directory back to the one bundled with the SuperCollider app:
 
-```supercollider
-SCDoc.helpSourceDir_(~defaultHelpDir)
-SCDoc.indexAllDocuments(clearCache: true) 
-```
+    ```supercollider
+    SCDoc.helpSourceDir_(~defaultHelpDir)
+    SCDoc.indexAllDocuments(clearCache: true) 
+    ```
 
-4. Head back over to GitHub Desktop. You’ll see the changes show up in the list of changed files on the left, and in the file difference (“diff”) display on the right.
-    
-<img width="1156" alt="Screenshot 2024-04-17 at 20 28 50" src="https://github.com/mtmccrea/supercollider/assets/923342/d28534e4-bafb-407e-bc35-9802ef3e93ab">
+4. Head back over to GitHub Desktop. 
 
-    This is a good time to look closely at the diff to make sure all of your changes are there, and that you didn’t change anything you didn’t intend to.
-    
-    If you need to make any further changes, return to SC, make those changes, and *importantly*: test the changes again. Once your satisfied with your work, you’re ready to save them in your repo’s history by “committing” them.
+    You’ll see the changes show up in the list of changed files on the left, and in the file difference (“diff”) display on the right.
+
+<p align="center">
+<img width="800" alt="Viewing the diff of your changes" src="https://github.com/mtmccrea/supercollider/assets/923342/d28534e4-bafb-407e-bc35-9802ef3e93ab">
+</p>
+
+5. Inspect the changes.
+
+    - Look closely at the diff to make sure all of your changes are there, and that you didn’t change anything you didn’t intend to. If you need to make any further changes, return to SC, make those changes, and, _**importantly**_, test the changes again. 
+
+    Once your satisfied with your work, you’re ready to save them in your repo’s history by “committing” them.
 
 
-<!----------------- COMMIT and PUSH: SAVING YOUR CHANGES LOCALLY AND REMOTELY ------------------>
-# COMMIT and PUSH: Saving your changes locally and remotely
+<!----------------- SAVING YOUR CHANGES LOCALLY AND REMOTELY ------------------>
+# Saving your changes locally and remotely
 
 You can see that this change is listed in the **Changes** tab (upper left), meaning the change is “staged” locally (saved on your local machine), but is not yet *in your repo’s history*. The changes need to be “committed” (saved) to the repo’s history.
 
-### Commit your changes
+
+<!----------------- COMMIT: SAVE YOUR CHANGES ------------------>
+## Commit: save your changes
 
 Committing creates a kind of milestone in the history of your work (and in fact the history of the whole SuperCollider project), and serves two purposes:
 
@@ -327,19 +344,27 @@ The commit message should be very concise. If you want to elaborate, provide rat
 
 Here’s what it looks like in this example: `docs: Buffer: update style in sendCollection example`:
 
-<img width="1156" alt="Screenshot 2024-04-17 at 20 42 49" src="https://github.com/mtmccrea/supercollider/assets/923342/cd24d69b-7a40-4097-9732-511e4d70a8cf">
+<p align="center">
+<img width="800" alt="Write a commit message" 
+src="https://github.com/mtmccrea/supercollider/assets/923342/cd24d69b-7a40-4097-9732-511e4d70a8cf">
+</p>
 
 Now click the **Commit to topic/…** button.
 
 The diff disappears and you see the status “No local changes”. This means your code has all been saved into the repo’s history!
 
-### Push your changes
+
+<!----------------- PUSH: UPLOAD YOUR CHANGES ------------------>
+## Push: upload your changes to your GitHub origin repo
 
 Click on the **History** tab in the upper left and you’ll now see the change you made at the top of the long list of all other changes in SuperCollider’s history (from the `develop` branch, from which you created your feature branch). 
 
 Notice there’s an arrow next to your commit, meaning that it doesn’t yet exist in your remote *origin* repo on GitHub.
 
-<img width="1156" alt="Screenshot 2024-04-17 at 20 51 46" src="https://github.com/mtmccrea/supercollider/assets/923342/b07427f9-c410-4cd4-bcfd-43330e160553">
+<p align="center">
+<img width="800" alt="Changes need to be pushed to your GitHub repo" 
+src="https://github.com/mtmccrea/supercollider/assets/923342/b07427f9-c410-4cd4-bcfd-43330e160553">
+</p>
 
 To “push” (upload) it there, click **Publish Branch** in the top right.
 
@@ -347,8 +372,10 @@ This pushes your local feature branch, with the commit stored on it, to the *ori
 
 You can confirm this by going to you forked repo on GitHub. You’ll see a banner there indicating that you’ve updated the repo, and you’ll notice your commit message listed as the most recent commit:
 
-<img width="1276" alt="Screenshot 2024-04-17 at 21 06 37" src="https://github.com/mtmccrea/supercollider/assets/923342/157d10e8-19f9-4bcf-805d-65f9bc48fe1f">
-
+<p align="center">
+<img width="800" alt="Publish and push your changes" 
+src="https://github.com/mtmccrea/supercollider/assets/923342/157d10e8-19f9-4bcf-805d-65f9bc48fe1f">
+</p>
 
 <!----------------- MAKING MORE CHANGES ------------------>
 ## Making more changes
@@ -368,7 +395,10 @@ Review the diff to confirm your changes are all intended and complete.
 
 Add your commit message.
 
-<img width="1178" alt="Screenshot 2024-04-17 at 21 20 15" src="https://github.com/mtmccrea/supercollider/assets/923342/416e333b-e11c-46d4-8f73-151155b7b325">
+<p align="center">
+<img width="800" alt="Add a message to your second commit"
+src="https://github.com/mtmccrea/supercollider/assets/923342/416e333b-e11c-46d4-8f73-151155b7b325">
+</p>
 
 Click **Commit.**
 
@@ -382,11 +412,17 @@ Or … you can consider a couple more tips. Before you push your changes, perhap
 
 You can compress multiple changes into one, by *squashing* the commits (merging them into one). To do this, shift-click to select both commits in the **History** list, then right-click to select **Squash 2 Commits…**
 
-<img width="915" alt="Screenshot 2024-04-17 at 21 26 05" src="https://github.com/mtmccrea/supercollider/assets/923342/7a3bcfc0-4a18-4878-86cf-c949419b180c">
+<p align="center">
+<img width="700" alt="Select multiple commits in the History, right click, squash commits."
+src="https://github.com/mtmccrea/supercollider/assets/923342/7a3bcfc0-4a18-4878-86cf-c949419b180c">
+</p>
 
 You’ll then be presented with a dialog to update the new *single* commit message and description that will replace the previous two. It auto-populates with the most recent commit message by default, and any other messages from commits being squashed into the **Description** field. In our case, a single message without a **Description** will be enough:
 
-<img width="482" alt="Screenshot 2024-04-17 at 21 31 13" src="https://github.com/mtmccrea/supercollider/assets/923342/a3d519a1-5022-4a53-8be3-859d1df95c78">
+<p align="center">
+<img width="482" alt="Give the squashed commits a new Description."
+src="https://github.com/mtmccrea/supercollider/assets/923342/a3d519a1-5022-4a53-8be3-859d1df95c78">
+</p>
 
 You’ll be asked whether your sure you want to squash… it’s worth considering because you can’t undo this!
 
@@ -425,11 +461,14 @@ You’ll be submitting your feature branch changes to be added to the *upstream*
 
 GitHub Desktop makes this easy with one step:
 
-1. Menu → **Branch** → **Update from upstream/develop**
+1. Menu → **Branch → Update from upstream/develop**
 
-<img width="361" alt="Screenshot 2024-04-20 at 14 10 48" src="https://github.com/mtmccrea/supercollider/assets/923342/a82988ec-ae8d-4782-8749-220bcaeb7a5c">    
-    
-    - More background
+<p align="center">
+<img width="361" alt="Update your local feature branch with changes on the upstream develop branch."
+src="https://github.com/mtmccrea/supercollider/assets/923342/a82988ec-ae8d-4782-8749-220bcaeb7a5c">    
+<p align="center">
+
+- More background
         
         This is performing an operation under the hood called *rebasing,* in which any new upstream commits are *pulled* from *upstream/develop*, and your branch changes are “replayed” again from the up-to-date `develop` branch (the new “base” to your branch is the updated last commit in the `develop` branch). GitHub Desktop can do this in one step because it knows your branch is based on the `develop` branch.
         
@@ -445,20 +484,28 @@ Now you’re ready to submit your Pull Request.
 
 ### Create the Pull Request
 
-You’ll be submitting your feature branch changes to be added to the public *upstream* `develop` branch. GitHub Desktop knows this so it will automatically take you to GitHub to do this when you select **Branch** → **Create Pull Request**
+You’ll be submitting your feature branch changes to be added to the public *upstream* `develop` branch. GitHub Desktop knows this so it will automatically take you to GitHub to do this when you select **Branch → Create Pull Request**
 
-<img width="401" alt="Screenshot 2024-04-20 at 14 26 31" src="https://github.com/mtmccrea/supercollider/assets/923342/e1a449f1-0898-4971-a585-fab2778a5c45">
+<p align="center">
+<img width="401" alt="Create a pull request from GitHub Desktop"
+src="https://github.com/mtmccrea/supercollider/assets/923342/e1a449f1-0898-4971-a585-fab2778a5c45">
+</p>
 
 You can also create a Pull Request from the GitHub page of your `supercollider` fork by viewing your feature branch, and a banner will show at the top of the page giving you the option to create a Pull Request.
 
-<img width="944" alt="Screenshot 2024-04-21 at 13 32 30" src="https://github.com/mtmccrea/supercollider/assets/923342/9b789630-0164-4ca4-b367-01a583fddf40">
-
+<p align="center">
+<img width="700" alt="Create a pull request from your GitHub branch page."
+src="https://github.com/mtmccrea/supercollider/assets/923342/9b789630-0164-4ca4-b367-01a583fddf40">
+</p>
 
 ### The Pull Request template
 
 On GitHub, the Pull Request is initiated with the PR template:
 
-<img width="1182" alt="Screenshot 2024-04-20 at 14 28 01" src="https://github.com/mtmccrea/supercollider/assets/923342/fa933a9c-8f77-413a-80ef-fb6fac377659">
+<p align="center">
+<img width="800" alt="The PR template."
+src="https://github.com/mtmccrea/supercollider/assets/923342/fa933a9c-8f77-413a-80ef-fb6fac377659">
+</p>
 
 First, confirm some details:
 
