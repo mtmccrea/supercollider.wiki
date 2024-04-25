@@ -512,14 +512,12 @@ First, confirm some details:
 - [ ]  The branches being merged are: 
 your feature branch `topic/docs-buffer-example-style-update` from your origin repo `yourname/supercollider` 
 into the  `base:develop` branch of the *upstream* repo `supercollider/supercollider`.
-- [ ]  The status reads: ✓ **Able to merge.**
-
-Continue filling in the information about the changes introduced by your feature branch:
-
+- [ ]  The status reads: ✓ **Able to merge.** If not, you may need to go back and [rebase your feature branch](#Make-sure-your-branch-is-up-to-date).
 - [ ]  **Add a title**. It defaults to your most recent commit message, but update it to be a complete, concise phrase of what your change is.
 - [ ]  Fill out *all of* the **description template**.
     - Provide as much detail as possible as to why your changes were needed and why you chose this particular solution/implementation. It’s important not to skip any fields.
-    - If the work is ready to be reviewed by others, all check boxes should be filled with an ‘x’ To-do list**.** In particular, if you check the **Ready for review** box, it’s important that the work is ready to be discussed towards a merge.
+    - If the work is ready to be reviewed by others, all check boxes should be filled with an ‘x’ in the To-do list. 
+      - In particular, if you check the **Ready for review** box, it’s important that the work is ready to be discussed towards a merge.
         - Don’t check this box if you still plan on pushing new work to this branch (this updates the PR automatically)—you may just be pushing your work here for discussion with a working group, with curious onlookers, or if you have specific implementation questions you’d like to discuss with others.
 
 From here, the Review process may begin. You can read more about that process here.
