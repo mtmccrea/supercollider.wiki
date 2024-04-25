@@ -29,7 +29,7 @@ Here’s an overview of what’s going to happen in this tutorial. You’re goin
 
 
 <!----------------- GET YOUR fork OF SC ------------------>
-# FORK: Get your own copy of SC
+# Fork: Get your own copy of SC
 
 Once you have your GitHub account set up, head over to the [Supercollider repository](https://github.com/supercollider/supercollider).
 
@@ -64,31 +64,31 @@ src="https://github.com/mtmccrea/supercollider/assets/923342/9b03bc03-6dae-4158-
 
 - Click **Create Fork**.
 
-After creating your fork of supercollider, you’ll be taken to your origin repository on your GitHub account. Note the url: github.com/`yourGitHubUsername`/supercollider.
+After creating your fork of supercollider, you’ll be taken to the _origin_ repository on your GitHub account. Note the url: github.com/`yourGitHubUsername`/supercollider.
 
 <p align="center">
-<img align="center" width="800" alt="Screenshot 2024-04-16 at 22 02 49" src="https://github.com/mtmccrea/supercollider/assets/923342/b65321e4-b041-43b2-b475-721d0bd14788">
+<img align="center" width="800" alt="You have your very own SC on GitHub" src="https://github.com/mtmccrea/supercollider/assets/923342/bfff1a95-52eb-44e9-bedd-14de115e953d">
 </p>
 
 Congratulations, you have your very own SuperCollider 😊
 
 
 <!----------------- GET YOUR LOCAL COPY ------------------>
-## CLONE: Get your local copy of SC to edit
+## Clone: Get your local copy of SC to edit
 
 Your fork of SC is stored in your GitHub account. To make changes to the code you’ll need a *local* copy on your computer. There are two ways to do this:
 
 1. Clone (download) directly from [GitHub.com](http://github.com/).
-    1. On the GitHub page of your SC fork, click the **Code** button and you’ll see an option to *Open with GitHub Desktop*.
-        
-        
-<img width="800" alt="Screenshot 2024-04-16 at 22 08 29" src="https://github.com/mtmccrea/supercollider/assets/923342/8d4504db-d126-4cd0-9552-135586705a51">
+    - On the GitHub page of your SC fork, click the **Code** button and you’ll see an option to *Open with GitHub Desktop*.
 
+<p align="center">
+<img width="800" alt="Clone from GitHub straight to GitHub Desktop" src="https://github.com/mtmccrea/supercollider/assets/923342/8d4504db-d126-4cd0-9552-135586705a51">
+</p>
+
+    - This will take you to the GitHub Desktop app and prompt you to clone the repository. 
         
-        This will take you to GitHub Desktop and prompt you to clone the repository. 
-        
-2. Clone (download) it from within the GitHub Desktop app. 
-In the app, click **File → Clone Repository…** You’ll be prompted with the dialogue to choose a repository to clone…
+2. Clone it from within the GitHub Desktop app. 
+    - In the app, click **File → Clone Repository…** You’ll be prompted with the dialogue to choose a repository to clone…
 
 Finally, choose a **Local Path** **where you’d like to store the *local* copy of the repository. 
 
