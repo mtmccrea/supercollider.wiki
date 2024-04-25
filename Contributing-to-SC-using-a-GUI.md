@@ -85,22 +85,31 @@ Your fork of SC is stored in your GitHub account. To make changes to the code yo
 <img width="800" alt="Clone from GitHub straight to GitHub Desktop" src="https://github.com/mtmccrea/supercollider/assets/923342/8d4504db-d126-4cd0-9552-135586705a51">
 </p>
 
-    - This will take you to the GitHub Desktop app and prompt you to clone the repository. 
+- This will take you to the GitHub Desktop app and prompt you to clone the repository. 
         
 2. Clone it from within the GitHub Desktop app. 
     - In the app, click **File → Clone Repository…** You’ll be prompted with the dialogue to choose a repository to clone…
+    - Enter the URL of your origin repo. (This is already filled in if you cloned directly from GitHub.)
+      - You can type it in, or copy from your GitHub repository webpage by clicking the **Code** button and copying the URL to the clipboard.
+      - Alternatively, in the Clone a Repository dialogue, you can select the GitHub.com tab to have it automagically scan for repositories in your GitHub account.
+    - Finally, choose a **Local Path** **where you’d like to store the *local* copy of the repository. 
 
-Finally, choose a **Local Path** **where you’d like to store the *local* copy of the repository. 
+<p align="center">
+<img width="583" alt="Screenshot 2024-04-16 at 22 26 54" src="https://github.com/mtmccrea/supercollider/assets/923342/3c32fbaa-c16d-4af1-932b-3f6cbe953ef1">
+</p>
 
-- Considerations
-    
-    You might already have, or want to create, a directory in your home or documents folder where you keep source code, like */src* or */dev*, etc. Enter the path or click **Choose…** to search for it**.**
-    
-    - **Note:** if you’ll be building the supercollider application (we won’t in this tutorial and it’s not needed for just making changes to Help files), lots of build files will be generated which may refer to this location, so if you move this folder later, you may have to re-initialize the build process. Better to choose a place you want to keep it for a while 🏖️
+<details>
+<summary> &emsp; &emsp; Considerations</summary>
+<br>
+&emsp; You might already have, or want to create, a directory in your home or documents folder where you keep source code, like <i>/src</i> or <i>/dev</i>, etc.
+<br><br>
+&emsp; It's best to choose a place you want to keep SC for a while 🏖️. We won’t be building the SuperCollider app in this tutorial (it's unnecessary when just modifying Help files) but you may want to make future changes that require building the app. When you do, lots of build files will be generated that may refer to this Local Path. So if you move this directory later, you may have to re-initialize the build process. 
+<br>
+</details>
 
-Click **Clone**.
+- Click **Clone**.
 
-**Note:** you may be prompted whether you want your local repository to be configured to contribute to the *upstream* project. Agreeing to this will make your future pull requests a bit more streamlined.
+  - You may be prompted whether you want your local repository to be configured to contribute to the *upstream* project. Agreeing to this will make your future pull requests a bit more streamlined.
 
 With SuperCollider freshly cloned, you’ll see something like this:
 
