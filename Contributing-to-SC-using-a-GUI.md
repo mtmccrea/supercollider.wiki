@@ -521,7 +521,7 @@ _into_ the  *upstream* `supercollider/supercollider` repo, `base:develop` branch
       - If you check the **Ready for review** box, it’s important that the work is ready to be discussed towards a merge.
       - Don’t check this box if you still plan on pushing new work to this branch (this updates the PR automatically). For example, you may be pushing your work here for discussion with a working group, for curious onlookers, or if you have specific implementation questions you’d like to discuss with others.
 
-From here, the Review process may begin. You can read more about that process here.
+Submit your PR, you're done for now!
 
 
 <!----------------- THE REVIEW PROCESS ------------------>
@@ -536,6 +536,14 @@ Even documentation changes may receive requests for grammar, punctuation, reword
 Changes should to be made in a timely manner. Momentum is important for seeing the process through, and it’s important to respect everyone’s time, effort and attention. Pull requests may be closed if they aren't showing any activity.
 
 Be aware that reviews can be backlogged for long periods of time, Reviewer activity can ebb and flow throughout the year. This is just a reality of the constrained resources of this volunteer-based project, and doesn’t reflect the perceived importance of your contribution.
+
+
+<!----------------- OTHER RESOURCES ------------------>
+# Going further
+
+Once you're comfortable with the process of branching, making changes and submitting PRs, you may want to eventually start making changes to SuperCollider class files or backend C++ code. For that, you'll need to learn a few more important processes, such as the [style guidelines for SuperCollider](https://github.com/supercollider/supercollider/wiki/Style-Guidelines%3A-SuperCollider), how to build the SuperCollider app (for [Mac](https://github.com/supercollider/supercollider/blob/develop/README_MACOS.md), [Windows](https://github.com/supercollider/supercollider/blob/develop/README_WINDOWS.md) and [Linux](https://github.com/supercollider/supercollider/blob/develop/README_LINUX.md)), how to [lint and format C++ code](https://github.com/supercollider/supercollider/wiki/Cpp-formatting-instructions), and other aspects of [contributing to SuperCollider](https://github.com/supercollider/supercollider/wiki/Contributing-directory). But the underlying process of planning features, making changes, committing them in an orderly way, and submitting PRs is exactly the same.
+
+More resources and links on that TBD...
 
 
 <!----------------- OTHER RESOURCES ------------------>
