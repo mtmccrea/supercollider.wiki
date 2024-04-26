@@ -510,22 +510,22 @@ src="https://github.com/mtmccrea/supercollider/assets/923342/fa933a9c-8f77-413a-
 
 First, confirm some details:
 
-- [ ]  The branches being merged are: 
-your feature branch `topic/docs-buffer-example-style-update` from your origin repo `yourname/supercollider` 
-into the  `base:develop` branch of the *upstream* repo `supercollider/supercollider`.
+- [ ]  The proper branches are being merged: 
+your feature branch `topic/docs-buffer-example-style-update` from your `yourname/supercollider` _origin_ repo , 
+_into_ the  *upstream* `supercollider/supercollider` repo, `base:develop` branch.
 - [ ]  The status reads: ✓ **Able to merge.** If not, you may need to go back and [rebase your feature branch](#Make-sure-your-branch-is-up-to-date).
-- [ ]  **Add a title**. It defaults to your most recent commit message, but update it to be a complete, concise phrase of what your change is.
-- [ ]  Fill out *all of* the **description template**.
-    - Provide as much detail as possible as to why your changes were needed and why you chose this particular solution/implementation. It’s important not to skip any fields.
-    - If the work is ready to be reviewed by others, all check boxes should be filled with an ‘x’ in the To-do list. 
-      - In particular, if you check the **Ready for review** box, it’s important that the work is ready to be discussed towards a merge.
-        - Don’t check this box if you still plan on pushing new work to this branch (this updates the PR automatically)—you may just be pushing your work here for discussion with a working group, with curious onlookers, or if you have specific implementation questions you’d like to discuss with others.
+- [ ]  **Add a title**. The default title is your most recent commit message, but update it to be a complete, concise phrase of what your change is.
+- [ ]  Fill out *all of* the **Description template**. It’s important not to skip any fields.
+    - Provide as much detail as possible as to why your changes are needed and why you chose this particular solution/implementation. 
+    - If the work is ready to be reviewed by others, all check boxes should be filled with an ‘x’ in the **To-do** list. 
+      - If you check the **Ready for review** box, it’s important that the work is ready to be discussed towards a merge.
+      - Don’t check this box if you still plan on pushing new work to this branch (this updates the PR automatically). For example, you may be pushing your work here for discussion with a working group, for curious onlookers, or if you have specific implementation questions you’d like to discuss with others.
 
 From here, the Review process may begin. You can read more about that process here.
 
 
 <!----------------- THE REVIEW PROCESS ------------------>
-## The Review process
+# The Review process
 
 Reviewers look at Pull Requests on a regular basis, and sometimes in a public meeting in the case of larger PRs. The meeting times are announced on the [scsynth forum](https://scsynth.org/t/dev-meetings-schedule/250?u=mike) and on Slack.
 
