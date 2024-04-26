@@ -531,11 +531,11 @@ Reviewers look at Pull Requests on a regular basis, and sometimes in a public me
 
 You can expect feedback and requests for changes, even for seemingly minor changes. There are community members with years of experience across the SC code base and user experience, they may offer perspective you hadn’t considered while making changes in the context of your situation. 
 
-Even documentation changes may receive requests for grammar, punctuation, rewording, or content and structural revisions. This due diligence really helps the overall quality and consistency of the project. Please remain open and responsive, the goal of everyone involved is to have your changes introduced to SC.
+Even documentation changes may receive requests for grammar, punctuation, rewording, or content and structural revisions. This due diligence really helps the overall quality and consistency of the project. Please remain open and responsive, the goal of everyone involved is to have your ideas and feedback integrated into SC.
 
-Changes should to be made in a timely manner—momentum is important for seeing the process through, and it’s important to respect everyone’s time, effort and attention. Pull requests may be closed if they aren't showing any activity.
+Changes should to be made in a timely manner. Momentum is important for seeing the process through, and it’s important to respect everyone’s time, effort and attention. Pull requests may be closed if they aren't showing any activity.
 
-Be aware that reviews can be backlogged for long periods of time, activity can increase and diminish throughout the year. This doesn’t reflect the perceived importance of your contribution, just the constrained resources of this volunteer-based project.
+Be aware that reviews can be backlogged for long periods of time, Reviewer activity can ebb and flow throughout the year. This is just a reality of the constrained resources of this volunteer-based project, and doesn’t reflect the perceived importance of your contribution.
 
 
 <!----------------- OTHER RESOURCES ------------------>
