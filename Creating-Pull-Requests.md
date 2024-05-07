@@ -110,12 +110,27 @@ The short description of changes should clearly and concisely state what the com
 For example:
 
 - `class library: ClassBrowser: fix search with empty query string`
-- `docs: RunningSum2: update help file`
+- `docs: RunningSum2: update example in help`
 - `plugins: LFSaw: add missing function definition`
 
 Look at previous commits in the repository for inspiration.
 
-[_**TODO:**_ add a list of component tags]
+Some common `comp:` tags include
+- `classlib:` SC class library
+- `sclang:` sclang C++ implementation (primitives, etc.). for changes to class lib use "comp: class library"
+- `scsynth:` sc synth server
+- `supernova:` supernova server
+- `tests:` UnitTest class, refactors of existing tests, etc.; don't use if just adding tests as part of a PR
+- `plugins:` server plugins
+- `help:` (`docs:`) schelp documentation
+- `proj docs`: READMEs, info on contributing, etc.
+- `SCDoc:` scdoc syntax, parser, and renderer.
+- `examples:` anything in the _examples/_ directory
+- `build:` CMake build system
+- `CI:` continuous integration and deployment (github actions, etc.)
+- `HID:` HID support / hidapi module
+- `IDE:` SuperCollider IDE
+
 
 ### Body
 
